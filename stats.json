@@ -1,28 +1,32 @@
 {
   "stats": {
-    "generated_at": "2026-12-22 11:30",
+    "generated_at": "2026-12-22 12:43",
     "source": "https://vod-relay-index.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
-    "streams": 3091,
-    "channels": 2234,
+    "streams": 2939,
+    "channels": 2085,
     "groups": 14,
-    "logo_coverage": 27
+    "logo_coverage": 28
   },
   "groups": [
     [
       "央视频道",
-      362
+      359
     ],
     [
       "卫视频道",
       408
     ],
     [
+      "陕西频道",
+      67
+    ],
+    [
       "港澳台",
-      81
+      71
     ],
     [
       "4K/8K超高清",
-      58
+      56
     ],
     [
       "体育",
@@ -50,11 +54,7 @@
     ],
     [
       "网络直播",
-      96
-    ],
-    [
-      "陕西频道",
-      67
+      92
     ],
     [
       "春晚专题",
@@ -62,7 +62,7 @@
     ],
     [
       "其他频道",
-      1659
+      1526
     ]
   ]
 }
