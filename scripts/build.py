@@ -36,6 +36,8 @@ LOGO_FILE = SCRIPTS / "logos.json"
 ORDER_FILE = SCRIPTS / "channel_order.json"
 FILTER_FILE = SCRIPTS / "channel_filter.json"
 SOURCES_FILE = SCRIPTS / "sources.json"
+DEAD_FILE = SCRIPTS / "dead_urls.json"
+RULES_FILE = SCRIPTS / "group_rules.json"
 
 GROUP_ORDER = [
     "央视频道", "卫视频道", "陕西频道", "港澳台", "4K/8K超高清", "体育", "央视精选",
@@ -232,6 +234,69 @@ def group_rank(group):
         return len(GROUP_ORDER) - 1
 
 
+def load_group_rules():
+    """读取分组规则配置，返回规整后的字典。"""
+    default = {
+        "keyword_move": [], "merge": {}, "hide": [],
+        "rename": {}, "order": list(GROUP_ORDER),
+    }
+    if not RULES_FILE.exists():
+        return default
+    try:
+        data = json.loads(RULES_FILE.read_text(encoding="utf-8"))
+        out = dict(default)
+        for key in ("keyword_move", "merge", "hide", "rename", "order"):
+            val = data.get(key)
+            if val is not None:
+                out[key] = val
+        return out
+    except Exception as exc:  # noqa: BLE001
+        log(f"分组规则读取失败，用默认：{exc}")
+        return default
+
+
+def apply_group_rules(entries, rules):
+    """按固定顺序处理分组：关键词归类 → 合并 → 隐藏 → 改名。"""
+    global GROUP_ORDER
+
+    # 1) 按频道名关键词归类
+    moves = rules.get("keyword_move") or []
+    if moves:
+        for e in entries:
+            for rule in moves:
+                match = rule.get("match", "")
+                to = rule.get("to", "")
+                src = rule.get("from")
+                if not match or not to:
+                    continue
+                if match in e["name"] and (not src or e["group"] == src):
+                    e["group"] = to
+                    break
+
+    # 2) 合并分组
+    for src, dst in (rules.get("merge") or {}).items():
+        for e in entries:
+            if e["group"] == src:
+                e["group"] = dst
+
+    # 3) 隐藏分组（删除该组所有频道）
+    hide = set(rules.get("hide") or [])
+    if hide:
+        entries = [e for e in entries if e["group"] not in hide]
+
+    # 4) 分组改名
+    for old, new in (rules.get("rename") or {}).items():
+        for e in entries:
+            if e["group"] == old:
+                e["group"] = new
+
+    # 5) 用配置里的 order 覆盖排序顺序
+    if rules.get("order"):
+        GROUP_ORDER = list(rules["order"])
+
+    return entries
+
+
 def load_channel_filter():
     """读取英文频道白名单。无中文的频道名只有在此名单里才保留。"""
     if not FILTER_FILE.exists():
@@ -242,6 +307,19 @@ def load_channel_filter():
         return {n for n in names if isinstance(n, str)}
     except Exception as exc:  # noqa: BLE001
         log(f"过滤白名单读取失败，忽略：{exc}")
+        return set()
+
+
+def load_dead_urls():
+    """读取失效线路黑名单。"""
+    if not DEAD_FILE.exists():
+        return set()
+    try:
+        data = json.loads(DEAD_FILE.read_text(encoding="utf-8"))
+        dead = data.get("dead", []) if isinstance(data, dict) else data
+        return {u for u in dead if isinstance(u, str)}
+    except Exception as exc:  # noqa: BLE001
+        log(f"失效黑名单读取失败，忽略：{exc}")
         return set()
 
 
@@ -422,11 +500,23 @@ def main():
     entries = parse_m3u(raw_text)
     log(f"解析出 {len(entries)} 条线路")
 
+    # 应用分组规则（关键词归类 → 合并 → 隐藏 → 改名）
+    rules = load_group_rules()
+    entries = apply_group_rules(entries, rules)
+    log("分组规则已应用")
+
     # 屏蔽英文/乱码频道（无中文且不在白名单）
     keep = load_channel_filter()
     before = len(entries)
     entries = [e for e in entries if not is_garbled(e["name"], e["display"], keep)]
     log(f"屏蔽英文/乱码频道：移除 {before - len(entries)} 条线路")
+
+    # 剔除测活失败的线路
+    dead = load_dead_urls()
+    if dead:
+        before = len(entries)
+        entries = [e for e in entries if e["url"] not in dead]
+        log(f"剔除失效线路：移除 {before - len(entries)} 条")
 
     # 去重：同一频道 + 同一线路只保留第一条
     seen = set()
