@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""测活：检测 site/live.m3u 里的线路，把打不开的写入 dead_urls.json 黑名单。
+
+用法：
+    python scripts/check_streams.py              # 测全部
+    python scripts/check_streams.py --workers 40 # 指定并发数
+    python scripts/check_streams.py --timeout 8  # 指定超时秒数
+
+说明：
+  - 只发 Range 请求取前 512 字节，不下载完整流，省流量。
+  - 部分源有防盗链/仅内网可用，从本机测失败不代表真失效，可手动从黑名单删回。
+  - 黑名单生成后，build.py 会自动跳过其中的线路。
+"""
+
+import argparse
+import json
+import os
+import re
+import subprocess
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SCRIPTS = ROOT / "scripts"
+M3U_FILE = SCRIPTS / "source_cache.m3u"  # 用本地缓存作为检测源，避免重复联网
+BLACKLIST = SCRIPTS / "dead_urls.json"
+
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+
+
+def collect_urls():
+    if not M3U_FILE.exists():
+        raise SystemExit("找不到 source_cache.m3u，请先运行 build.py")
+    urls = []
+    for line in M3U_FILE.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if line and not line.startswith("#") and re.match(r"^https?://", line):
+            urls.append(line)
+    return list(dict.fromkeys(urls))
+
+
+def check(url, timeout):
+    """返回 (url, ok, reason)。用 curl 探测（比 urllib 更少被网络策略拦截）。"""
+    try:
+        proc = subprocess.run(
+            ["curl", "-sS", "-o", os.devnull, "-w", "%{http_code}", "-k",
+             "--max-time", str(timeout), "-r", "0-511",
+             "-A", UA, url],
+            capture_output=True, text=True, timeout=timeout + 4,
+        )
+        code = proc.stdout.strip()
+        if code in ("200", "206", "416"):  # 416=资源存在但不支持 Range
+            return url, True, f"HTTP {code}"
+        return url, False, f"HTTP {code or 'ERR'}"
+    except Exception as e:  # noqa: BLE001
+        return url, False, type(e).__name__
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--workers", type=int, default=40, help="并发数，默认 40")
+    ap.add_argument("--timeout", type=int, default=8, help="单条超时秒数，默认 8")
+    args = ap.parse_args()
+
+    urls = collect_urls()
+    print(f"[check] 待检测 {len(urls)} 条线路，并发 {args.workers}，超时 {args.timeout}s", flush=True)
+
+    dead = []
+    done = 0
+    with ThreadPoolExecutor(max_workers=args.workers) as ex:
+        futures = {ex.submit(check, u, args.timeout): u for u in urls}
+        for fut in as_completed(futures):
+            url, ok, reason = fut.result()
+            done += 1
+            if not ok:
+                dead.append(url)
+            if done % 200 == 0:
+                print(f"[check] 进度 {done}/{len(urls)}，已失效 {len(dead)}", flush=True)
+
+    # 读取旧配置：_keep 救回、manual_dead 用户手动永久屏蔽
+    keep = set()
+    manual_dead = set()
+    if BLACKLIST.exists():
+        try:
+            old = json.loads(BLACKLIST.read_text(encoding="utf-8"))
+            keep = set(old.get("_keep", []))
+            manual_dead = set(old.get("manual_dead", []))
+        except Exception:  # noqa: BLE001
+            pass
+    # 测活结果 + 手动屏蔽，减去 _keep 救回的
+    dead = sorted((set(dead) | manual_dead) - keep)
+
+    data = {
+        "_说明": "测活失败的线路黑名单，build.py 自动跳过。误杀的移到 _keep 救回；手动要屏蔽的放进 manual_dead，测活不会冲掉。",
+        "_keep": sorted(keep),
+        "manual_dead": sorted(manual_dead),
+        "dead": dead,
+    }
+    BLACKLIST.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    print(f"[check] 完成：失效 {len(dead)} / {len(urls)}，已写入 {BLACKLIST.name}", flush=True)
+    print(f"[check] 下一步：运行 python scripts/build.py 重新生成订阅", flush=True)
+
+
+if __name__ == "__main__":
+    main()
