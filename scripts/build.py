@@ -33,6 +33,7 @@ LOGO_BASE = "https://live.fanmingming.com/tv/"
 TITLE = os.environ.get("IPTV_TITLE") or "我的 IPTV 订阅"
 CACHE_FILE = SCRIPTS / "source_cache.m3u"
 LOGO_FILE = SCRIPTS / "logos.json"
+ORDER_FILE = SCRIPTS / "channel_order.json"
 
 GROUP_ORDER = [
     "央视频道", "卫视频道", "港澳台", "4K/8K超高清", "体育", "央视精选",
@@ -200,6 +201,40 @@ def group_rank(group):
         return len(GROUP_ORDER) - 1
 
 
+def load_channel_order():
+    """读取置顶频道清单，返回 {频道名: 序号}。文件不存在或格式错误时返回空。"""
+    if not ORDER_FILE.exists():
+        return {}
+    try:
+        data = json.loads(ORDER_FILE.read_text(encoding="utf-8"))
+        names = data.get("top", []) if isinstance(data, dict) else data
+        if not isinstance(names, list):
+            return {}
+        return {n: i for i, n in enumerate(names) if isinstance(n, str)}
+    except Exception as exc:  # noqa: BLE001
+        log(f"置顶清单读取失败，忽略：{exc}")
+        return {}
+
+
+def natural_key(name):
+    """数字按数值排序：CCTV-1 < CCTV-2 < ... < CCTV-10，CCTV-5+ 紧跟 CCTV-5。"""
+    parts = re.findall(r"\d+\.?\d*|\D+", name)
+    key = []
+    for p in parts:
+        if re.fullmatch(r"\d+\.?\d*", p):
+            key.append((0, float(p), ""))  # 数字段
+        else:
+            key.append((1, 0, p))  # 文本段
+    return key
+
+
+def channel_sort_key(entry, pin_map):
+    name = entry["name"]
+    # 置顶频道优先，其余按自然排序
+    pin = pin_map.get(name, len(pin_map))
+    return (group_rank(entry["group"]), pin, natural_key(name))
+
+
 def esc(value):
     return value.replace('"', "'")
 
@@ -326,9 +361,16 @@ def main():
         e["logo"] = match_logo(e["name"], logo_index)
         unique.append(e)
 
-    # 完整版：按分组、频道名排序，组内保持原有线路顺序
+    # 排序：分组顺序 → 置顶清单 → 自然排序（数字按数值）
+    pin_map = load_channel_order()
+
+    # 完整版：同频道的多条线路保持源里的原始顺序
     order = {name: i for i, name in enumerate(dict.fromkeys(e["name"] for e in unique))}
-    full = sorted(unique, key=lambda e: (group_rank(e["group"]), order[e["name"]]))
+    full = sorted(
+        unique,
+        key=lambda e: (group_rank(e["group"]), pin_map.get(e["name"], len(pin_map)),
+                       natural_key(e["name"]), order[e["name"]]),
+    )
 
     # 精简版：每个频道挑一条最优线路
     best = {}
@@ -336,7 +378,7 @@ def main():
         cur = best.get(e["name"])
         if cur is None or url_score(e["url"]) > url_score(cur["url"]):
             best[e["name"]] = e
-    lite = sorted(best.values(), key=lambda e: (group_rank(e["group"]), e["name"]))
+    lite = sorted(best.values(), key=lambda e: channel_sort_key(e, pin_map))
 
     (SITE / "live.m3u").write_text(render_m3u(full), encoding="utf-8", newline="\n")
     (SITE / "lite.m3u").write_text(render_m3u(lite), encoding="utf-8", newline="\n")
