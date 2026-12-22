@@ -12,6 +12,7 @@
 ├── scripts/
 │   ├── build.py           # 加工脚本：拉取 → 清洗去重 → 补台标/EPG → 生成静态站
 │   ├── logos.json         # 台标库文件名索引（来自 fanmingming/live）
+│   ├── channel_order.json # 置顶频道清单（可选，改这里调整频道顺序）
 │   └── source_cache.m3u   # 源站不可用时的回退缓存（首次运行后生成）
 ├── .github/workflows/update.yml  # 每天 02:00（北京时间）自动重建并发布
 ├── site/                  # 构建产物（发布到 gh-pages 分支）
@@ -70,6 +71,16 @@ python scripts/build.py
 | `IPTV_TITLE` | 订阅页标题 | `我的 IPTV 订阅` |
 
 本地构建时也可以用同名环境变量覆盖。
+
+## 调整频道顺序
+
+排序规则是：**分组顺序 → 置顶清单 → 自然排序**。
+
+- **分组顺序**：改 `scripts/build.py` 里的 `GROUP_ORDER` 列表。
+- **置顶频道**：编辑 `scripts/channel_order.json` 的 `top` 数组，把频道名按你想要的顺序写进去即可，写在最前面的排在最前。名字要和源里的频道名完全一致（可从 `site/lite.m3u` 里复制）。不在清单里的频道按自然排序跟在后面。
+- **自然排序**：数字按数值大小排，`CCTV-1 → CCTV-2 → … → CCTV-10`，`CCTV-5+` 紧跟 `CCTV-5`，不再出现 `CCTV-1、CCTV-10、CCTV-2` 这种乱序。
+
+改完本地跑 `python scripts/build.py` 看效果；在 GitHub 上则把改动 commit 推送，工作流下次运行会自动应用。
 
 ## 加工规则
 
