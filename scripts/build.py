@@ -35,6 +35,7 @@ CACHE_FILE = SCRIPTS / "source_cache.m3u"
 LOGO_FILE = SCRIPTS / "logos.json"
 ORDER_FILE = SCRIPTS / "channel_order.json"
 FILTER_FILE = SCRIPTS / "channel_filter.json"
+SOURCES_FILE = SCRIPTS / "sources.json"
 
 GROUP_ORDER = [
     "央视频道", "卫视频道", "陕西频道", "港澳台", "4K/8K超高清", "体育", "央视精选",
@@ -86,27 +87,50 @@ def log(msg):
     print(f"[build] {msg}", flush=True)
 
 
+def load_source_urls():
+    """读取源地址列表：优先 sources.json，不存在则回退到单源 SOURCE_URL。"""
+    if SOURCES_FILE.exists():
+        try:
+            data = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
+            urls = data.get("sources", []) if isinstance(data, dict) else data
+            urls = [u.strip() for u in urls if isinstance(u, str) and u.strip()]
+            if urls:
+                return urls
+        except Exception as exc:  # noqa: BLE001
+            log(f"sources.json 读取失败，回退到默认源：{exc}")
+    return [SOURCE_URL]
+
+
 def fetch_source():
-    """拉取节目源，失败时回退到上一次成功的缓存。"""
-    try:
-        req = urllib.request.Request(
-            SOURCE_URL,
-            headers={"User-Agent": "Mozilla/5.0 (compatible; IPTVBuilder/1.0)"},
-        )
-        with urllib.request.urlopen(req, timeout=90) as resp:
-            raw = resp.read()
-        text = raw.decode("utf-8-sig", errors="replace")
-        if "#EXTM3U" not in text[:200]:
-            raise ValueError("源内容不是有效的 m3u")
-        CACHE_FILE.write_text(text, encoding="utf-8")
-        log(f"节目源拉取成功：{len(text)} 字符")
-        return text
-    except Exception as exc:  # noqa: BLE001
-        log(f"节目源拉取失败：{exc}")
-        if CACHE_FILE.exists():
-            log("使用本地缓存 source_cache.m3u 继续构建")
-            return CACHE_FILE.read_text(encoding="utf-8")
-        raise SystemExit("没有可用缓存，构建终止")
+    """拉取全部节目源并合并；单个源失败不影响其他源，全部失败才用缓存。"""
+    urls = load_source_urls()
+    parts = []
+    for url in urls:
+        try:
+            req = urllib.request.Request(
+                url,
+                headers={"User-Agent": "Mozilla/5.0 (compatible; IPTVBuilder/1.0)"},
+            )
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                raw = resp.read()
+            text = raw.decode("utf-8-sig", errors="replace")
+            if "#EXTM3U" not in text[:200]:
+                raise ValueError("源内容不是有效的 m3u")
+            # 去掉后续的 #EXTM3U 头行，避免合并后混在中间
+            lines = [ln for ln in text.splitlines() if not ln.startswith("#EXTM3U")]
+            parts.append("\n".join(lines))
+            log(f"源拉取成功：{url}（{len(text)} 字符）")
+        except Exception as exc:  # noqa: BLE001
+            log(f"源拉取失败：{url} - {exc}")
+    if parts:
+        merged = "\n".join(parts)
+        CACHE_FILE.write_text(merged, encoding="utf-8")
+        log(f"合并 {len(parts)}/{len(urls)} 个源，共 {len(merged)} 字符")
+        return merged
+    if CACHE_FILE.exists():
+        log("全部源拉取失败，使用本地缓存 source_cache.m3u 继续构建")
+        return CACHE_FILE.read_text(encoding="utf-8")
+    raise SystemExit("没有可用源或缓存，构建终止")
 
 
 def clean_url(raw):
@@ -444,7 +468,7 @@ def main():
     groups = sorted(groups.items(), key=lambda x: (group_rank(x[0]), -x[1]))
     stats = OrderedDict(
         generated_at=datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M"),
-        source=SOURCE_URL,
+        source=" | ".join(load_source_urls()),
         streams=len(full),
         channels=len(best),
         groups=len(groups),
