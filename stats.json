@@ -1,8 +1,8 @@
 {
   "stats": {
-    "generated_at": "2026-12-22 13:39",
+    "generated_at": "2026-12-22 15:04",
     "source": "https://vod-relay-index.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
-    "streams": 2939,
+    "streams": 2938,
     "channels": 2085,
     "groups": 14,
     "logo_coverage": 28
@@ -10,7 +10,7 @@
   "groups": [
     [
       "央视频道",
-      359
+      358
     ],
     [
       "卫视频道",
