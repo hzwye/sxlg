@@ -311,13 +311,16 @@ def load_channel_filter():
 
 
 def load_dead_urls():
-    """读取失效线路黑名单。"""
+    """读取失效线路黑名单，_keep 里的 URL 视为救回、不剔除。"""
     if not DEAD_FILE.exists():
         return set()
     try:
         data = json.loads(DEAD_FILE.read_text(encoding="utf-8"))
-        dead = data.get("dead", []) if isinstance(data, dict) else data
-        return {u for u in dead if isinstance(u, str)}
+        if isinstance(data, dict):
+            dead = {u for u in data.get("dead", []) if isinstance(u, str)}
+            keep = {u for u in data.get("_keep", []) if isinstance(u, str)}
+            return dead - keep
+        return {u for u in data if isinstance(u, str)}
     except Exception as exc:  # noqa: BLE001
         log(f"失效黑名单读取失败，忽略：{exc}")
         return set()
