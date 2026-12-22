@@ -1,0 +1,365 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""把原始 m3u 节目源加工成带 EPG / 台标 / 分组的订阅文件。
+
+用法：
+    python scripts/build.py
+
+可通过环境变量覆盖默认配置：
+    IPTV_SOURCE_URL  节目源地址
+    IPTV_EPG_URL     EPG 地址
+    IPTV_TITLE       订阅页标题
+"""
+
+import json
+import os
+import re
+import sys
+import unicodedata
+import urllib.request
+from collections import Counter, OrderedDict
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SCRIPTS = ROOT / "scripts"
+SITE = ROOT / "site"
+
+SOURCE_URL = os.environ.get("IPTV_SOURCE_URL") or (
+    "https://vod-relay-index.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY"
+)
+EPG_URL = os.environ.get("IPTV_EPG_URL") or "https://live.fanmingming.com/e.xml"
+LOGO_BASE = "https://live.fanmingming.com/tv/"
+TITLE = os.environ.get("IPTV_TITLE") or "我的 IPTV 订阅"
+CACHE_FILE = SCRIPTS / "source_cache.m3u"
+LOGO_FILE = SCRIPTS / "logos.json"
+
+GROUP_ORDER = [
+    "央视频道", "卫视频道", "港澳台", "4K/8K超高清", "体育", "央视精选",
+    "咪咕频道", "少儿动漫", "纪录科教", "音乐戏曲", "影视剧场", "网络直播",
+    "陕西频道", "春晚专题", "其他频道",
+]
+
+# 前缀匹配容易误判的频道，显式指定台标
+LOGO_ALIASES = {
+    "cctv4中文国际欧洲": "CCTV4欧洲.png",
+    "cctv4中文国际美洲": "CCTV4美洲.png",
+    "cctv4欧洲": "CCTV4欧洲.png",
+    "cctv4美洲": "CCTV4美洲.png",
+    "cctv5+体育赛事": "CCTV5+.png",
+    "cctv5体育赛事": "CCTV5+.png",
+    "cctv1综合": "CCTV1.png",
+    "cctv2财经": "CCTV2.png",
+    "cctv3综艺": "CCTV3.png",
+    "cctv4中文国际": "CCTV4.png",
+    "cctv5体育": "CCTV5.png",
+    "cctv6电影": "CCTV6.png",
+    "cctv7国防军事": "CCTV7.png",
+    "cctv8电视剧": "CCTV8.png",
+    "cctv9纪录": "CCTV9.png",
+    "cctv10科教": "CCTV10.png",
+    "cctv11戏曲": "CCTV11.png",
+    "cctv12社会与法": "CCTV12.png",
+    "cctv13新闻": "CCTV13.png",
+    "cctv14少儿": "CCTV14.png",
+    "cctv15音乐": "CCTV15.png",
+    "cctv16奥林匹克": "CCTV16.png",
+    "cctv17农业农村": "CCTV17.png",
+    "凤凰卫视": "凤凰卫视中文台.png",
+    "凤凰香港": "凤凰卫视香港台.png",
+    "凤凰香港台": "凤凰卫视香港台.png",
+    "tvb翡翠": "TVB翡翠台.png",
+    "无线新闻": "无线新闻台.png",
+    "香港卫视": "香港卫视.png",
+}
+
+
+def log(msg):
+    print(f"[build] {msg}", flush=True)
+
+
+def fetch_source():
+    """拉取节目源，失败时回退到上一次成功的缓存。"""
+    try:
+        req = urllib.request.Request(
+            SOURCE_URL,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; IPTVBuilder/1.0)"},
+        )
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            raw = resp.read()
+        text = raw.decode("utf-8-sig", errors="replace")
+        if "#EXTM3U" not in text[:200]:
+            raise ValueError("源内容不是有效的 m3u")
+        CACHE_FILE.write_text(text, encoding="utf-8")
+        log(f"节目源拉取成功：{len(text)} 字符")
+        return text
+    except Exception as exc:  # noqa: BLE001
+        log(f"节目源拉取失败：{exc}")
+        if CACHE_FILE.exists():
+            log("使用本地缓存 source_cache.m3u 继续构建")
+            return CACHE_FILE.read_text(encoding="utf-8")
+        raise SystemExit("没有可用缓存，构建终止")
+
+
+def clean_url(raw):
+    """去掉源里的备注和空白，只保留可用的 http(s) 地址。"""
+    url = raw.strip().split()[0] if raw.strip() else ""
+    url = url.split("$")[0].strip()  # 形如 xxx.m3u8$可回放
+    if url.endswith("?"):
+        url = url[:-1]
+    if not re.match(r"^https?://", url, re.I):
+        return ""
+    return url
+
+
+def parse_extinf(line):
+    def attr(key):
+        m = re.search(rf'{key}="([^"]*)"', line, re.I)
+        return m.group(1).strip() if m else ""
+
+    name = attr("tvg-name")
+    group = attr("group-title") or "未分组"
+    display = line.rsplit(",", 1)[-1].strip()
+    if not name:
+        name = display
+    return {"name": name, "display": display or name, "group": group}
+
+
+def parse_m3u(text):
+    entries = []
+    pending = None
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        if line.startswith("#EXTINF"):
+            pending = parse_extinf(line)
+        elif line.startswith("#"):
+            continue
+        elif pending:
+            url = clean_url(line)
+            if url and pending["name"]:
+                entries.append({**pending, "url": url})
+            pending = None
+    return entries
+
+
+def norm(text):
+    text = unicodedata.normalize("NFKC", text).lower()
+    return re.sub(r"[\s\-_.·,，。()（）\[\]【】「」:：/\\]", "", text)
+
+
+def load_logo_index():
+    names = json.loads(LOGO_FILE.read_text(encoding="utf-8"))
+    pairs = sorted(
+        ((norm(Path(n).stem), n) for n in names),
+        key=lambda x: -len(x[0]),
+    )
+    return pairs
+
+
+def match_logo(name, logo_index):
+    key = norm(name)
+    if not key:
+        return ""
+    if key in LOGO_ALIASES:
+        return LOGO_BASE + LOGO_ALIASES[key]
+    for logo_key, filename in logo_index:
+        if key == logo_key:
+            return LOGO_BASE + filename
+    for logo_key, filename in logo_index:
+        if key.startswith(logo_key) and len(logo_key) >= 3:
+            rest = key[len(logo_key):]
+            if not rest:
+                return LOGO_BASE + filename
+            if re.fullmatch(r"(4k|8k|高清|超清)", rest):
+                return LOGO_BASE + filename
+            if len(rest) <= 10 and not re.match(r"[0-9a-z]", rest):
+                return LOGO_BASE + filename
+    return ""
+
+
+def url_score(url):
+    """给同一频道的多个线路打分，用于生成精简版。"""
+    score = 0
+    if url.startswith("https://"):
+        score += 100
+    if "expire=" in url or "sign=" in url:
+        score -= 60
+    if re.match(r"^http://\[", url):
+        score -= 30
+    if re.search(r"^\w+://[^/]+:\d{2,5}/", url):
+        score -= 5
+    return score
+
+
+def group_rank(group):
+    try:
+        return GROUP_ORDER.index(group)
+    except ValueError:
+        return len(GROUP_ORDER) - 1
+
+
+def esc(value):
+    return value.replace('"', "'")
+
+
+def render_m3u(entries, with_logo=True):
+    lines = [f'#EXTM3U x-tvg-url="{esc(EPG_URL)}"']
+    for e in entries:
+        attrs = f'-1 tvg-name="{esc(e["name"])}"'
+        if with_logo and e.get("logo"):
+            attrs += f' tvg-logo="{esc(e["logo"])}"'
+        attrs += f' group-title="{esc(e["group"])}"'
+        lines.append(f"#EXTINF:{attrs},{esc(e['display'])}")
+        lines.append(e["url"])
+    return "\n".join(lines) + "\n"
+
+
+def render_index(stats, groups):
+    now = stats["generated_at"]
+    bars = "".join(
+        f'<div class="bar-row"><span class="bar-name">{g}</span>'
+        f'<div class="bar-track"><div class="bar-fill" style="width:{max(2, c / stats["streams"] * 100):.1f}%"></div></div>'
+        f'<span class="bar-num">{c}</span></div>'
+        for g, c in groups
+    )
+    return f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{TITLE}</title>
+<style>
+:root{{--bg:#0f1420;--card:#1a2130;--line:#2b3446;--text:#e8edf5;--muted:#9aa7bb;--accent:#5b9dff;--accent2:#38d6a0}}
+*{{box-sizing:border-box}}
+body{{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}}
+.wrap{{max-width:920px;margin:0 auto;padding:48px 20px 72px}}
+h1{{font-size:32px;margin:0 0 8px}}
+.sub{{color:var(--muted);margin:0 0 36px}}
+.card{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:18px}}
+.card h2{{font-size:17px;margin:0 0 14px;font-weight:600}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:18px}}
+.stat{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}}
+.stat b{{display:block;font-size:28px;color:var(--accent)}}
+.stat span{{color:var(--muted);font-size:13px}}
+.link{{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#131a28;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px}}
+.link code{{color:var(--accent2);font-size:13px;word-break:break-all}}
+button{{background:var(--accent);color:#fff;border:0;border-radius:7px;padding:7px 14px;cursor:pointer;font-size:13px;flex:none}}
+button:hover{{filter:brightness(1.12)}}
+.bar-row{{display:flex;align-items:center;gap:12px;margin:7px 0;font-size:13px}}
+.bar-name{{width:100px;color:var(--muted);flex:none;text-align:right}}
+.bar-track{{flex:1;height:8px;background:#101725;border-radius:9px;overflow:hidden}}
+.bar-fill{{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:9px}}
+.bar-num{{width:48px;color:var(--muted);flex:none}}
+ol{{padding-left:22px;color:var(--muted)}}
+ol li{{margin:7px 0}}
+.foot{{color:#6f7d92;font-size:12px;margin-top:28px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>{TITLE}</h1>
+  <p class="sub">自动生成于 {now} · 每天自动更新 · 按 fanmingming 工作流加工（EPG + 台标 + 分组）</p>
+
+  <div class="grid">
+    <div class="stat"><b>{stats["streams"]}</b><span>可用线路</span></div>
+    <div class="stat"><b>{stats["channels"]}</b><span>频道数量</span></div>
+    <div class="stat"><b>{stats["groups"]}</b><span>频道分组</span></div>
+    <div class="stat"><b>{stats["logo_coverage"]}%</b><span>台标覆盖率</span></div>
+  </div>
+
+  <div class="card">
+    <h2>订阅地址</h2>
+    <div class="link"><code id="u1">live.m3u</code><button onclick="copy('u1')">复制完整版</button></div>
+    <div class="link"><code id="u2">lite.m3u</code><button onclick="copy('u2')">复制精简版</button></div>
+    <div class="link"><code id="u3">{EPG_URL}</code><button onclick="copy('u3')">复制 EPG</button></div>
+  </div>
+
+  <div class="card">
+    <h2>分组分布</h2>
+    {bars}
+  </div>
+
+  <div class="card">
+    <h2>使用方法</h2>
+    <ol>
+      <li>复制上面的订阅地址，粘贴到支持 m3u 的播放器（如 VLC、PotPlayer、IPTV Pro、Tivimate）。</li>
+      <li>同时填入 EPG 地址即可显示节目单；台标已写入 m3u，无需额外配置。</li>
+      <li>完整版保留每个频道的多条备选线路；精简版每频道只留一条最优线路，加载更快。</li>
+      <li>订阅链接是静态文件，源站更新后由定时任务自动重新生成。</li>
+    </ol>
+  </div>
+
+  <p class="foot">本项目仅整理公开可访问的地址，不存储任何流媒体内容，不保证每条线路长期有效，请自行判断使用。</p>
+</div>
+<script>
+function abs(name){{return new URL(name,location.href).href}}
+document.getElementById('u1').textContent=abs('live.m3u');
+document.getElementById('u2').textContent=abs('lite.m3u');
+function copy(id){{
+  const t=document.getElementById(id).textContent;
+  navigator.clipboard.writeText(t).then(()=>alert('已复制：'+t));
+}}
+</script>
+</body>
+</html>
+"""
+
+
+def main():
+    SITE.mkdir(parents=True, exist_ok=True)
+    raw_text = fetch_source()
+    logo_index = load_logo_index()
+
+    entries = parse_m3u(raw_text)
+    log(f"解析出 {len(entries)} 条线路")
+
+    # 去重：同一频道 + 同一线路只保留第一条
+    seen = set()
+    unique = []
+    for e in entries:
+        key = (e["name"], e["url"])
+        if key in seen:
+            continue
+        seen.add(key)
+        e["logo"] = match_logo(e["name"], logo_index)
+        unique.append(e)
+
+    # 完整版：按分组、频道名排序，组内保持原有线路顺序
+    order = {name: i for i, name in enumerate(dict.fromkeys(e["name"] for e in unique))}
+    full = sorted(unique, key=lambda e: (group_rank(e["group"]), order[e["name"]]))
+
+    # 精简版：每个频道挑一条最优线路
+    best = {}
+    for e in unique:
+        cur = best.get(e["name"])
+        if cur is None or url_score(e["url"]) > url_score(cur["url"]):
+            best[e["name"]] = e
+    lite = sorted(best.values(), key=lambda e: (group_rank(e["group"]), e["name"]))
+
+    (SITE / "live.m3u").write_text(render_m3u(full), encoding="utf-8", newline="\n")
+    (SITE / "lite.m3u").write_text(render_m3u(lite), encoding="utf-8", newline="\n")
+
+    groups = Counter(e["group"] for e in full)
+    groups = sorted(groups.items(), key=lambda x: (group_rank(x[0]), -x[1]))
+    stats = OrderedDict(
+        generated_at=datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M"),
+        source=SOURCE_URL,
+        streams=len(full),
+        channels=len(best),
+        groups=len(groups),
+        logo_coverage=round(sum(1 for e in full if e["logo"]) / max(1, len(full)) * 100),
+    )
+    (SITE / "stats.json").write_text(
+        json.dumps({"stats": stats, "groups": groups}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    (SITE / "index.html").write_text(render_index(stats, groups), encoding="utf-8", newline="\n")
+
+    log(f"完成：{stats['streams']} 条线路 / {stats['channels']} 个频道 / 台标覆盖 {stats['logo_coverage']}%")
+    log(f"输出目录：{SITE}")
+
+
+if __name__ == "__main__":
+    main()
