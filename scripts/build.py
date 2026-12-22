@@ -34,12 +34,19 @@ TITLE = os.environ.get("IPTV_TITLE") or "我的 IPTV 订阅"
 CACHE_FILE = SCRIPTS / "source_cache.m3u"
 LOGO_FILE = SCRIPTS / "logos.json"
 ORDER_FILE = SCRIPTS / "channel_order.json"
+FILTER_FILE = SCRIPTS / "channel_filter.json"
 
 GROUP_ORDER = [
-    "央视频道", "卫视频道", "港澳台", "4K/8K超高清", "体育", "央视精选",
+    "央视频道", "卫视频道", "陕西频道", "港澳台", "4K/8K超高清", "体育", "央视精选",
     "咪咕频道", "少儿动漫", "纪录科教", "音乐戏曲", "影视剧场", "网络直播",
-    "陕西频道", "春晚专题", "其他频道",
+    "春晚专题", "其他频道",
 ]
+
+# 陕西省地级市（含杨凌示范区），用于陕西频道的市级识别
+SHAANXI_CITIES = [
+    "西安", "铜川", "宝鸡", "咸阳", "渭南", "延安", "汉中", "榆林", "安康", "商洛", "杨凌",
+]
+CN_DIGITS = {"零": 0, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
 
 # 前缀匹配容易误判的频道，显式指定台标
 LOGO_ALIASES = {
@@ -201,6 +208,26 @@ def group_rank(group):
         return len(GROUP_ORDER) - 1
 
 
+def load_channel_filter():
+    """读取英文频道白名单。无中文的频道名只有在此名单里才保留。"""
+    if not FILTER_FILE.exists():
+        return set()
+    try:
+        data = json.loads(FILTER_FILE.read_text(encoding="utf-8"))
+        names = data.get("keep", []) if isinstance(data, dict) else data
+        return {n for n in names if isinstance(n, str)}
+    except Exception as exc:  # noqa: BLE001
+        log(f"过滤白名单读取失败，忽略：{exc}")
+        return set()
+
+
+def is_garbled(name, display, keep):
+    """判断是否屏蔽：显示名无中文且不在白名单的英文/外语/乱码频道。"""
+    if re.search(r"[\u4e00-\u9fff]", display):  # 显示名含中文 → 保留
+        return False
+    return name not in keep and display not in keep
+
+
 def load_channel_order():
     """读取置顶频道清单，返回 {频道名: 序号}。文件不存在或格式错误时返回空。"""
     if not ORDER_FILE.exists():
@@ -228,11 +255,32 @@ def natural_key(name):
     return key
 
 
+def cn_digit_normalize(name):
+    """把中文数字替换为阿拉伯数字，仅用于陕西频道内部排序。"""
+    return "".join(str(CN_DIGITS[ch]) if ch in CN_DIGITS else ch for ch in name)
+
+
+def shaanxi_tier(name):
+    """陕西频道分级：省级(0) → 市级(1) → 县级(2)。"""
+    # 省级：以"陕西"开头（陕西一套、陕西新闻资讯频道、陕西FGTV 1 等）
+    if name.startswith("陕西"):
+        return 0
+    # 市级：西安、咸阳、宝鸡等地级市开头
+    for city in SHAANXI_CITIES:
+        if name.startswith(city):
+            return 1
+    # 其余为县级（佛坪、千阳、吴起、神木等）
+    return 2
+
+
 def channel_sort_key(entry, pin_map):
     name = entry["name"]
     # 置顶频道优先，其余按自然排序
     pin = pin_map.get(name, len(pin_map))
-    return (group_rank(entry["group"]), pin, natural_key(name))
+    is_shaanxi = entry["group"] == "陕西频道"
+    tier = shaanxi_tier(name) if is_shaanxi else 0
+    sort_name = cn_digit_normalize(name) if is_shaanxi else name
+    return (group_rank(entry["group"]), pin, tier, natural_key(sort_name))
 
 
 def esc(value):
@@ -350,6 +398,12 @@ def main():
     entries = parse_m3u(raw_text)
     log(f"解析出 {len(entries)} 条线路")
 
+    # 屏蔽英文/乱码频道（无中文且不在白名单）
+    keep = load_channel_filter()
+    before = len(entries)
+    entries = [e for e in entries if not is_garbled(e["name"], e["display"], keep)]
+    log(f"屏蔽英文/乱码频道：移除 {before - len(entries)} 条线路")
+
     # 去重：同一频道 + 同一线路只保留第一条
     seen = set()
     unique = []
@@ -366,11 +420,14 @@ def main():
 
     # 完整版：同频道的多条线路保持源里的原始顺序
     order = {name: i for i, name in enumerate(dict.fromkeys(e["name"] for e in unique))}
-    full = sorted(
-        unique,
-        key=lambda e: (group_rank(e["group"]), pin_map.get(e["name"], len(pin_map)),
-                       natural_key(e["name"]), order[e["name"]]),
-    )
+    def full_sort_key(e):
+        is_shaanxi = e["group"] == "陕西频道"
+        sort_name = cn_digit_normalize(e["name"]) if is_shaanxi else e["name"]
+        return (group_rank(e["group"]), pin_map.get(e["name"], len(pin_map)),
+                shaanxi_tier(e["name"]) if is_shaanxi else 0,
+                natural_key(sort_name), order[e["name"]])
+
+    full = sorted(unique, key=full_sort_key)
 
     # 精简版：每个频道挑一条最优线路
     best = {}
