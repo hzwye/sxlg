@@ -1,0 +1,37 @@
+name: 更新 IPTV 订阅
+
+on:
+  schedule:
+    # 每天 02:00（北京时间）= UTC 18:00
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 生成订阅文件
+        env:
+          IPTV_SOURCE_URL: ${{ vars.IPTV_SOURCE_URL }}
+          IPTV_EPG_URL: ${{ vars.IPTV_EPG_URL }}
+          IPTV_TITLE: ${{ vars.IPTV_TITLE }}
+        run: python scripts/build.py
+
+      - name: 发布到 GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          publish_branch: gh-pages
+          commit_message: 'chore: 自动更新 IPTV 订阅 [skip ci]'
