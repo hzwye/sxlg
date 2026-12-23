@@ -537,6 +537,7 @@ ol li{{margin:7px 0}}
     <div class="link"><code id="u1">live.m3u</code><button onclick="copy('u1')">复制完整版</button></div>
     <div class="link"><code id="u2">lite.m3u</code><button onclick="copy('u2')">复制精简版</button></div>
     <div class="link"><code id="u4">permanent.m3u</code><button onclick="copy('u4')">复制保底版</button></div>
+    <div class="link"><code id="u5">播放测试报告</code><button onclick="location.href='playtest.html'">打开报告</button></div>
     <div class="link"><code id="u3">{EPG_URL}</code><button onclick="copy('u3')">复制 EPG</button></div>
   </div>
 
