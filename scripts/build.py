@@ -569,6 +569,7 @@ ol li{{margin:7px 0}}
     <div class="link"><code id="u4">permanent.m3u</code><button onclick="copy('u4')">复制保底版</button></div>
     <div class="link"><code id="u5">播放测试报告</code><button onclick="location.href='playtest.html'">打开报告</button></div>
     <div class="link"><code id="u6">项目完整总结</code><button onclick="location.href='summary.html'">查看总结</button></div>
+    <div class="link"><code id="u7">my-iptv.zip 项目打包</code><button onclick="location.href='my-iptv.zip'">下载打包</button></div>
     <div class="link"><code id="u3">{EPG_URL}</code><button onclick="copy('u3')">复制 EPG</button></div>
   </div>
 
