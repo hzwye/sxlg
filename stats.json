@@ -1,11 +1,11 @@
 {
   "stats": {
-    "generated_at": "2026-12-23 06:49",
+    "generated_at": "2026-12-23 09:50",
     "source": "https://vod-relay-index.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
-    "streams": 2866,
-    "channels": 2053,
-    "groups": 14,
-    "logo_coverage": 26
+    "streams": 1214,
+    "channels": 541,
+    "groups": 12,
+    "logo_coverage": 60
   },
   "groups": [
     [
@@ -53,16 +53,8 @@
       159
     ],
     [
-      "网络直播",
-      117
-    ],
-    [
       "春晚专题",
       58
-    ],
-    [
-      "其他频道",
-      1535
     ]
   ]
 }
