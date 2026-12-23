@@ -11,6 +11,7 @@
     IPTV_TITLE       订阅页标题
 """
 
+import ipaddress
 import json
 import os
 import re
@@ -20,6 +21,7 @@ import urllib.request
 from collections import Counter, OrderedDict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = ROOT / "scripts"
@@ -39,6 +41,7 @@ SOURCES_FILE = SCRIPTS / "sources.json"
 DEAD_FILE = SCRIPTS / "dead_urls.json"
 RULES_FILE = SCRIPTS / "group_rules.json"
 PERMANENT_FILE = SCRIPTS / "permanent.m3u"
+PERMANENT_HOSTS_FILE = SCRIPTS / "permanent_hosts.json"
 PERMANENT_GROUP = "陕西频道"  # 该组永久保底：不受黑名单影响，上游新增自动并入，上游丢失不减
 
 GROUP_ORDER = [
@@ -312,18 +315,49 @@ def load_channel_filter():
         return set()
 
 
+def load_permanent_hosts():
+    """读取与陕西频道同 IP 段/域名的保底规则。"""
+    if not PERMANENT_HOSTS_FILE.exists():
+        return [], [], set()
+    try:
+        data = json.loads(PERMANENT_HOSTS_FILE.read_text(encoding="utf-8"))
+        v4 = [ipaddress.ip_network(c, strict=False) for c in data.get("ipv4_cidrs", [])]
+        v6 = [ipaddress.ip_network(c, strict=False) for c in data.get("ipv6_cidrs", [])]
+        domains = {d.lower().strip() for d in data.get("domains", [])}
+        return v4, v6, domains
+    except Exception as exc:  # noqa: BLE001
+        log(f"保底网段配置读取失败，忽略：{exc}")
+        return [], [], set()
+
+
+def match_permanent_host(url, hosts):
+    """判断线路是否命中陕西 IPTV 同 IP 段/域名。"""
+    v4, v6, domains = hosts
+    hostname = (urlparse(url).hostname or "").lower()
+    if not hostname:
+        return False
+    if hostname in domains:
+        return True
+    try:
+        ip = ipaddress.ip_address(hostname)
+        return any(ip in net for net in (v4 if ip.version == 4 else v6))
+    except ValueError:
+        return False
+
+
 def load_permanent():
-    """读取永久保底清单（陕西频道），只增不减；返回 [{name,display,group,url}]。"""
+    """读取永久保底清单（陕西频道及同 IP 段/域名），保留原分组，只增不减。"""
     if not PERMANENT_FILE.exists():
         return []
     items = parse_m3u(PERMANENT_FILE.read_text(encoding="utf-8"))
     for e in items:
-        e["group"] = PERMANENT_GROUP
+        if not e.get("group") or e["group"] == "未分组":
+            e["group"] = PERMANENT_GROUP
     return items
 
 
 def save_permanent(items):
-    """把永久保底清单写回文件，按 (name, url) 去重。"""
+    """把永久保底清单写回文件，按 (name, url) 去重，保留各自原分组。"""
     seen = set()
     unique = []
     for e in items:
@@ -331,7 +365,8 @@ def save_permanent(items):
         if key in seen:
             continue
         seen.add(key)
-        e["group"] = PERMANENT_GROUP
+        if not e.get("group") or e["group"] == "未分组":
+            e["group"] = PERMANENT_GROUP
         unique.append(e)
     PERMANENT_FILE.write_text(render_m3u(unique), encoding="utf-8", newline="\n")
     return unique
@@ -535,25 +570,31 @@ def main():
     entries = apply_group_rules(entries, rules)
     log("分组规则已应用")
 
-    # 陕西频道永久保底：把上游现有陕西频道并入 permanent.m3u（只增不减）
-    upstream_perm = [e for e in entries if e["group"] == PERMANENT_GROUP]
-    permanent = save_permanent(load_permanent() + upstream_perm)
-    log(f"永久保底 {PERMANENT_GROUP}：{len(permanent)} 条（本次上游提供 {len(upstream_perm)} 条）")
-
-    # 屏蔽英文/乱码频道（无中文且不在白名单）；永久保底组豁免
+    # 陕西频道及同 IP 段/域名线路永久保底：并入 permanent.m3u（只增不减）
+    hosts = load_permanent_hosts()
     keep = load_channel_filter()
+    upstream_perm = [
+        e for e in entries
+        if (e["group"] == PERMANENT_GROUP or match_permanent_host(e["url"], hosts))
+        and not is_garbled(e["name"], e["display"], keep)
+    ]
+    permanent = save_permanent(load_permanent() + upstream_perm)
+    perm_urls = {e["url"] for e in permanent}
+    log(f"永久保底（陕西频道 + 同 IP 段/域名）：{len(permanent)} 条（本次上游命中 {len(upstream_perm)} 条）")
+
+    # 屏蔽英文/乱码频道（无中文且不在白名单）；永久保底豁免
     before = len(entries)
     entries = [
         e for e in entries
-        if e["group"] == PERMANENT_GROUP or not is_garbled(e["name"], e["display"], keep)
+        if e["url"] in perm_urls or not is_garbled(e["name"], e["display"], keep)
     ]
     log(f"屏蔽英文/乱码频道：移除 {before - len(entries)} 条线路")
 
-    # 剔除测活失败的线路；永久保底组豁免
+    # 剔除测活失败的线路；永久保底豁免
     dead = load_dead_urls()
     if dead:
         before = len(entries)
-        entries = [e for e in entries if e["group"] == PERMANENT_GROUP or e["url"] not in dead]
+        entries = [e for e in entries if e["url"] in perm_urls or e["url"] not in dead]
         log(f"剔除失效线路：移除 {before - len(entries)} 条")
 
     # 合并永久保底条目：上游丢失也不减
