@@ -318,22 +318,24 @@ def load_channel_filter():
 
 def load_permanent_hosts():
     """读取与陕西频道同 IP 段/域名的保底规则。"""
+    empty = ([], [], set(), [])
     if not PERMANENT_HOSTS_FILE.exists():
-        return [], [], set()
+        return empty
     try:
         data = json.loads(PERMANENT_HOSTS_FILE.read_text(encoding="utf-8"))
         v4 = [ipaddress.ip_network(c, strict=False) for c in data.get("ipv4_cidrs", [])]
+        v4_pltv = [ipaddress.ip_network(c, strict=False) for c in data.get("ipv4_cidrs_pltv_only", [])]
         v6 = [ipaddress.ip_network(c, strict=False) for c in data.get("ipv6_cidrs", [])]
         domains = {d.lower().strip() for d in data.get("domains", [])}
-        return v4, v6, domains
+        return v4, v6, domains, v4_pltv
     except Exception as exc:  # noqa: BLE001
         log(f"保底网段配置读取失败，忽略：{exc}")
-        return [], [], set()
+        return empty
 
 
 def match_permanent_host(url, hosts):
     """判断线路是否命中陕西 IPTV 同 IP 段/域名。"""
-    v4, v6, domains = hosts
+    v4, v6, domains, v4_pltv = hosts
     hostname = (urlparse(url).hostname or "").lower()
     if not hostname:
         return False
@@ -341,7 +343,11 @@ def match_permanent_host(url, hosts):
         return True
     try:
         ip = ipaddress.ip_address(hostname)
-        return any(ip in net for net in (v4 if ip.version == 4 else v6))
+        if ip.version == 4:
+            return any(ip in net for net in v4) or (
+                "/PLTV/" in url and any(ip in net for net in v4_pltv)
+            )
+        return any(ip in net for net in v6)
     except ValueError:
         return False
 
@@ -576,6 +582,10 @@ function copy(id){{
 def main():
     SITE.mkdir(parents=True, exist_ok=True)
     raw_text = fetch_source()
+    extra_file = SCRIPTS / "extra_sources.m3u"
+    if extra_file.exists():
+        raw_text += "\n" + extra_file.read_text(encoding="utf-8")
+        log(f"已并入同频段补充源：{extra_file.name}")
     logo_index = load_logo_index()
 
     entries = parse_m3u(raw_text)
