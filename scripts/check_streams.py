@@ -25,15 +25,16 @@ ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = ROOT / "scripts"
 M3U_FILE = SCRIPTS / "source_cache.m3u"  # 用本地缓存作为检测源，避免重复联网
 BLACKLIST = SCRIPTS / "dead_urls.json"
+PERMANENT = SCRIPTS / "permanent.m3u"  # 永久保底线路（陕西频道），不参与测活/黑名单
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 
 
-def collect_urls():
-    if not M3U_FILE.exists():
-        raise SystemExit("找不到 source_cache.m3u，请先运行 build.py")
+def collect_urls(src):
+    if not src.exists():
+        raise SystemExit(f"找不到 {src.name}，请先运行 build.py")
     urls = []
-    for line in M3U_FILE.read_text(encoding="utf-8").splitlines():
+    for line in src.read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if line and not line.startswith("#") and re.match(r"^https?://", line):
             urls.append(line)
@@ -61,22 +62,34 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--workers", type=int, default=40, help="并发数，默认 40")
     ap.add_argument("--timeout", type=int, default=8, help="单条超时秒数，默认 8")
+    ap.add_argument("--source", default="cache", help="检测源：cache=source_cache.m3u，site=site/live.m3u")
+    ap.add_argument("--retries", type=int, default=1, help="失败重试轮数，连续失败才判失效，默认 1")
     args = ap.parse_args()
 
-    urls = collect_urls()
-    print(f"[check] 待检测 {len(urls)} 条线路，并发 {args.workers}，超时 {args.timeout}s", flush=True)
+    src = SCRIPTS / "source_cache.m3u" if args.source == "cache" else ROOT / "site" / "live.m3u"
+    urls = collect_urls(src)
+    perm = set(collect_urls(PERMANENT)) if PERMANENT.exists() else set()
+    if perm:
+        urls = [u for u in urls if u not in perm]
+    print(f"[check] 待检测 {len(urls)} 条线路（源 {src.name}，跳过永久保底 {len(perm)} 条），并发 {args.workers}，超时 {args.timeout}s，重试 {args.retries} 轮", flush=True)
 
-    dead = []
-    done = 0
-    with ThreadPoolExecutor(max_workers=args.workers) as ex:
-        futures = {ex.submit(check, u, args.timeout): u for u in urls}
-        for fut in as_completed(futures):
-            url, ok, reason = fut.result()
-            done += 1
-            if not ok:
-                dead.append(url)
-            if done % 200 == 0:
-                print(f"[check] 进度 {done}/{len(urls)}，已失效 {len(dead)}", flush=True)
+    dead = set(urls)
+    for rnd in range(1, args.retries + 1):
+        todo = sorted(dead)
+        dead = []
+        done = 0
+        with ThreadPoolExecutor(max_workers=args.workers) as ex:
+            futures = {ex.submit(check, u, args.timeout): u for u in todo}
+            for fut in as_completed(futures):
+                url, ok, reason = fut.result()
+                done += 1
+                if not ok:
+                    dead.append(url)
+                if done % 200 == 0:
+                    print(f"[check] 第 {rnd} 轮 进度 {done}/{len(todo)}，仍失效 {len(dead)}", flush=True)
+        print(f"[check] 第 {rnd} 轮结束：剩余失效 {len(dead)} / {len(todo)}", flush=True)
+        if not dead:
+            break
 
     # 读取旧配置：_keep 救回、manual_dead 用户手动永久屏蔽
     keep = set()
@@ -89,7 +102,7 @@ def main():
         except Exception:  # noqa: BLE001
             pass
     # 测活结果 + 手动屏蔽，减去 _keep 救回的
-    dead = sorted((set(dead) | manual_dead) - keep)
+    dead = sorted((set(dead) | manual_dead) - keep - perm)
 
     data = {
         "_说明": "测活失败的线路黑名单，build.py 自动跳过。误杀的移到 _keep 救回；手动要屏蔽的放进 manual_dead，测活不会冲掉。",
