@@ -42,6 +42,7 @@ DEAD_FILE = SCRIPTS / "dead_urls.json"
 RULES_FILE = SCRIPTS / "group_rules.json"
 PERMANENT_FILE = SCRIPTS / "permanent.m3u"
 PERMANENT_HOSTS_FILE = SCRIPTS / "permanent_hosts.json"
+SPEED_FILE = SCRIPTS / "speed_scores.json"  # 线路首字节响应时间（秒），越小越快
 PERMANENT_GROUP = "陕西频道"  # 该组永久保底：不受黑名单影响，上游新增自动并入，上游丢失不减
 
 GROUP_ORDER = [
@@ -410,6 +411,18 @@ def load_channel_order():
         return {}
 
 
+def load_speed_scores():
+    """读取线路测速分数 {url: 首字节秒数}，越小越快；无记录视为 999。"""
+    if not SPEED_FILE.exists():
+        return {}
+    try:
+        data = json.loads(SPEED_FILE.read_text(encoding="utf-8"))
+        return {k: float(v) for k, v in data.items() if isinstance(v, (int, float))}
+    except Exception as exc:  # noqa: BLE001
+        log(f"测速分数读取失败，忽略：{exc}")
+        return {}
+
+
 def natural_key(name):
     """数字按数值排序：CCTV-1 < CCTV-2 < ... < CCTV-10，CCTV-5+ 紧跟 CCTV-5。"""
     parts = re.findall(r"\d+\.?\d*|\D+", name)
@@ -611,25 +624,30 @@ def main():
         e["logo"] = match_logo(e["name"], logo_index)
         unique.append(e)
 
-    # 排序：分组顺序 → 置顶清单 → 自然排序（数字按数值）
+    # 排序：分组顺序 → 置顶清单 → 自然排序（数字按数值）→ 同频道内按测速由快到慢
     pin_map = load_channel_order()
+    speeds = load_speed_scores()
 
-    # 完整版：同频道的多条线路保持源里的原始顺序
+    # 完整版：同频道的多条线路按首字节响应时间升序，最快的排第 1 个
     order = {name: i for i, name in enumerate(dict.fromkeys(e["name"] for e in unique))}
     def full_sort_key(e):
         is_shaanxi = e["group"] == "陕西频道"
         sort_name = cn_digit_normalize(e["name"]) if is_shaanxi else e["name"]
         return (group_rank(e["group"]), pin_map.get(e["name"], len(pin_map)),
                 shaanxi_tier(e["name"]) if is_shaanxi else 0,
-                natural_key(sort_name), order[e["name"]])
+                natural_key(sort_name), speeds.get(e["url"], 999.0), order[e["name"]])
 
     full = sorted(unique, key=full_sort_key)
 
-    # 精简版：每个频道挑一条最优线路
+    # 精简版：每个频道挑最快的一条（无测速记录时按 url_score 兜底）
+    def line_rank(e):
+        s = speeds.get(e["url"])
+        return (0, s, -url_score(e["url"])) if s is not None else (1, -url_score(e["url"]), 0)
+
     best = {}
     for e in unique:
         cur = best.get(e["name"])
-        if cur is None or url_score(e["url"]) > url_score(cur["url"]):
+        if cur is None or line_rank(e) < line_rank(cur):
             best[e["name"]] = e
     lite = sorted(best.values(), key=lambda e: channel_sort_key(e, pin_map))
 
