@@ -1,0 +1,12 @@
+{
+  "_说明": "与陕西频道同 IP 段/域名的线路永久保底：build.py 每次构建自动把命中的上游线路并入 permanent.m3u（只增不减），且豁免黑名单。可按需增补 ipv4_cidrs / ipv6_cidrs / domains。",
+  "ipv4_cidrs": [
+    "39.134.24.0/24"
+  ],
+  "ipv6_cidrs": [
+    "2409:8087:7000::/52"
+  ],
+  "domains": [
+    "dbiptv.sn.chinamobile.com"
+  ]
+}
