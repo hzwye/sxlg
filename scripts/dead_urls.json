@@ -1,12 +1,6 @@
 {
   "_说明": "测活失败的线路黑名单，build.py 自动跳过。误杀的移到 _keep 救回；手动要屏蔽的放进 manual_dead，测活不会冲掉。",
-  "_keep": [],
-  "manual_dead": [
-    "http://play.kankanlive.com/live/1698234869325962.m3u8"
-  ],
-  "dead": [
-    "http://1.94.31.214/php/hebei.php?id=hbys",
-    "http://1.94.31.214/php/hebei.php?id=sekj",
+  "_keep": [
     "http://101.35.240.114:88/live.php?id=CCTV10",
     "http://101.35.240.114:88/live.php?id=CCTV11",
     "http://101.35.240.114:88/live.php?id=CCTV12",
@@ -35,10 +29,22 @@
     "http://101.35.240.114:88/live.php?id=西藏卫视",
     "http://101.35.240.114:88/live.php?id=贵州卫视",
     "http://101.35.240.114:88/live.php?id=贵州卫视4K",
+    "http://101.35.240.114:88/live.php?id=重温经典",
     "http://101.35.240.114:88/live.php?id=陕西卫视",
     "http://101.35.240.114:88/phenix.php?id=fhhk",
     "http://101.35.240.114:88/phenix.php?id=fhzw",
     "http://101.35.240.114:88/phenix.php?id=fhzx",
+    "http://8.138.7.223/tv/api.php?id=hnws4k",
+    "http://8.138.7.223/tv/jsws4k.php",
+    "https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8",
+    "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8"
+  ],
+  "manual_dead": [
+    "http://play.kankanlive.com/live/1698234869325962.m3u8"
+  ],
+  "dead": [
+    "http://1.94.31.214/php/hebei.php?id=hbys",
+    "http://1.94.31.214/php/hebei.php?id=sekj",
     "http://104.152.209.49:8181/720p/ahws.m3u8",
     "http://104.152.209.49:8181/720p/bjws.m3u8",
     "http://104.152.209.49:8181/720p/gefwq.m3u8",
@@ -175,8 +181,6 @@
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws",
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd",
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq",
-    "http://8.138.7.223/tv/api.php?id=hnws4k",
-    "http://8.138.7.223/tv/jsws4k.php",
     "http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000007000010004/index.m3u8?channel-id=bestzb&Contentid=5000000007000010004&livemode=1&stbId=3",
     "http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000010000017540/index.m3u8?channel-id=bestzb&Contentid=5000000010000017540&livemode=1&stbId=3",
     "http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000010000032212/index.m3u8?channel-id=bestzb&Contentid=5000000010000032212&livemode=1&stbId=3",

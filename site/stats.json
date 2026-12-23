@@ -1,68 +1,61 @@
 {
   "stats": {
-    "generated_at": "2026-12-22 10:26",
-    "source": "https://vod-relay-index.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
-    "streams": 3091,
-    "channels": 2234,
-    "groups": 14,
-    "logo_coverage": 27
+    "generated_at": "2026-12-23 20:28",
+    "source": "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
+    "streams": 1395,
+    "channels": 571,
+    "groups": 12,
+    "logo_coverage": 61,
+    "permanent_streams": 861
   },
   "groups": [
     [
       "央视频道",
-      362
+      383
     ],
     [
       "卫视频道",
-      408
-    ],
-    [
-      "港澳台",
-      81
-    ],
-    [
-      "4K/8K超高清",
-      58
-    ],
-    [
-      "体育",
-      30
-    ],
-    [
-      "咪咕频道",
-      42
-    ],
-    [
-      "少儿动漫",
-      32
-    ],
-    [
-      "纪录科教",
-      22
-    ],
-    [
-      "音乐戏曲",
-      18
-    ],
-    [
-      "影视剧场",
-      158
-    ],
-    [
-      "网络直播",
-      96
+      366
     ],
     [
       "陕西频道",
+      138
+    ],
+    [
+      "陕西IPTV专区",
+      122
+    ],
+    [
+      "港澳台",
+      53
+    ],
+    [
+      "4K/8K超高清",
+      24
+    ],
+    [
+      "体育",
       67
+    ],
+    [
+      "少儿动漫",
+      30
+    ],
+    [
+      "纪录科教",
+      42
+    ],
+    [
+      "音乐戏曲",
+      12
+    ],
+    [
+      "影视剧场",
+      100
     ],
     [
       "春晚专题",
       58
-    ],
-    [
-      "其他频道",
-      1659
     ]
   ]
 }

@@ -11,6 +11,7 @@
     IPTV_TITLE       订阅页标题
 """
 
+import html
 import ipaddress
 import json
 import os
@@ -28,7 +29,7 @@ SCRIPTS = ROOT / "scripts"
 SITE = ROOT / "site"
 
 SOURCE_URL = os.environ.get("IPTV_SOURCE_URL") or (
-    "https://vod-relay-index.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY"
+    "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY"
 )
 EPG_URL = os.environ.get("IPTV_EPG_URL") or "https://live.fanmingming.com/e.xml"
 LOGO_BASE = "https://live.fanmingming.com/tv/"
@@ -145,6 +146,7 @@ def fetch_source():
 def clean_url(raw):
     """去掉源里的备注和空白，只保留可用的 http(s) 地址。"""
     url = raw.strip().split()[0] if raw.strip() else ""
+    url = html.unescape(url)  # 还原源站里的 &amp; 等 HTML 实体
     url = url.split("$")[0].strip()  # 形如 xxx.m3u8$可回放
     if url.endswith("?"):
         url = url[:-1]
@@ -163,7 +165,12 @@ def parse_extinf(line):
     display = line.rsplit(",", 1)[-1].strip()
     if not name:
         name = display
-    return {"name": name, "display": display or name, "group": group}
+    return {
+        "name": name,
+        "display": display or name,
+        "group": group,
+        "ua": attr("http-user-agent"),
+    }
 
 
 def parse_m3u(text):
@@ -389,16 +396,17 @@ def load_permanent():
 
 def save_permanent(items):
     """把永久保底清单写回文件，按 (name, url) 去重，保留各自原分组。"""
-    seen = set()
-    unique = []
+    by_key = {}
     for e in items:
         key = (e["name"], e["url"])
-        if key in seen:
-            continue
-        seen.add(key)
-        if not e.get("group") or e["group"] == "未分组":
-            e["group"] = PERMANENT_GROUP
-        unique.append(e)
+        prev = by_key.get(key)
+        if prev is None:
+            if not e.get("group") or e["group"] == "未分组":
+                e["group"] = PERMANENT_GROUP
+            by_key[key] = e
+        elif not prev.get("ua") and e.get("ua"):
+            prev["ua"] = e["ua"]  # 重复条目里优先保留带 UA 的版本
+    unique = list(by_key.values())
     PERMANENT_FILE.write_text(render_m3u(unique), encoding="utf-8", newline="\n")
     return unique
 
@@ -504,6 +512,8 @@ def render_m3u(entries, with_logo=True):
         if with_logo and e.get("logo"):
             attrs += f' tvg-logo="{esc(e["logo"])}"'
         attrs += f' group-title="{esc(e["group"])}"'
+        if e.get("ua"):
+            attrs += f' http-user-agent="{esc(e["ua"])}"'
         lines.append(f"#EXTINF:{attrs},{esc(e['display'])}")
         lines.append(e["url"])
     return "\n".join(lines) + "\n"
@@ -654,16 +664,17 @@ def main():
     # 合并永久保底条目：上游丢失也不减
     entries = entries + permanent
 
-    # 去重：同一频道 + 同一线路只保留第一条
-    seen = set()
-    unique = []
+    # 去重：同一频道 + 同一线路只保留第一条；重复条目只补充缺失的 UA
+    by_key = {}
     for e in entries:
         key = (e["name"], e["url"])
-        if key in seen:
-            continue
-        seen.add(key)
-        e["logo"] = match_logo(e["name"], logo_index)
-        unique.append(e)
+        prev = by_key.get(key)
+        if prev is None:
+            e["logo"] = match_logo(e["name"], logo_index)
+            by_key[key] = e
+        elif not prev.get("ua") and e.get("ua"):
+            prev["ua"] = e["ua"]
+    unique = list(by_key.values())
 
     # 排序：分组顺序 → 置顶清单 → 自然排序（数字按数值）→ 同频道内按测速由快到慢
     pin_map = load_channel_order()

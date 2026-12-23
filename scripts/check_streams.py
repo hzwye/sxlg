@@ -14,6 +14,7 @@
 """
 
 import argparse
+import html
 import json
 import os
 import re
@@ -34,20 +35,28 @@ def collect_urls(src):
     if not src.exists():
         raise SystemExit(f"找不到 {src.name}，请先运行 build.py")
     urls = []
+    ua_map = {}
+    pending_ua = ""
     for line in src.read_text(encoding="utf-8").splitlines():
         line = line.strip()
-        if line and not line.startswith("#") and re.match(r"^https?://", line):
+        if line.startswith("#EXTINF"):
+            m = re.search(r'http-user-agent="([^"]*)"', line)
+            pending_ua = m.group(1) if m else ""
+        elif line and not line.startswith("#") and re.match(r"^https?://", line):
             urls.append(line)
-    return list(dict.fromkeys(urls))
+            if pending_ua:
+                ua_map[line] = html.unescape(pending_ua)
+            pending_ua = ""
+    return list(dict.fromkeys(urls)), ua_map
 
 
-def check(url, timeout):
+def check(url, timeout, ua=None):
     """返回 (url, ok, reason)。用 curl 探测（比 urllib 更少被网络策略拦截）。"""
     try:
         proc = subprocess.run(
             ["curl", "-sS", "-o", os.devnull, "-w", "%{http_code}", "-k",
              "--max-time", str(timeout), "-r", "0-511",
-             "-A", UA, url],
+             "-A", ua or UA, url],
             capture_output=True, text=True, timeout=timeout + 4,
         )
         code = proc.stdout.strip()
@@ -67,8 +76,8 @@ def main():
     args = ap.parse_args()
 
     src = SCRIPTS / "source_cache.m3u" if args.source == "cache" else ROOT / "site" / "live.m3u"
-    urls = collect_urls(src)
-    perm = set(collect_urls(PERMANENT)) if PERMANENT.exists() else set()
+    urls, ua_map = collect_urls(src)
+    perm = set(collect_urls(PERMANENT)[0]) if PERMANENT.exists() else set()
     if perm:
         urls = [u for u in urls if u not in perm]
     print(f"[check] 待检测 {len(urls)} 条线路（源 {src.name}，跳过永久保底 {len(perm)} 条），并发 {args.workers}，超时 {args.timeout}s，重试 {args.retries} 轮", flush=True)
@@ -79,7 +88,7 @@ def main():
         dead = []
         done = 0
         with ThreadPoolExecutor(max_workers=args.workers) as ex:
-            futures = {ex.submit(check, u, args.timeout): u for u in todo}
+            futures = {ex.submit(check, u, args.timeout, ua_map.get(u)): u for u in todo}
             for fut in as_completed(futures):
                 url, ok, reason = fut.result()
                 done += 1
