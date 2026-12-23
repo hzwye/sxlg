@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IPTV 项目完整总结</title>
+<style>
+:root{--bg:#0f1420;--card:#1a2130;--line:#2b3446;--text:#e8edf5;--muted:#9aa7bb;--accent:#5b9dff;--accent2:#38d6a0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:32px;margin:0 0 6px}
+h2{font-size:20px;margin:36px 0 14px;padding-left:12px;border-left:4px solid var(--accent)}
+h3{font-size:16px;margin:22px 0 10px;color:var(--accent2)}
+.sub{color:var(--muted);margin:0 0 28px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:14px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;background:#151c2a}
+tr:last-child td{border-bottom:0}
+code{background:#101725;border:1px solid var(--line);border-radius:5px;padding:2px 6px;color:var(--accent2);font-size:13px;word-break:break-all}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+ul,ol{padding-left:22px;color:var(--text)}
+li{margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat b{display:block;font-size:26px;color:var(--accent)}
+.stat span{color:var(--muted);font-size:13px}
+.note{background:#1d2638;border-left:4px solid var(--accent2);border-radius:8px;padding:12px 16px;margin:14px 0;font-size:14px}
+.foot{color:#6f7d92;font-size:12px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>IPTV 项目完整总结</h1>
+<p class="sub">基于自有节目源搭建 · 本地目录 <code>my-iptv/</code> · GitHub 仓库 <code>hzwye/sxlg</code> · 更新于 2026-12-23 13:05</p>
+
+<h2>一、项目与访问入口</h2>
+<p>参考 <a href="https://github.com/hzwye/fanmingming-IPTV">fanmingming-IPTV</a> 工作流，用自有源 <code>https://vod-relay-index.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY</code> 搭建。项目已打包为 <code>my-iptv.zip</code> 并上传资料库（<a href="https://www.workbuddy.cn/space/d/atO3EfFNLOytL5K8g6Hr75">下载链接</a>），另有 <code>一键启动.bat</code> 与 <code>新电脑使用说明.md</code> 便于迁移。</p>
+<table>
+<tr><th>线上地址</th><th>内容</th></tr>
+<tr><td><a href="https://hzwye.github.io/sxlg/live.m3u">/live.m3u</a></td><td>完整版订阅（236775 B / 1265 条）</td></tr>
+<tr><td><a href="https://hzwye.github.io/sxlg/lite.m3u">/lite.m3u</a></td><td>精简版，每频道优选 1 条（87801 B）</td></tr>
+<tr><td><a href="https://hzwye.github.io/sxlg/permanent.m3u">/permanent.m3u</a></td><td>陕西 IPTV 及同网段保底版（160495 B / 853 条）</td></tr>
+<tr><td><a href="https://hzwye.github.io/sxlg/">订阅说明页</a></td><td>一键复制各订阅地址与 EPG</td></tr>
+<tr><td><a href="https://hzwye.github.io/sxlg/playtest.html">/playtest.html</a></td><td>播放级图形测试报告</td></tr>
+</table>
+
+<div class="grid">
+  <div class="stat"><b>1265</b><span>可用线路</span></div>
+  <div class="stat"><b>505</b><span>频道数量</span></div>
+  <div class="stat"><b>12</b><span>频道分组</span></div>
+  <div class="stat"><b>62%</b><span>台标覆盖率</span></div>
+  <div class="stat"><b>853</b><span>永久保底线路</span></div>
+</div>
+<p class="sub">分组分布：央视频道 356、卫视频道 333、陕西频道 138、陕西IPTV专区 122、体育 65、影视剧场 61、春晚专题 58、港澳台 50、少儿动漫 29、纪录科教 27、4K/8K 17、音乐戏曲 9。已隐藏「网络直播」「其他频道」。</p>
+
+<h2>二、配置体系（scripts/）</h2>
+<table>
+<tr><th>文件</th><th>作用</th></tr>
+<tr><td><code>build.py</code></td><td>核心构建：拉源 → 分组规则 → 咪咕编号 → 保底合并 → 过滤/黑名单 → 速度排序 → 输出 <code>site/</code></td></tr>
+<tr><td><code>sources.json</code> / <code>extra_sources.m3u</code></td><td>主源列表；网上搜集的同频段补充源（578 条 / 222 频道）</td></tr>
+<tr><td><code>permanent_hosts.json</code></td><td>保底网段：<code>39.134.24.0/24</code>、<code>39.134.65/66.0/24</code>、<code>39.135.138.0/24</code>（限 /PLTV/）、<code>2409:8087:7000::/52</code>、<code>dbiptv.sn.chinamobile.com</code></td></tr>
+<tr><td><code>permanent.m3u</code></td><td>永久保底清单 853 条，只增不减、豁免黑名单</td></tr>
+<tr><td><code>dead_urls.json</code></td><td>黑名单 <code>dead</code> 530 条、<code>manual_dead</code> 1 条、<code>_keep</code> 0 条；备份 <code>dead_urls.json.bak</code>（旧 934 条）</td></tr>
+<tr><td><code>group_rules.json</code></td><td>关键词归类 / 合并 / 隐藏 / 改名 / 分组顺序</td></tr>
+<tr><td><code>channel_order.json</code> / <code>channel_filter.json</code></td><td>18 个置顶频道；无中文频道白名单 32 个，其余英文/乱码屏蔽</td></tr>
+<tr><td><code>logos.json</code> / <code>speed_scores.json</code></td><td>930 个台标索引；687 条线路 TTFB 首字节测速分数</td></tr>
+<tr><td><code>check_streams.py</code> / <code>speed_test.py</code> / <code>playtest.py</code></td><td>测活（多轮确认）、测速、播放级分片校验</td></tr>
+</table>
+
+<h2>三、关键机制</h2>
+<ol>
+<li><b>自然排序 + 置顶</b>：CCTV-1/2/10 按数值排，18 个频道置顶，陕西频道按省→市→县分层。</li>
+<li><b>永久保底</b>：陕西 IPTV 及同网段线路豁免黑名单与英文过滤，上游新增自动并入、上游丢失不减；测活脚本跳过保底线路。</li>
+<li><b>网上同频段扩展</b>：从 GitHub / Gitee 共 7 份公开陕西移动清单提取 578 条 / 222 频道，归一化频道名后作为固定补充源并入构建，保底从 275 → 853 条。</li>
+<li><b>咪咕编号</b>：<code>咪咕直播 01~11</code>、<code>咪咕视频 01~13</code> 按节目 ID 升序编号，每个 ID 为独立频道，后续新增自动续号。</li>
+<li><b>速度优先</b>：同频道内按实测首字节时间升序，最快的排第 1，<code>lite.m3u</code> 也挑最快的一条。</li>
+<li><b>播放级测试</b>：拉取前 64KB 并解析首个媒体分片，校验 MPEG-TS / fMP4；328 频道通过 150 个（45.7%），陕西频道 54 个系本机网络不可达（用户网络下正常，已保底）。</li>
+</ol>
+
+<h2>四、自动部署</h2>
+<ul>
+<li><code>.github/workflows/update.yml</code> 已改为官方 <code>configure-pages@v5</code> + <code>upload-pages-artifact@v3</code> + <code>deploy-pages@v4</code></li>
+<li>Pages Source 已切为 <code>workflow (GitHub Actions)</code>，状态 <code>built</code>，最近运行均 <code>success</code></li>
+<li><b>自动</b>：每天北京时间 02:00（<code>cron: 0 18 * * *</code>）；<b>手动</b>：Actions →「更新 IPTV 订阅」→ Run workflow，约 40 秒</li>
+<li>Pages CDN <code>max-age=600</code>，部署后最长等 10 分钟；验证可加 <code>?t=时间戳</code></li>
+<li>GitHub 根目录 <code>README.md</code> 已清空（0 字节），本地 11409 字节保留</li>
+</ul>
+
+<h2>五、常用操作与提醒</h2>
+<ul>
+<li>新增节目源：改 <code>scripts/sources.json</code> 的 <code>sources</code> 数组；新增保底 IP：改 <code>permanent_hosts.json</code></li>
+<li>误杀救回：URL 移入 <code>dead_urls.json</code> 的 <code>_keep</code>；手动屏蔽放 <code>manual_dead</code></li>
+<li>改速度排名：本地跑 <code>python scripts/speed_test.py</code> 后同步 <code>speed_scores.json</code>（勿放 Actions，海外 runner 测国内线路不准）</li>
+<li>网页改 GitHub 上 JSON 后<b>不会自动重建</b>，需点一次 Run workflow</li>
+</ul>
+<div class="note">两处遗留：<code>playtest.html</code> 仍是旧 328 频道报告（未含本次新增 177 频道），需要可重跑 <code>playtest.py</code> 刷新；对话中出现过的 PAT 建议撤销重建，保留 Workflows / Actions / Pages 读写权限。</div>
+
+<div class="foot">本文档位于 GitHub 仓库 <code>site/summary.html</code>，可直接在 GitHub 网页点击 Edit 修改；每次自动构建只覆盖订阅文件，不会改动本页。</div>
+</div>
+</body>
+</html>
