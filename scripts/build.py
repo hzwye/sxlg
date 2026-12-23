@@ -38,6 +38,8 @@ FILTER_FILE = SCRIPTS / "channel_filter.json"
 SOURCES_FILE = SCRIPTS / "sources.json"
 DEAD_FILE = SCRIPTS / "dead_urls.json"
 RULES_FILE = SCRIPTS / "group_rules.json"
+PERMANENT_FILE = SCRIPTS / "permanent.m3u"
+PERMANENT_GROUP = "陕西频道"  # 该组永久保底：不受黑名单影响，上游新增自动并入，上游丢失不减
 
 GROUP_ORDER = [
     "央视频道", "卫视频道", "陕西频道", "港澳台", "4K/8K超高清", "体育", "央视精选",
@@ -310,6 +312,31 @@ def load_channel_filter():
         return set()
 
 
+def load_permanent():
+    """读取永久保底清单（陕西频道），只增不减；返回 [{name,display,group,url}]。"""
+    if not PERMANENT_FILE.exists():
+        return []
+    items = parse_m3u(PERMANENT_FILE.read_text(encoding="utf-8"))
+    for e in items:
+        e["group"] = PERMANENT_GROUP
+    return items
+
+
+def save_permanent(items):
+    """把永久保底清单写回文件，按 (name, url) 去重。"""
+    seen = set()
+    unique = []
+    for e in items:
+        key = (e["name"], e["url"])
+        if key in seen:
+            continue
+        seen.add(key)
+        e["group"] = PERMANENT_GROUP
+        unique.append(e)
+    PERMANENT_FILE.write_text(render_m3u(unique), encoding="utf-8", newline="\n")
+    return unique
+
+
 def load_dead_urls():
     """读取失效线路黑名单，_keep 里的 URL 视为救回、不剔除。"""
     if not DEAD_FILE.exists():
@@ -508,18 +535,29 @@ def main():
     entries = apply_group_rules(entries, rules)
     log("分组规则已应用")
 
-    # 屏蔽英文/乱码频道（无中文且不在白名单）
+    # 陕西频道永久保底：把上游现有陕西频道并入 permanent.m3u（只增不减）
+    upstream_perm = [e for e in entries if e["group"] == PERMANENT_GROUP]
+    permanent = save_permanent(load_permanent() + upstream_perm)
+    log(f"永久保底 {PERMANENT_GROUP}：{len(permanent)} 条（本次上游提供 {len(upstream_perm)} 条）")
+
+    # 屏蔽英文/乱码频道（无中文且不在白名单）；永久保底组豁免
     keep = load_channel_filter()
     before = len(entries)
-    entries = [e for e in entries if not is_garbled(e["name"], e["display"], keep)]
+    entries = [
+        e for e in entries
+        if e["group"] == PERMANENT_GROUP or not is_garbled(e["name"], e["display"], keep)
+    ]
     log(f"屏蔽英文/乱码频道：移除 {before - len(entries)} 条线路")
 
-    # 剔除测活失败的线路
+    # 剔除测活失败的线路；永久保底组豁免
     dead = load_dead_urls()
     if dead:
         before = len(entries)
-        entries = [e for e in entries if e["url"] not in dead]
+        entries = [e for e in entries if e["group"] == PERMANENT_GROUP or e["url"] not in dead]
         log(f"剔除失效线路：移除 {before - len(entries)} 条")
+
+    # 合并永久保底条目：上游丢失也不减
+    entries = entries + permanent
 
     # 去重：同一频道 + 同一线路只保留第一条
     seen = set()
