@@ -18,7 +18,7 @@ import re
 import sys
 import unicodedata
 import urllib.request
-from collections import Counter, OrderedDict
+from collections import Counter, OrderedDict, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -44,6 +44,7 @@ PERMANENT_FILE = SCRIPTS / "permanent.m3u"
 PERMANENT_HOSTS_FILE = SCRIPTS / "permanent_hosts.json"
 SPEED_FILE = SCRIPTS / "speed_scores.json"  # 线路首字节响应时间（秒），越小越快
 PERMANENT_GROUP = "陕西频道"  # 该组永久保底：不受黑名单影响，上游新增自动并入，上游丢失不减
+MIGU_BASE_NAMES = {"咪咕直播", "咪咕视频"}  # 陕西 IPTV 中每个节目 ID 是独立频道，需按序号区分
 
 GROUP_ORDER = [
     "央视频道", "卫视频道", "陕西频道", "港澳台", "4K/8K超高清", "体育", "央视精选",
@@ -352,6 +353,29 @@ def match_permanent_host(url, hosts):
         return False
 
 
+def disambiguate_migu_channels(items):
+    """咪咕直播/视频的不同节目 ID 是不同频道，按节目 ID 升序标两位序号。"""
+    ids_by_name = defaultdict(set)
+    for e in items:
+        if e["name"] in MIGU_BASE_NAMES:
+            m = re.search(r"/PLTV/\d+/224/(\d+)/", e["url"])
+            if m:
+                ids_by_name[e["name"]].add(m.group(1))
+    label = {}
+    for name, pids in ids_by_name.items():
+        for idx, pid in enumerate(sorted(pids), 1):
+            label[(name, pid)] = f"{name} {idx:02d}"
+    for e in items:
+        if e["name"] in MIGU_BASE_NAMES:
+            m = re.search(r"/PLTV/\d+/224/(\d+)/", e["url"])
+            if m:
+                new_name = label.get((e["name"], m.group(1)))
+                if new_name:
+                    e["name"] = new_name
+                    e["display"] = new_name
+    return items
+
+
 def load_permanent():
     """读取永久保底清单（陕西频道及同 IP 段/域名），保留原分组，只增不减。"""
     if not PERMANENT_FILE.exists():
@@ -589,6 +613,7 @@ def main():
     logo_index = load_logo_index()
 
     entries = parse_m3u(raw_text)
+    entries = disambiguate_migu_channels(entries)
     log(f"解析出 {len(entries)} 条线路")
 
     # 应用分组规则（关键词归类 → 合并 → 隐藏 → 改名）
@@ -604,7 +629,7 @@ def main():
         if (e["group"] == PERMANENT_GROUP or match_permanent_host(e["url"], hosts))
         and not is_garbled(e["name"], e["display"], keep)
     ]
-    permanent = save_permanent(load_permanent() + upstream_perm)
+    permanent = save_permanent(disambiguate_migu_channels(load_permanent() + upstream_perm))
     perm_urls = {e["url"] for e in permanent}
     log(f"永久保底（陕西频道 + 同 IP 段/域名）：{len(permanent)} 条（本次上游命中 {len(upstream_perm)} 条）")
 
