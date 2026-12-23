@@ -536,6 +536,7 @@ ol li{{margin:7px 0}}
     <h2>订阅地址</h2>
     <div class="link"><code id="u1">live.m3u</code><button onclick="copy('u1')">复制完整版</button></div>
     <div class="link"><code id="u2">lite.m3u</code><button onclick="copy('u2')">复制精简版</button></div>
+    <div class="link"><code id="u4">permanent.m3u</code><button onclick="copy('u4')">复制保底版</button></div>
     <div class="link"><code id="u3">{EPG_URL}</code><button onclick="copy('u3')">复制 EPG</button></div>
   </div>
 
@@ -549,7 +550,7 @@ ol li{{margin:7px 0}}
     <ol>
       <li>复制上面的订阅地址，粘贴到支持 m3u 的播放器（如 VLC、PotPlayer、IPTV Pro、Tivimate）。</li>
       <li>同时填入 EPG 地址即可显示节目单；台标已写入 m3u，无需额外配置。</li>
-      <li>完整版保留每个频道的多条备选线路；精简版每频道只留一条最优线路，加载更快。</li>
+      <li>完整版保留每个频道的多条备选线路；精简版每频道只留一条最优线路；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
       <li>订阅链接是静态文件，源站更新后由定时任务自动重新生成。</li>
     </ol>
   </div>
@@ -560,6 +561,7 @@ ol li{{margin:7px 0}}
 function abs(name){{return new URL(name,location.href).href}}
 document.getElementById('u1').textContent=abs('live.m3u');
 document.getElementById('u2').textContent=abs('lite.m3u');
+document.getElementById('u4').textContent=abs('permanent.m3u');
 function copy(id){{
   const t=document.getElementById(id).textContent;
   navigator.clipboard.writeText(t).then(()=>alert('已复制：'+t));
@@ -651,8 +653,15 @@ def main():
             best[e["name"]] = e
     lite = sorted(best.values(), key=lambda e: channel_sort_key(e, pin_map))
 
+    # 保底版：只包含永久保底线路（陕西频道及同 IP 段/域名），可单独访问
+    logo_by_url = {e["url"]: e["logo"] for e in unique}
+    for e in permanent:
+        e["logo"] = logo_by_url.get(e["url"], match_logo(e["name"], logo_index))
+    permanent_full = sorted(permanent, key=full_sort_key)
+
     (SITE / "live.m3u").write_text(render_m3u(full), encoding="utf-8", newline="\n")
     (SITE / "lite.m3u").write_text(render_m3u(lite), encoding="utf-8", newline="\n")
+    (SITE / "permanent.m3u").write_text(render_m3u(permanent_full), encoding="utf-8", newline="\n")
 
     groups = Counter(e["group"] for e in full)
     groups = sorted(groups.items(), key=lambda x: (group_rank(x[0]), -x[1]))
@@ -663,6 +672,7 @@ def main():
         channels=len(best),
         groups=len(groups),
         logo_coverage=round(sum(1 for e in full if e["logo"]) / max(1, len(full)) * 100),
+        permanent_streams=len(permanent_full),
     )
     (SITE / "stats.json").write_text(
         json.dumps({"stats": stats, "groups": groups}, ensure_ascii=False, indent=2),
