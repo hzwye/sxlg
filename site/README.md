@@ -3,7 +3,7 @@
 参照 [fanmingming-IPTV](https://github.com/hzwye/fanmingming-IPTV) 的工作流搭建的个人订阅项目：
 把原始节目源加工成带 **EPG 节目单 + 台标 + 分组** 的 m3u，托管在 GitHub Pages 上，每天自动更新。
 
-默认节目源：`https://vod-relay-index.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY`
+默认节目源：`https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY`
 
 ## 目录结构
 
@@ -20,8 +20,9 @@
 │   └── source_cache.m3u   # 源站不可用时的回退缓存（首次运行后生成）
 ├── .github/workflows/update.yml  # 每天 02:00（北京时间）自动重建并发布
 ├── site/                  # 构建产物（由 Actions 直接部署到 Pages）
-│   ├── live.m3u           # 完整版：每个频道保留多条备选线路
-│   ├── lite.m3u           # 精简版：每个频道只留一条最优线路
+│   ├── live.m3u / live.txt       # 完整版：每个频道保留多条备选线路
+│   ├── lite.m3u / lite.txt       # 精简版：每个频道只留一条最优线路
+│   ├── permanent.m3u / .txt      # 保底版：陕西 IPTV 及同 IP 段线路
 │   ├── index.html         # 订阅说明页
 │   └── stats.json         # 统计信息
 └── README.md
@@ -53,9 +54,11 @@ python scripts/build.py
    ```
    https://<你的用户名>.github.io/<仓库名>/live.m3u
    https://<你的用户名>.github.io/<仓库名>/lite.m3u
+   https://<你的用户名>.github.io/<仓库名>/live.txt
+   https://<你的用户名>.github.io/<仓库名>/lite.txt
    ```
 
-   说明页：`https://<你的用户名>.github.io/<仓库名>/`
+   m3u 用于 VLC / PotPlayer / IPTV Pro / Tivimate；txt（`#genre#` 分组格式，线路附 `|User-Agent=`）用于 TVBox / FongMi / APTV。说明页：`https://<你的用户名>.github.io/<仓库名>/`
 
 之后 Actions 会每天北京时间 02:00 自动重建并发布，无需手动维护。想立即更新随时去 Actions 点 `Run workflow`。
 
@@ -68,7 +71,7 @@ python scripts/build.py
 ```json
 {
   "sources": [
-    "https://vod-relay-index.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
+    "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
     "https://另一个源地址/live.m3u"
   ]
 }
