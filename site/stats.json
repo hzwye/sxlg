@@ -1,17 +1,17 @@
 {
   "stats": {
-    "generated_at": "2026-12-25 21:26",
+    "generated_at": "2026-12-25 21:37",
     "source": "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
-    "streams": 1870,
+    "streams": 1867,
     "channels": 418,
     "groups": 12,
     "logo_coverage": 74,
-    "permanent_streams": 1272
+    "permanent_streams": 1314
   },
   "groups": [
     [
       "央视频道",
-      571
+      568
     ],
     [
       "卫视频道",

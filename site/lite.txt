@@ -317,7 +317,7 @@ MBC体育,http://211.33.246.4:32954/cj_live/myStream.sdp/chunklist_w517347500.m3
 劲爆体育,http://[2409:8087:7001:20:3::6]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226239/index.m3u8
 北京冬奥纪实,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226232/index.m3u8
 台球,http://39.134.24.24/PLTV/88888888/224/3221226009/index.m3u8
-天津体育,http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
+天津体育,http://129.204.52.87:1800/proxy/tianjin-sports.m3u8
 广东体育,https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8
 广东高尔夫,http://39.134.24.24/PLTV/88888888/224/3221225851/index.m3u8
 武术世界,http://live.dxhmt.cn:9080/live/yshnpre.m3u8
@@ -376,7 +376,7 @@ RT Documentary(英语纪录),https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m
 沈腾电影,http://222.186.39.21:35466/huya/11601968
 浙江教科影视,http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
 电影_洪金宝,http://8.155.43.98:35455/huya/11279251
-电影_港片,http://8.155.43.98:35455/huya/11602043|User-Agent=okhttp/3.15
+电影_港片,http://1.14.124.206:35455/huya/11602043
 神乐剧场,https://tc-tc2-interact.douyucdn2.cn/dyliveflv1/85894rmovieChow_900p.m3u8
 神乐剧院,https://tc-tc2-interact.douyucdn2.cn/dyliveflv1a/122402rK7MO9bXSq_900.m3u8
 精彩电影,http://39.134.24.24/PLTV/88888888/224/3221225811/index.m3u8
@@ -388,8 +388,8 @@ RT Documentary(英语纪录),https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m
 高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002065/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 黄渤电影,http://222.186.39.21:35466/huya/11352876
 黑莓电影,https://epg.pw/stream/ffcb6572863f0745a7369fbd9d901f1dfd0ab8fab8bad8bebb4e01c90b303c47.m3u8
-周润发电影,http://192.151.150.154/live/lbzrf.m3u8
-林正英影院,http://192.151.150.154/live/lblzy.m3u8
+周润发电影,http://198.204.228.26/live/lbzrf.m3u8
+林正英影院,http://198.204.228.26/live/lblzy.m3u8
 春晚专题,#genre#
 1983年春晚,https://alimov2.a.kwimgs.com/upic/2022/01/31/15/BMjAyMjAxMzExNTU5MTRfNDAzMDAxOTlfNjYyNzMxNjcwMjBfMF8z_b_Beb3bda599f76c60c463c433ca7460153.mp4
 1984年春晚,http://txmov2.a.kwimgs.com/upic/2022/01/31/15/BMjAyMjAxMzExNTU5NTRfNDAzMDAxOTlfNjYyNzMyMzg3MTRfMF8z_b_B192356dadbc90d207ba16964d4c2914c.mp4
