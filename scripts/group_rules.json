@@ -5,7 +5,10 @@
   "keyword_move": [
     {"match": "IHOT", "to": "陕西IPTV专区"},
     {"match": "NewTV", "to": "陕西IPTV专区"},
-    {"match": "CHC", "to": "央视频道"}
+    {"match": "CHC", "to": "央视频道"},
+    {"match": "SiTV", "to": "陕西IPTV专区"},
+    {"match": "都市剧场", "to": "陕西IPTV专区"},
+    {"match": "游戏风云", "to": "陕西IPTV专区"}
   ],
 
   "_merge_用法": "把 key 分组整体并入 value 分组。例：\"春晚专题\": \"影视剧场\" 表示把春晚专题并入影视剧场。",
