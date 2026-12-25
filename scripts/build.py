@@ -91,6 +91,8 @@ LOGO_ALIASES = {
     "tvb翡翠": "TVB翡翠台.png",
     "无线新闻": "无线新闻台.png",
     "香港卫视": "香港卫视.png",
+    "中央新影发现之旅": "发现之旅.png",
+    "中央新影老故事": "老故事.png",
 }
 
 # CCTV 数字频道标准中文名（与 LOGO_ALIASES 一致）：把 CCTV-15 / CCTV15 / CCTV-15_音乐 等
@@ -332,13 +334,21 @@ def load_group_rules():
 
 
 def apply_group_rules(entries, rules):
-    """按固定顺序处理分组：关键词归类 → 合并 → 隐藏 → 改名。"""
+    """按固定顺序处理分组：关键词归类 → 合并 → 隐藏 → 改名。
+
+    隐藏分组（其他频道/网络直播）里的条目不会被关键词规则移出去，
+    避免原本要隐藏的内容仅因名称含关键词而重新露出。
+    """
     global GROUP_ORDER
 
-    # 1) 按频道名关键词归类
+    hide = set(rules.get("hide") or [])
+
+    # 1) 按频道名关键词归类（跳过隐藏组）
     moves = rules.get("keyword_move") or []
     if moves:
         for e in entries:
+            if e["group"] in hide:
+                continue
             for rule in moves:
                 match = rule.get("match", "")
                 to = rule.get("to", "")
@@ -349,14 +359,15 @@ def apply_group_rules(entries, rules):
                     e["group"] = to
                     break
 
-    # 2) 合并分组
+    # 2) 合并分组（不把隐藏组条目并入其它组）
     for src, dst in (rules.get("merge") or {}).items():
+        if src in hide:
+            continue
         for e in entries:
             if e["group"] == src:
                 e["group"] = dst
 
     # 3) 隐藏分组（删除该组所有频道）
-    hide = set(rules.get("hide") or [])
     if hide:
         entries = [e for e in entries if e["group"] not in hide]
 

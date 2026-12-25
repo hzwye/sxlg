@@ -295,7 +295,7 @@ http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225763/inde
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225763/index.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="卫视频道",山西卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225763/1.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+#EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225821/index.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225754/index.m3u8
@@ -335,15 +335,15 @@ http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226229/inde
 http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226229/index.m3u8
 #EXTINF:-1 tvg-name="农林卫视" group-title="卫视频道",农林卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226229/index.m3u8
-#EXTINF:-1 tvg-name="兵器科技" group-title="卫视频道",兵器科技
+#EXTINF:-1 tvg-name="CCTV兵器科技" group-title="央视频道",CCTV兵器科技
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226975/index.m3u8
-#EXTINF:-1 tvg-name="电视指南" group-title="卫视频道",电视指南
+#EXTINF:-1 tvg-name="CCTV电视指南" group-title="央视频道",CCTV电视指南
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226987/index.m3u8
 #EXTINF:-1 tvg-name="快乐垂钓" group-title="卫视频道",快乐垂钓
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226805/index.m3u8
 #EXTINF:-1 tvg-name="快乐垂钓" group-title="卫视频道",快乐垂钓
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002264/index.m3u8/?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 tvg-name="老故事" group-title="卫视频道",老故事
+#EXTINF:-1 tvg-name="中央新影老故事" group-title="央视频道",中央新影老故事
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226236/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225802/1.m3u8
@@ -511,25 +511,25 @@ http://[2409:8087:7000:20::4]/dbiptv.sn.chinamobile.com/PLTV/88888888/224/322122
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226547/index.m3u8
 #EXTINF:-1 tvg-name="凤凰资讯" group-title="港澳台",凤凰资讯
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226546/index.m3u8
-#EXTINF:-1 tvg-name="动作电影" group-title="影视剧场",动作电影
+#EXTINF:-1 tvg-name="NewTV动作电影" group-title="陕西IPTV专区",NewTV动作电影
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002055/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="家庭影院" group-title="影视剧场",家庭影院
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002085/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="高清电影" group-title="影视剧场",高清电影
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002065/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 tvg-name="第一剧场" group-title="影视剧场",第一剧场
+#EXTINF:-1 tvg-name="CCTV-第一剧场" group-title="央视频道",CCTV-第一剧场
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226959/index.m3u8
-#EXTINF:-1 tvg-name="风云剧场" group-title="影视剧场",风云剧场
+#EXTINF:-1 tvg-name="CCTV-风云剧场" group-title="央视频道",CCTV-风云剧场
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226950/index.m3u8
-#EXTINF:-1 tvg-name="怀旧剧场" group-title="影视剧场",怀旧剧场
+#EXTINF:-1 tvg-name="CCTV-怀旧剧场" group-title="央视频道",CCTV-怀旧剧场
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226972/index.m3u8
-#EXTINF:-1 tvg-name="爱喜剧" group-title="影视剧场",爱喜剧
+#EXTINF:-1 tvg-name="IHOT爱喜剧" group-title="陕西IPTV专区",IHOT爱喜剧
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000010630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000010630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="高尔夫网球" group-title="体育",高尔夫网球
+#EXTINF:-1 tvg-name="CCTV-央视高网" group-title="央视频道",CCTV-央视高网
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226978/index.m3u8
-#EXTINF:-1 tvg-name="风云足球" group-title="体育",风云足球
+#EXTINF:-1 tvg-name="CCTV-风云足球" group-title="央视频道",CCTV-风云足球
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226984/index.m3u8
-#EXTINF:-1 tvg-name="爱体育" group-title="体育",爱体育
+#EXTINF:-1 tvg-name="IHOT爱体育" group-title="陕西IPTV专区",IHOT爱体育
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000290630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000290630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="少儿动漫",金鹰卡通
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225744/index.m3u8
@@ -545,9 +545,9 @@ http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/322
 http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226351/index.m3u8
 #EXTINF:-1 tvg-name="金鹰纪实" group-title="纪录科教",金鹰纪实
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226351/index.m3u8
-#EXTINF:-1 tvg-name="爱历史" group-title="纪录科教",爱历史
+#EXTINF:-1 tvg-name="IHOT爱历史" group-title="陕西IPTV专区",IHOT爱历史
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000150630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000150630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="风云音乐" group-title="音乐戏曲",风云音乐
+#EXTINF:-1 tvg-name="CCTV-风云音乐" group-title="央视频道",CCTV-风云音乐
 http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226953/index.m3u8
 #EXTINF:-1 tvg-name="SiTV欢笑剧场4K" group-title="陕西IPTV专区",SiTV欢笑剧场4K
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226582/index.m3u8
@@ -557,19 +557,19 @@ http://39.134.24.24/PLTV/88888888/224/3221226005/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226352/index.m3u8
 #EXTINF:-1 tvg-name="纯享4K" group-title="4K/8K超高清",纯享4K
 http://39.135.138.58:18890/PLTV/88888888/224/3221225786/index.m3u8
-#EXTINF:-1 tvg-name="NewTV武搏世界" group-title="体育",NewTV武搏世界
+#EXTINF:-1 tvg-name="NewTV武搏世界" group-title="陕西IPTV专区",NewTV武搏世界
 http://39.134.66.66/PLTV/88888888/224/3221225547/index.m3u8
-#EXTINF:-1 tvg-name="NewTV精品体育" group-title="体育",NewTV精品体育
+#EXTINF:-1 tvg-name="NewTV精品体育" group-title="陕西IPTV专区",NewTV精品体育
 http://39.134.66.66/PLTV/88888888/224/3221225526/index.m3u8
-#EXTINF:-1 tvg-name="NewTV精品体育" group-title="体育",NewTV精品体育
+#EXTINF:-1 tvg-name="NewTV精品体育" group-title="陕西IPTV专区",NewTV精品体育
 http://39.135.138.60:18890/PLTV/88888910/224/3221225709/index.m3u8
-#EXTINF:-1 tvg-name="NewTV超级体育" group-title="体育",NewTV超级体育
+#EXTINF:-1 tvg-name="NewTV超级体育" group-title="陕西IPTV专区",NewTV超级体育
 http://39.134.66.66/PLTV/88888888/224/3221225635/index.m3u8
-#EXTINF:-1 tvg-name="NewTV超级体育" group-title="体育",NewTV超级体育
+#EXTINF:-1 tvg-name="NewTV超级体育" group-title="陕西IPTV专区",NewTV超级体育
 http://39.135.138.59:18890/PLTV/88888910/224/3221225622/index.m3u8
-#EXTINF:-1 tvg-name="NewTV超级体育" group-title="体育",NewTV超级体育
+#EXTINF:-1 tvg-name="NewTV超级体育" group-title="陕西IPTV专区",NewTV超级体育
 http://39.135.138.59:18890/PLTV/88888910/224/3221225648/index.m3u8
-#EXTINF:-1 tvg-name="NewTV超级体育" group-title="体育",NewTV超级体育
+#EXTINF:-1 tvg-name="NewTV超级体育" group-title="陕西IPTV专区",NewTV超级体育
 http://39.135.138.60:18890/PLTV/88888910/224/3221225767/index.m3u8
 #EXTINF:-1 tvg-name="体育赛事" group-title="体育",体育赛事
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226803/index.m3u8
@@ -589,7 +589,7 @@ http://39.134.24.24/PLTV/88888888/224/3221226009/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226348/index.m3u8
 #EXTINF:-1 tvg-name="广东高尔夫" group-title="体育",广东高尔夫
 http://39.134.24.24/PLTV/88888888/224/3221225851/index.m3u8
-#EXTINF:-1 tvg-name="NewTV武搏世界" group-title="体育",NewTV武搏世界
+#EXTINF:-1 tvg-name="NewTV武搏世界" group-title="陕西IPTV专区",NewTV武搏世界
 http://39.134.66.110/PLTV/88888888/224/3221225547/index.m3u8
 #EXTINF:-1 tvg-name="百视通体育" group-title="体育",百视通体育
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225850/index.m3u8
@@ -635,15 +635,15 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225848/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225849/index.m3u8
 #EXTINF:-1 tvg-name="百视通体育" group-title="体育",百视通体育
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225847/index.m3u8
-#EXTINF:-1 tvg-name="NewTV精品体育" group-title="体育",NewTV精品体育
+#EXTINF:-1 tvg-name="NewTV精品体育" group-title="陕西IPTV专区",NewTV精品体育
 http://39.134.66.110/PLTV/88888888/224/3221225526/index.m3u8
 #EXTINF:-1 tvg-name="精彩体育" group-title="体育",精彩体育
 http://39.134.24.24/PLTV/88888888/224/3221225809/index.m3u8
 #EXTINF:-1 tvg-name="精彩体育" group-title="体育",精彩体育
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226010/index.m3u8
-#EXTINF:-1 tvg-name="NewTV超级体育" group-title="体育",NewTV超级体育
+#EXTINF:-1 tvg-name="NewTV超级体育" group-title="陕西IPTV专区",NewTV超级体育
 http://39.134.66.110/PLTV/88888888/224/3221225635/index.m3u8
-#EXTINF:-1 tvg-name="NewTV超级体育" group-title="体育",NewTV超级体育
+#EXTINF:-1 tvg-name="NewTV超级体育" group-title="陕西IPTV专区",NewTV超级体育
 http://39.135.138.58:18890/PLTV/88888888/224/3221225622/index.m3u8?blog.ntnas.top
 #EXTINF:-1 tvg-name="足球" group-title="体育",足球
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226347/index.m3u8
@@ -745,7 +745,7 @@ http://39.134.24.24/PLTV/88888888/224/3221225796/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225771/index.m3u8
 #EXTINF:-1 tvg-name="山东卫视" group-title="卫视频道",山东卫视
 http://39.134.66.110/PLTV/88888888/224/3221225952/index.m3u8
-#EXTINF:-1 tvg-name="山东教育卫视" group-title="卫视频道",山东教育卫视
+#EXTINF:-1 tvg-name="山东教育" group-title="卫视频道",山东教育
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226238/index.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="卫视频道",山西卫视
 http://39.134.24.24/PLTV/88888888/224/3221225738/index.m3u8
@@ -765,7 +765,7 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225757/index.m3u8
 http://39.134.66.110/PLTV/88888888/224/3221225966/index.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="卫视频道",广西卫视
 http://39.134.24.24/PLTV/88888888/224/3221225594/index.m3u8
-#EXTINF:-1 tvg-name="新疆兵团卫视" group-title="卫视频道",新疆兵团卫视
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视频道",兵团卫视
 http://39.134.24.24/PLTV/88888888/224/3221225869/index.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
 http://39.134.24.24/PLTV/88888888/224/3221225790/index.m3u8
@@ -901,7 +901,7 @@ http://39.134.66.110/PLTV/88888888/224/3221225963/index.m3u8
 http://39.134.24.24/PLTV/88888888/224/3221225606/index.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="卫视频道",青海卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225794/index.m3u8
-#EXTINF:-1 tvg-name="青海安多卫视" group-title="卫视频道",青海安多卫视
+#EXTINF:-1 tvg-name="安多卫视" group-title="卫视频道",安多卫视
 http://39.134.24.24/PLTV/88888888/224/3221225875/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
 http://39.134.24.24/PLTV/88888888/224/3221225690/index.m3u8
@@ -1227,17 +1227,17 @@ http://39.134.24.24/PLTV/88888888/224/3221225867/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226213/index.m3u8
 #EXTINF:-1 tvg-name="优漫卡通" group-title="少儿动漫",优漫卡通
 http://39.135.138.59:18890/PLTV/88888910/224/3221225665/index.m3u8
-#EXTINF:-1 tvg-name="北京卡酷少儿" group-title="少儿动漫",北京卡酷少儿
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="少儿动漫",卡酷少儿
 http://39.134.24.24/PLTV/88888888/224/3221225598/index.m3u8
-#EXTINF:-1 tvg-name="北京卡酷少儿" group-title="少儿动漫",北京卡酷少儿
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="少儿动漫",卡酷少儿
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225743/index.m3u8
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="少儿动漫",卡酷少儿
 http://39.135.138.60:18890/PLTV/88888910/224/3221225677/index.m3u8
 #EXTINF:-1 tvg-name="哈哈炫动" group-title="少儿动漫",哈哈炫动
 http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226213/index.m3u8
-#EXTINF:-1 tvg-name="江苏优漫卡通" group-title="少儿动漫",江苏优漫卡通
+#EXTINF:-1 tvg-name="优漫卡通" group-title="少儿动漫",优漫卡通
 http://39.134.24.24/PLTV/88888888/224/3221225698/index.m3u8
-#EXTINF:-1 tvg-name="湖南金鹰卡通" group-title="少儿动漫",湖南金鹰卡通
+#EXTINF:-1 tvg-name="金鹰卡通" group-title="少儿动漫",金鹰卡通
 http://39.134.24.24/PLTV/88888888/224/3221225750/index.m3u8
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="少儿动漫",金鹰卡通
 http://39.135.138.59:18890/PLTV/88888910/224/3221225721/index.m3u8
@@ -1247,25 +1247,25 @@ http://39.134.66.110/PLTV/88888888/224/3221225529/index.m3u8
 http://39.134.66.66/PLTV/88888888/224/3221225529/index.m3u8
 #EXTINF:-1 tvg-name="黑莓动画" group-title="少儿动漫",黑莓动画
 http://39.135.138.59:18890/PLTV/88888910/224/3221225672/index.m3u8
-#EXTINF:-1 tvg-name="NewTV军旅剧场" group-title="影视剧场",NewTV军旅剧场
+#EXTINF:-1 tvg-name="NewTV军旅剧场" group-title="陕西IPTV专区",NewTV军旅剧场
 http://39.134.66.66/PLTV/88888888/224/3221225560/index.m3u8
-#EXTINF:-1 tvg-name="NewTV军旅剧场" group-title="影视剧场",NewTV军旅剧场
+#EXTINF:-1 tvg-name="NewTV军旅剧场" group-title="陕西IPTV专区",NewTV军旅剧场
 http://39.135.138.59:18890/PLTV/88888910/224/3221225669/index.m3u8
-#EXTINF:-1 tvg-name="NewTV古装剧场" group-title="影视剧场",NewTV古装剧场
+#EXTINF:-1 tvg-name="NewTV古装剧场" group-title="陕西IPTV专区",NewTV古装剧场
 http://39.134.66.66/PLTV/88888888/224/3221225524/index.m3u8
-#EXTINF:-1 tvg-name="NewTV古装剧场" group-title="影视剧场",NewTV古装剧场
+#EXTINF:-1 tvg-name="NewTV古装剧场" group-title="陕西IPTV专区",NewTV古装剧场
 http://39.135.138.60:18890/PLTV/88888910/224/3221225678/index.m3u8
-#EXTINF:-1 tvg-name="NewTV家庭剧场" group-title="影视剧场",NewTV家庭剧场
+#EXTINF:-1 tvg-name="NewTV家庭剧场" group-title="陕西IPTV专区",NewTV家庭剧场
 http://39.134.66.66/PLTV/88888888/224/3221225538/index.m3u8
-#EXTINF:-1 tvg-name="NewTV明星大片" group-title="影视剧场",NewTV明星大片
+#EXTINF:-1 tvg-name="NewTV明星大片" group-title="陕西IPTV专区",NewTV明星大片
 http://39.134.66.66/PLTV/88888888/224/3221225550/index.m3u8
-#EXTINF:-1 tvg-name="NewTV明星大片" group-title="影视剧场",NewTV明星大片
+#EXTINF:-1 tvg-name="NewTV明星大片" group-title="陕西IPTV专区",NewTV明星大片
 http://39.135.138.59:18890/PLTV/88888910/224/3221225716/index.m3u8
 #EXTINF:-1 tvg-name="都市剧场" group-title="陕西IPTV专区",都市剧场
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226581/index.m3u8
-#EXTINF:-1 tvg-name="东北热剧" group-title="影视剧场",东北热剧
+#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="陕西IPTV专区",NewTV东北热剧
 http://39.134.66.110/PLTV/88888888/224/3221225679/index.m3u8
-#EXTINF:-1 tvg-name="东北热剧" group-title="影视剧场",东北热剧
+#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="陕西IPTV专区",NewTV东北热剧
 http://39.135.138.58:18890/PLTV/88888888/224/3221226202/index.m3u8?blog.ntnas.top
 #EXTINF:-1 tvg-name="京视剧场" group-title="影视剧场",京视剧场
 http://39.134.24.24/PLTV/88888888/224/3221225885/index.m3u8
@@ -1273,29 +1273,29 @@ http://39.134.24.24/PLTV/88888888/224/3221225885/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226243/index.m3u8
 #EXTINF:-1 tvg-name="京视剧场" group-title="影视剧场",京视剧场
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226242/index.m3u8
-#EXTINF:-1 tvg-name="NewTV军旅剧场" group-title="影视剧场",NewTV军旅剧场
+#EXTINF:-1 tvg-name="NewTV军旅剧场" group-title="陕西IPTV专区",NewTV军旅剧场
 http://39.134.66.110/PLTV/88888888/224/3221225560/index.m3u8
-#EXTINF:-1 tvg-name="动作电影" group-title="影视剧场",动作电影
+#EXTINF:-1 tvg-name="NewTV动作电影" group-title="陕西IPTV专区",NewTV动作电影
 http://39.134.66.110/PLTV/88888888/224/3221225555/index.m3u8
-#EXTINF:-1 tvg-name="NewTV古装剧场" group-title="影视剧场",NewTV古装剧场
+#EXTINF:-1 tvg-name="NewTV古装剧场" group-title="陕西IPTV专区",NewTV古装剧场
 http://39.134.66.110/PLTV/88888888/224/3221225524/index.m3u8
-#EXTINF:-1 tvg-name="NewTV家庭剧场" group-title="影视剧场",NewTV家庭剧场
+#EXTINF:-1 tvg-name="NewTV家庭剧场" group-title="陕西IPTV专区",NewTV家庭剧场
 http://39.134.66.110/PLTV/88888888/224/3221225538/index.m3u8
-#EXTINF:-1 tvg-name="欢乐剧场" group-title="影视剧场",欢乐剧场
+#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="陕西IPTV专区",NewTV欢乐剧场
 http://39.134.66.110/PLTV/88888888/224/3221225682/index.m3u8
-#EXTINF:-1 tvg-name="欢乐剧场" group-title="影视剧场",欢乐剧场
+#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="陕西IPTV专区",NewTV欢乐剧场
 http://39.135.138.58:18890/PLTV/88888888/224/3221226210/index.m3u8?blog.ntnas.top
 #EXTINF:-1 tvg-name="精彩电影" group-title="影视剧场",精彩电影
 http://39.134.24.24/PLTV/88888888/224/3221225811/index.m3u8
-#EXTINF:-1 tvg-name="超级电影" group-title="影视剧场",超级电影
+#EXTINF:-1 tvg-name="NewTV超级电影" group-title="陕西IPTV专区",NewTV超级电影
 http://39.134.66.110/PLTV/88888888/224/3221225644/index.m3u8
 #EXTINF:-1 tvg-name="黑莓电影" group-title="影视剧场",黑莓电影
 http://39.134.66.110/PLTV/88888888/224/3221225681/index.m3u8
 #EXTINF:-1 tvg-name="黑莓电影" group-title="影视剧场",黑莓电影
 http://39.135.138.60:18890/PLTV/88888910/224/3221225718/index.m3u8
-#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="纪录科教",NewTV精品纪录
+#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="陕西IPTV专区",NewTV精品纪录
 http://39.134.66.66/PLTV/88888888/224/3221225545/index.m3u8
-#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="纪录科教",NewTV精品纪录
+#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="陕西IPTV专区",NewTV精品纪录
 http://39.135.138.60:18890/PLTV/88888910/224/3221225710/index.m3u8
 #EXTINF:-1 tvg-name="SiTV全纪实" group-title="陕西IPTV专区",SiTV全纪实
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226580/index.m3u8
@@ -1309,7 +1309,7 @@ http://39.135.138.60:18890/PLTV/88888910/224/3221225654/index.m3u8
 http://39.134.66.110/PLTV/88888888/224/3221225713/index.m3u8
 #EXTINF:-1 tvg-name="求索纪录" group-title="纪录科教",求索纪录
 http://39.134.66.66/PLTV/88888888/224/3221225713/index.m3u8
-#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="纪录科教",NewTV精品纪录
+#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="陕西IPTV专区",NewTV精品纪录
 http://39.134.66.110/PLTV/88888888/224/3221225545/index.m3u8
 #EXTINF:-1 tvg-name="纪实人文" group-title="纪录科教",纪实人文
 http://39.134.66.110/PLTV/88888888/224/3221225673/index.m3u8
@@ -1377,7 +1377,7 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226580/index.m3u8
 http://39.134.66.110/PLTV/88888888/224/3221225535/index.m3u8
 #EXTINF:-1 tvg-name="NewTV农业致富" group-title="陕西IPTV专区",NewTV农业致富
 http://39.134.66.110/PLTV/88888888/224/3221225552/index.m3u8
-#EXTINF:-1 tvg-name="北京冬奥纪实" group-title="陕西IPTV专区",北京冬奥纪实
+#EXTINF:-1 tvg-name="北京冬奥纪实" group-title="体育",北京冬奥纪实
 http://39.135.138.58:18890/PLTV/88888888/224/3221225676/index.m3u8
 #EXTINF:-1 tvg-name="北京家有购物" group-title="陕西IPTV专区",北京家有购物
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226355/index.m3u8
@@ -1439,19 +1439,17 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226899/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226954/index.m3u8
 #EXTINF:-1 tvg-name="圆点生活" group-title="陕西IPTV专区",圆点生活
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226552/index.m3u8
-#EXTINF:-1 tvg-name="城固" group-title="陕西IPTV专区",城固
+#EXTINF:-1 tvg-name="城固" group-title="陕西频道",城固
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226920/index.m3u8
 #EXTINF:-1 tvg-name="央广购物" group-title="陕西IPTV专区",央广购物
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226032/index.m3u8
-#EXTINF:-1 tvg-name="女性时尚" group-title="陕西IPTV专区",女性时尚
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226237/index.m3u8
-#EXTINF:-1 tvg-name="宁强1" group-title="陕西IPTV专区",宁强1
+#EXTINF:-1 tvg-name="宁强1" group-title="陕西频道",宁强1
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226390/index.m3u8
-#EXTINF:-1 tvg-name="宁强2" group-title="陕西IPTV专区",宁强2
+#EXTINF:-1 tvg-name="宁强2" group-title="陕西频道",宁强2
 http://39.134.24.24/PLTV/88888888/224/3221226031/index.m3u8
-#EXTINF:-1 tvg-name="宁强2" group-title="陕西IPTV专区",宁强2
+#EXTINF:-1 tvg-name="宁强2" group-title="陕西频道",宁强2
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226389/index.m3u8
-#EXTINF:-1 tvg-name="安塞" group-title="陕西IPTV专区",安塞
+#EXTINF:-1 tvg-name="安塞" group-title="陕西频道",安塞
 http://39.134.24.24/PLTV/88888888/224/3221226017/index.m3u8
 #EXTINF:-1 tvg-name="安徽家家购物" group-title="陕西IPTV专区",安徽家家购物
 http://39.134.24.24/PLTV/88888888/224/3221226003/index.m3u8
@@ -1469,11 +1467,11 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226934/index.m3u8
 http://39.134.66.110/PLTV/88888888/224/3221225553/index.m3u8
 #EXTINF:-1 tvg-name="栾坛春秋" group-title="陕西IPTV专区",栾坛春秋
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226245/index.m3u8
-#EXTINF:-1 tvg-name="求索动物" group-title="陕西IPTV专区",求索动物
+#EXTINF:-1 tvg-name="求索动物" group-title="纪录科教",求索动物
 http://39.134.66.66/PLTV/88888888/224/3221225730/index.m3u8
-#EXTINF:-1 tvg-name="求索生活" group-title="陕西IPTV专区",求索生活
+#EXTINF:-1 tvg-name="求索生活" group-title="纪录科教",求索生活
 http://39.134.66.66/PLTV/88888888/224/3221225715/index.m3u8
-#EXTINF:-1 tvg-name="求索科学" group-title="陕西IPTV专区",求索科学
+#EXTINF:-1 tvg-name="求索科学" group-title="纪录科教",求索科学
 http://39.134.66.66/PLTV/88888888/224/3221225728/index.m3u8
 #EXTINF:-1 tvg-name="江苏好享购物" group-title="陕西IPTV专区",江苏好享购物
 http://39.134.24.24/PLTV/88888888/224/3221225815/index.m3u8
@@ -1485,13 +1483,13 @@ http://39.134.24.24/PLTV/88888888/224/3221226007/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226350/index.m3u8
 #EXTINF:-1 tvg-name="江西风尚购物" group-title="陕西IPTV专区",江西风尚购物
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226326/index.m3u8
-#EXTINF:-1 tvg-name="洋县" group-title="陕西IPTV专区",洋县
+#EXTINF:-1 tvg-name="洋县" group-title="陕西频道",洋县
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226938/index.m3u8
 #EXTINF:-1 tvg-name="湖北休闲指南" group-title="陕西IPTV专区",湖北休闲指南
 http://39.134.24.24/PLTV/88888888/224/3221225849/index.m3u8
 #EXTINF:-1 tvg-name="湖北休闲指南" group-title="陕西IPTV专区",湖北休闲指南
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226247/index.m3u8
-#EXTINF:-1 tvg-name="湖南快乐垂钓" group-title="陕西IPTV专区",湖南快乐垂钓
+#EXTINF:-1 tvg-name="快乐垂钓" group-title="卫视频道",快乐垂钓
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226805/index.m3u8
 #EXTINF:-1 tvg-name="湖南快乐购" group-title="陕西IPTV专区",湖南快乐购
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226353/index.m3u8
@@ -1507,9 +1505,9 @@ http://39.135.138.58:18890/PLTV/88888888/224/3221225707/index.m3u8?blog.ntnas.to
 http://39.134.66.110/PLTV/88888888/224/3221225533/index.m3u8
 #EXTINF:-1 tvg-name="生态环境" group-title="陕西IPTV专区",生态环境
 http://39.134.24.24/PLTV/88888888/224/3221225887/index.m3u8
-#EXTINF:-1 tvg-name="留坝" group-title="陕西IPTV专区",留坝
+#EXTINF:-1 tvg-name="留坝" group-title="陕西频道",留坝
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226000/index.m3u8
-#EXTINF:-1 tvg-name="略阳" group-title="陕西IPTV专区",略阳
+#EXTINF:-1 tvg-name="略阳" group-title="陕西频道",略阳
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226322/index.m3u8
 #EXTINF:-1 tvg-name="NewTV精品大剧" group-title="陕西IPTV专区",NewTV精品大剧
 http://39.134.66.110/PLTV/88888888/224/3221225536/index.m3u8
@@ -1551,7 +1549,7 @@ http://39.134.24.24/PLTV/88888888/224/3221225537/index.m3u8
 http://39.134.24.24/PLTV/88888888/224/3221225541/index.m3u8
 #EXTINF:-1 tvg-name="NewTV金牌综艺" group-title="陕西IPTV专区",NewTV金牌综艺
 http://39.134.66.110/PLTV/88888888/224/3221225525/index.m3u8
-#EXTINF:-1 tvg-name="陕视直播" group-title="陕西IPTV专区",陕视直播
+#EXTINF:-1 tvg-name="陕视直播" group-title="陕西频道",陕视直播
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226408/index.m3u8
 #EXTINF:-1 tvg-name="黑莓电竞" group-title="陕西IPTV专区",黑莓电竞
 http://39.134.66.66/PLTV/88888888/224/3221225559/index.m3u8
@@ -1645,7 +1643,7 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226362/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226363/index.m3u8
 #EXTINF:-1 tvg-name="陕西公共" group-title="陕西频道",陕西公共
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226361/index.m3u8
-#EXTINF:-1 tvg-name="陕西农林卫视" group-title="陕西频道",陕西农林卫视
+#EXTINF:-1 tvg-name="农林卫视" group-title="卫视频道",农林卫视
 http://39.134.24.24/PLTV/88888888/224/3221225877/index.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226388/index.m3u8
@@ -1677,21 +1675,21 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226364/index.m3u8
 http://39.134.24.24/PLTV/88888888/224/3221225999/index.m3u8
 #EXTINF:-1 tvg-name="陕西都市青春" group-title="陕西频道",陕西都市青春
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226358/index.m3u8
-#EXTINF:-1 tvg-name="爱谍战" group-title="影视剧场",爱谍战
+#EXTINF:-1 tvg-name="IHOT爱谍战" group-title="陕西IPTV专区",IHOT爱谍战
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000070630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000070630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="爱科幻" group-title="影视剧场",爱科幻
+#EXTINF:-1 tvg-name="IHOT爱科幻" group-title="陕西IPTV专区",IHOT爱科幻
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000020630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000020630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="爱科学" group-title="影视剧场",爱科学
+#EXTINF:-1 tvg-name="IHOT爱科学" group-title="陕西IPTV专区",IHOT爱科学
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000160630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000160630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="爱浪漫" group-title="影视剧场",爱浪漫
+#EXTINF:-1 tvg-name="IHOT爱浪漫" group-title="陕西IPTV专区",IHOT爱浪漫
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000040630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000040630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="爱旅行" group-title="影视剧场",爱旅行
+#EXTINF:-1 tvg-name="IHOT爱旅行" group-title="陕西IPTV专区",IHOT爱旅行
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000250630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000250630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="爱奇谈" group-title="影视剧场",爱奇谈
+#EXTINF:-1 tvg-name="IHOT爱奇谈" group-title="陕西IPTV专区",IHOT爱奇谈
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000270630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000270630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="爱悬疑" group-title="影视剧场",爱悬疑
+#EXTINF:-1 tvg-name="IHOT爱悬疑" group-title="陕西IPTV专区",IHOT爱悬疑
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000050630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000050630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="爱院线" group-title="影视剧场",爱院线
+#EXTINF:-1 tvg-name="IHOT爱院线" group-title="陕西IPTV专区",IHOT爱院线
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000030630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000030630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" group-title="央视频道",CCTV-8 电视剧
 http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226012/index.m3u8
@@ -1761,97 +1759,97 @@ http://39.134.65.106/PLTV/88888888/224/3221226056/1.m3u8
 http://39.134.65.106/PLTV/88888888/224/3221226089/1.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="卫视频道",广西卫视
 http://39.134.65.106/PLTV/88888888/224/3221226091/1.m3u8
-#EXTINF:-1 tvg-name="NewTV爱情喜剧" group-title="体育",NewTV爱情喜剧
+#EXTINF:-1 tvg-name="NewTV爱情喜剧" group-title="陕西IPTV专区",NewTV爱情喜剧
 http://39.134.65.164/PLTV/88888888/224/3221225533/1.m3u8
-#EXTINF:-1 tvg-name="NewTV军事评论" group-title="体育",NewTV军事评论
+#EXTINF:-1 tvg-name="NewTV军事评论" group-title="陕西IPTV专区",NewTV军事评论
 http://39.134.65.164/PLTV/88888888/224/3221225535/1.m3u8
-#EXTINF:-1 tvg-name="NewTV家庭剧场" group-title="体育",NewTV家庭剧场
+#EXTINF:-1 tvg-name="NewTV家庭剧场" group-title="陕西IPTV专区",NewTV家庭剧场
 http://39.134.65.164/PLTV/88888888/224/3221225538/1.m3u8
-#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="体育",NewTV精品纪录
+#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="陕西IPTV专区",NewTV精品纪录
 http://39.134.65.164/PLTV/88888888/224/3221225545/1.m3u8
-#EXTINF:-1 tvg-name="NewTV农业致富" group-title="体育",NewTV农业致富
+#EXTINF:-1 tvg-name="NewTV农业致富" group-title="陕西IPTV专区",NewTV农业致富
 http://39.134.65.164/PLTV/88888888/224/3221225552/1.m3u8
-#EXTINF:-1 tvg-name="NewTV惊悚悬疑" group-title="体育",NewTV惊悚悬疑
+#EXTINF:-1 tvg-name="NewTV惊悚悬疑" group-title="陕西IPTV专区",NewTV惊悚悬疑
 http://39.134.65.164/PLTV/88888888/224/3221225553/1.m3u8
-#EXTINF:-1 tvg-name="NewTV动作电影" group-title="体育",NewTV动作电影
+#EXTINF:-1 tvg-name="NewTV动作电影" group-title="陕西IPTV专区",NewTV动作电影
 http://39.134.65.164/PLTV/88888888/224/3221225555/1.m3u8
-#EXTINF:-1 tvg-name="NewTV军旅剧场" group-title="体育",NewTV军旅剧场
+#EXTINF:-1 tvg-name="NewTV军旅剧场" group-title="陕西IPTV专区",NewTV军旅剧场
 http://39.134.65.164/PLTV/88888888/224/3221225560/1.m3u8
-#EXTINF:-1 tvg-name="NewTV中国功夫" group-title="体育",NewTV中国功夫
+#EXTINF:-1 tvg-name="NewTV中国功夫" group-title="陕西IPTV专区",NewTV中国功夫
 http://39.134.65.164/PLTV/88888888/224/3221225604/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级体育" group-title="体育",NewTV超级体育
+#EXTINF:-1 tvg-name="NewTV超级体育" group-title="陕西IPTV专区",NewTV超级体育
 http://39.134.65.164/PLTV/88888888/224/3221225635/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="体育",NewTV超级电视剧
+#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="陕西IPTV专区",NewTV超级电视剧
 http://39.134.65.164/PLTV/88888888/224/3221225637/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级综艺" group-title="体育",NewTV超级综艺
+#EXTINF:-1 tvg-name="NewTV超级综艺" group-title="陕西IPTV专区",NewTV超级综艺
 http://39.134.65.164/PLTV/88888888/224/3221225642/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级电影" group-title="体育",NewTV超级电影
+#EXTINF:-1 tvg-name="NewTV超级电影" group-title="陕西IPTV专区",NewTV超级电影
 http://39.134.65.164/PLTV/88888888/224/3221225644/1.m3u8
-#EXTINF:-1 tvg-name="NewTV炫舞未来" group-title="体育",NewTV炫舞未来
+#EXTINF:-1 tvg-name="NewTV炫舞未来" group-title="陕西IPTV专区",NewTV炫舞未来
 http://39.134.65.164/PLTV/88888888/224/3221225646/1.m3u8
-#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="体育",NewTV东北热剧
+#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="陕西IPTV专区",NewTV东北热剧
 http://39.134.65.164/PLTV/88888888/224/3221225679/1.m3u8
-#EXTINF:-1 tvg-name="NewTV金牌综艺" group-title="体育",NewTV金牌综艺
+#EXTINF:-1 tvg-name="NewTV金牌综艺" group-title="陕西IPTV专区",NewTV金牌综艺
 http://39.134.65.166/PLTV/88888888/224/3221225525/1.m3u8
-#EXTINF:-1 tvg-name="NewTV精品体育" group-title="体育",NewTV精品体育
+#EXTINF:-1 tvg-name="NewTV精品体育" group-title="陕西IPTV专区",NewTV精品体育
 http://39.134.65.166/PLTV/88888888/224/3221225526/1.m3u8
-#EXTINF:-1 tvg-name="NewTV爱情喜剧" group-title="体育",NewTV爱情喜剧
+#EXTINF:-1 tvg-name="NewTV爱情喜剧" group-title="陕西IPTV专区",NewTV爱情喜剧
 http://39.134.65.166/PLTV/88888888/224/3221225533/1.m3u8
-#EXTINF:-1 tvg-name="NewTV军事评论" group-title="体育",NewTV军事评论
+#EXTINF:-1 tvg-name="NewTV军事评论" group-title="陕西IPTV专区",NewTV军事评论
 http://39.134.65.166/PLTV/88888888/224/3221225535/1.m3u8
-#EXTINF:-1 tvg-name="NewTV精品大剧" group-title="体育",NewTV精品大剧
+#EXTINF:-1 tvg-name="NewTV精品大剧" group-title="陕西IPTV专区",NewTV精品大剧
 http://39.134.65.166/PLTV/88888888/224/3221225536/1.m3u8
-#EXTINF:-1 tvg-name="NewTV家庭剧场" group-title="体育",NewTV家庭剧场
+#EXTINF:-1 tvg-name="NewTV家庭剧场" group-title="陕西IPTV专区",NewTV家庭剧场
 http://39.134.65.166/PLTV/88888888/224/3221225538/1.m3u8
-#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="体育",NewTV精品纪录
+#EXTINF:-1 tvg-name="NewTV精品纪录" group-title="陕西IPTV专区",NewTV精品纪录
 http://39.134.65.166/PLTV/88888888/224/3221225545/1.m3u8
-#EXTINF:-1 tvg-name="NewTV武搏世界" group-title="体育",NewTV武搏世界
+#EXTINF:-1 tvg-name="NewTV武搏世界" group-title="陕西IPTV专区",NewTV武搏世界
 http://39.134.65.166/PLTV/88888888/224/3221225547/1.m3u8
-#EXTINF:-1 tvg-name="NewTV农业致富" group-title="体育",NewTV农业致富
+#EXTINF:-1 tvg-name="NewTV农业致富" group-title="陕西IPTV专区",NewTV农业致富
 http://39.134.65.166/PLTV/88888888/224/3221225552/1.m3u8
-#EXTINF:-1 tvg-name="NewTV惊悚悬疑" group-title="体育",NewTV惊悚悬疑
+#EXTINF:-1 tvg-name="NewTV惊悚悬疑" group-title="陕西IPTV专区",NewTV惊悚悬疑
 http://39.134.65.166/PLTV/88888888/224/3221225553/1.m3u8
-#EXTINF:-1 tvg-name="NewTV动作电影" group-title="体育",NewTV动作电影
+#EXTINF:-1 tvg-name="NewTV动作电影" group-title="陕西IPTV专区",NewTV动作电影
 http://39.134.65.166/PLTV/88888888/224/3221225555/1.m3u8
-#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="体育",NewTV欢乐剧场
+#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="陕西IPTV专区",NewTV欢乐剧场
 http://39.134.65.166/PLTV/88888888/224/3221225682/1.m3u8
-#EXTINF:-1 tvg-name="NewTV金牌综艺" group-title="体育",NewTV金牌综艺
+#EXTINF:-1 tvg-name="NewTV金牌综艺" group-title="陕西IPTV专区",NewTV金牌综艺
 http://39.134.65.173/PLTV/88888888/224/3221225525/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="体育",NewTV超级电视剧
+#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="陕西IPTV专区",NewTV超级电视剧
 http://39.134.65.173/PLTV/88888888/224/3221225637/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级电影" group-title="体育",NewTV超级电影
+#EXTINF:-1 tvg-name="NewTV超级电影" group-title="陕西IPTV专区",NewTV超级电影
 http://39.134.65.173/PLTV/88888888/224/3221225644/1.m3u8
-#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="体育",NewTV东北热剧
+#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="陕西IPTV专区",NewTV东北热剧
 http://39.134.65.173/PLTV/88888888/224/3221225679/1.m3u8
-#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="体育",NewTV欢乐剧场
+#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="陕西IPTV专区",NewTV欢乐剧场
 http://39.134.65.173/PLTV/88888888/224/3221225682/1.m3u8
-#EXTINF:-1 tvg-name="NewTV金牌综艺" group-title="体育",NewTV金牌综艺
+#EXTINF:-1 tvg-name="NewTV金牌综艺" group-title="陕西IPTV专区",NewTV金牌综艺
 http://39.134.65.175/PLTV/88888888/224/3221225525/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级电影" group-title="体育",NewTV超级电影
+#EXTINF:-1 tvg-name="NewTV超级电影" group-title="陕西IPTV专区",NewTV超级电影
 http://39.134.65.175/PLTV/88888888/224/3221225644/1.m3u8
-#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="体育",NewTV东北热剧
+#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="陕西IPTV专区",NewTV东北热剧
 http://39.134.65.175/PLTV/88888888/224/3221225679/1.m3u8
-#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="体育",NewTV欢乐剧场
+#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="陕西IPTV专区",NewTV欢乐剧场
 http://39.134.65.175/PLTV/88888888/224/3221225682/1.m3u8
-#EXTINF:-1 tvg-name="NewTV金牌综艺" group-title="体育",NewTV金牌综艺
+#EXTINF:-1 tvg-name="NewTV金牌综艺" group-title="陕西IPTV专区",NewTV金牌综艺
 http://39.134.65.179/PLTV/88888888/224/3221225525/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="体育",NewTV超级电视剧
+#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="陕西IPTV专区",NewTV超级电视剧
 http://39.134.65.179/PLTV/88888888/224/3221225637/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级电影" group-title="体育",NewTV超级电影
+#EXTINF:-1 tvg-name="NewTV超级电影" group-title="陕西IPTV专区",NewTV超级电影
 http://39.134.65.179/PLTV/88888888/224/3221225644/1.m3u8
-#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="体育",NewTV东北热剧
+#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="陕西IPTV专区",NewTV东北热剧
 http://39.134.65.179/PLTV/88888888/224/3221225679/1.m3u8
-#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="体育",NewTV欢乐剧场
+#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="陕西IPTV专区",NewTV欢乐剧场
 http://39.134.65.179/PLTV/88888888/224/3221225682/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="体育",NewTV超级电视剧
+#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="陕西IPTV专区",NewTV超级电视剧
 http://39.134.65.181/PLTV/88888888/224/3221225637/1.m3u8
-#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="体育",NewTV超级电视剧
+#EXTINF:-1 tvg-name="NewTV超级电视剧" group-title="陕西IPTV专区",NewTV超级电视剧
 http://39.134.65.183/PLTV/88888888/224/3221225637/1.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
 http://39.134.65.2/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225625/index.m3u8
 #EXTINF:-1 tvg-name="NewTV家庭剧场" group-title="陕西IPTV专区",NewTV家庭剧场
 http://39.134.65.3/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225677/index.m3u8
-#EXTINF:-1 tvg-name="超级电影" group-title="陕西IPTV专区",超级电影
+#EXTINF:-1 tvg-name="NewTV超级电影" group-title="陕西IPTV专区",NewTV超级电影
 http://39.134.65.3/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225717/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
 http://39.134.65.4/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225619/index.m3u8
@@ -1863,7 +1861,7 @@ http://39.134.65.62/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225681/index
 http://39.134.65.64/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225680/index.m3u8
 #EXTINF:-1 tvg-name="康巴卫视" group-title="卫视频道",康巴卫视
 http://39.134.65.65/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225660/index.m3u8
-#EXTINF:-1 tvg-name="NewTV超级体育" group-title="体育",NewTV超级体育
+#EXTINF:-1 tvg-name="NewTV超级体育" group-title="陕西IPTV专区",NewTV超级体育
 http://39.134.65.66/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225715/index.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
 http://39.134.65.67/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8
@@ -1881,7 +1879,7 @@ http://39.134.65.71/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225612/index
 http://39.134.65.72/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8
 #EXTINF:-1 tvg-name="NewTV古装剧场" group-title="陕西IPTV专区",NewTV古装剧场
 http://39.134.65.73/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225663/index.m3u8
-#EXTINF:-1 tvg-name="东北热剧" group-title="陕西IPTV专区",东北热剧
+#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="陕西IPTV专区",NewTV东北热剧
 http://39.134.65.74/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225741/index.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
 http://39.134.65.75/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225618/index.m3u8
@@ -1899,7 +1897,7 @@ http://39.134.65.78/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225634/index
 http://39.134.65.78/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225659/index.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
 http://39.134.65.79/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225626/index.m3u8
-#EXTINF:-1 tvg-name="山东教育卫视" group-title="卫视频道",山东教育卫视
+#EXTINF:-1 tvg-name="山东教育" group-title="卫视频道",山东教育
 http://39.134.65.79/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225655/index.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="卫视频道",山西卫视
 http://39.134.65.8/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225624/index.m3u8
@@ -1917,31 +1915,31 @@ http://39.134.66.66/PLTV/88888888/224/3221225513/index.m3u8
 http://39.134.66.66/PLTV/88888888/224/3221225514/index.m3u8
 #EXTINF:-1 tvg-name="爱情喜剧" group-title="陕西IPTV专区",爱情喜剧
 http://39.134.66.66/PLTV/88888888/224/3221225533/index.m3u8
-#EXTINF:-1 tvg-name="动作电影" group-title="陕西IPTV专区",动作电影
+#EXTINF:-1 tvg-name="NewTV动作电影" group-title="陕西IPTV专区",NewTV动作电影
 http://39.134.66.66/PLTV/88888888/224/3221225555/index.m3u8
 #EXTINF:-1 tvg-name="超级电视剧" group-title="陕西IPTV专区",超级电视剧
 http://39.134.66.66/PLTV/88888888/224/3221225637/index.m3u8
-#EXTINF:-1 tvg-name="超级电影" group-title="陕西IPTV专区",超级电影
+#EXTINF:-1 tvg-name="NewTV超级电影" group-title="陕西IPTV专区",NewTV超级电影
 http://39.134.66.66/PLTV/88888888/224/3221225644/index.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="卫视频道",深圳卫视
 http://39.134.66.66/PLTV/88888888/224/3221225668/index.m3u8
-#EXTINF:-1 tvg-name="北京冬奥纪实" group-title="卫视频道",北京冬奥纪实
+#EXTINF:-1 tvg-name="北京冬奥纪实" group-title="体育",北京冬奥纪实
 http://39.134.66.66/PLTV/88888888/224/3221225670/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-7 国防军事" group-title="央视频道",CCTV-7 国防军事
 http://39.134.66.66/PLTV/88888888/224/3221225671/index.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="卫视频道",东方卫视
 http://39.134.66.66/PLTV/88888888/224/3221225672/index.m3u8
-#EXTINF:-1 tvg-name="纪实人文" group-title="陕西IPTV专区",纪实人文
+#EXTINF:-1 tvg-name="纪实人文" group-title="纪录科教",纪实人文
 http://39.134.66.66/PLTV/88888888/224/3221225673/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-9 纪录" group-title="央视频道",CCTV-9 纪录
 http://39.134.66.66/PLTV/88888888/224/3221225676/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视频道",北京卫视
 http://39.134.66.66/PLTV/88888888/224/3221225678/index.m3u8
-#EXTINF:-1 tvg-name="东北热剧" group-title="陕西IPTV专区",东北热剧
+#EXTINF:-1 tvg-name="NewTV东北热剧" group-title="陕西IPTV专区",NewTV东北热剧
 http://39.134.66.66/PLTV/88888888/224/3221225679/index.m3u8
-#EXTINF:-1 tvg-name="黑莓电影" group-title="陕西IPTV专区",黑莓电影
+#EXTINF:-1 tvg-name="黑莓电影" group-title="影视剧场",黑莓电影
 http://39.134.66.66/PLTV/88888888/224/3221225681/index.m3u8
-#EXTINF:-1 tvg-name="欢乐剧场" group-title="陕西IPTV专区",欢乐剧场
+#EXTINF:-1 tvg-name="NewTV欢乐剧场" group-title="陕西IPTV专区",NewTV欢乐剧场
 http://39.134.66.66/PLTV/88888888/224/3221225682/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-17 农业农村" group-title="央视频道",CCTV-17 农业农村
 http://39.134.66.66/PLTV/88888888/224/3221225708/index.m3u8
@@ -1979,15 +1977,15 @@ http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000037/index.
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000038/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000038&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱青春" group-title="陕西IPTV专区",IHOT爱青春
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000041/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000041&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱历史" group-title="纪录科教",IHOT爱历史
+#EXTINF:-1 tvg-name="IHOT爱历史" group-title="陕西IPTV专区",IHOT爱历史
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000046/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000046&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱科学" group-title="纪录科教",IHOT爱科学
+#EXTINF:-1 tvg-name="IHOT爱科学" group-title="陕西IPTV专区",IHOT爱科学
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000047/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000047&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱玩具" group-title="陕西IPTV专区",IHOT爱玩具
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000053/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000053&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱电竞" group-title="陕西IPTV专区",IHOT爱电竞
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000054/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000054&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱赛车" group-title="体育",IHOT爱赛车
+#EXTINF:-1 tvg-name="IHOT爱赛车" group-title="陕西IPTV专区",IHOT爱赛车
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000055/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000055&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱旅行" group-title="陕西IPTV专区",IHOT爱旅行
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000056/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000056&livemode=1&stbId=3
@@ -1995,9 +1993,9 @@ http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000056/index.
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000057/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000057&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱奇谈" group-title="陕西IPTV专区",IHOT爱奇谈
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000058/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000058&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱动漫" group-title="少儿动漫",IHOT爱动漫
+#EXTINF:-1 tvg-name="IHOT爱动漫" group-title="陕西IPTV专区",IHOT爱动漫
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000059/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000059&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱体育" group-title="体育",IHOT爱体育
+#EXTINF:-1 tvg-name="IHOT爱体育" group-title="陕西IPTV专区",IHOT爱体育
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/2000000004000000060/index.m3u8?channel-id=hnbblive&Contentid=2000000004000000060&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="广西卫视" group-title="卫视频道",广西卫视
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/5000000006000040014/index.m3u8?channel-id=bestzb&Contentid=5000000006000040014&livemode=1&stbId=3
@@ -2013,11 +2011,11 @@ http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000100630/index.
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000220630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000220630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱电竞" group-title="陕西IPTV专区",IHOT爱电竞
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000230630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000230630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱赛车" group-title="体育",IHOT爱赛车
+#EXTINF:-1 tvg-name="IHOT爱赛车" group-title="陕西IPTV专区",IHOT爱赛车
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000240630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000240630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱怀旧" group-title="陕西IPTV专区",IHOT爱怀旧
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000260630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000260630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱动漫" group-title="少儿动漫",IHOT爱动漫
+#EXTINF:-1 tvg-name="IHOT爱动漫" group-title="陕西IPTV专区",IHOT爱动漫
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000280630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000280630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视频道",北京卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001025/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -2095,7 +2093,7 @@ http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/322
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226223/1.m3u8
 #EXTINF:-1 tvg-name="CCTV-2 财经" group-title="央视频道",CCTV-2 财经
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226224/1.m3u8
-#EXTINF:-1 tvg-name="纪实人文" group-title="陕西IPTV专区",纪实人文
+#EXTINF:-1 tvg-name="纪实人文" group-title="纪录科教",纪实人文
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226230/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-1 综合" group-title="央视频道",CCTV-1 综合
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226231/1.m3u8
@@ -2151,9 +2149,9 @@ http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/322
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226463/1.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="央视频道",CHC动作电影
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/1.m3u8
-#EXTINF:-1 tvg-name="凤凰资讯" group-title="陕西IPTV专区",凤凰资讯
+#EXTINF:-1 tvg-name="凤凰资讯" group-title="港澳台",凤凰资讯
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8
-#EXTINF:-1 tvg-name="凤凰中文" group-title="陕西IPTV专区",凤凰中文
+#EXTINF:-1 tvg-name="凤凰中文" group-title="港澳台",凤凰中文
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226547/index.m3u8
 #EXTINF:-1 tvg-name="乐游" group-title="陕西IPTV专区",乐游
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226580/index.m3u8
@@ -2169,37 +2167,37 @@ http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/322
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226921/1.m3u8
 #EXTINF:-1 tvg-name="CCTV-世界地理" group-title="央视频道",CCTV-世界地理
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226947/1.m3u8
-#EXTINF:-1 tvg-name="风云剧场" group-title="陕西IPTV专区",风云剧场
+#EXTINF:-1 tvg-name="CCTV-风云剧场" group-title="央视频道",CCTV-风云剧场
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226950/1.m3u8
 #EXTINF:-1 tvg-name="哒啵电竞" group-title="陕西IPTV专区",哒啵电竞
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226951/index.m3u8
-#EXTINF:-1 tvg-name="风云音乐" group-title="音乐戏曲",风云音乐
+#EXTINF:-1 tvg-name="CCTV-风云音乐" group-title="央视频道",CCTV-风云音乐
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226953/1.m3u8
 #EXTINF:-1 tvg-name="哒啵赛事" group-title="陕西IPTV专区",哒啵赛事
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226954/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-央视台球" group-title="央视频道",CCTV-央视台球
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226956/1.m3u8
-#EXTINF:-1 tvg-name="第一剧场" group-title="陕西IPTV专区",第一剧场
+#EXTINF:-1 tvg-name="CCTV-第一剧场" group-title="央视频道",CCTV-第一剧场
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226959/1.m3u8
 #EXTINF:-1 tvg-name="第一财经" group-title="陕西IPTV专区",第一财经
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226966/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-女性时尚" group-title="央视频道",CCTV-女性时尚
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226969/1.m3u8
-#EXTINF:-1 tvg-name="怀旧剧场" group-title="陕西IPTV专区",怀旧剧场
+#EXTINF:-1 tvg-name="CCTV-怀旧剧场" group-title="央视频道",CCTV-怀旧剧场
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226972/1.m3u8
-#EXTINF:-1 tvg-name="兵器科技" group-title="陕西IPTV专区",兵器科技
+#EXTINF:-1 tvg-name="CCTV兵器科技" group-title="央视频道",CCTV兵器科技
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226975/1.m3u8
 #EXTINF:-1 tvg-name="CCTV-央视高网" group-title="央视频道",CCTV-央视高网
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226978/1.m3u8
 #EXTINF:-1 tvg-name="CCTV-央视文化精品" group-title="央视频道",CCTV-央视文化精品
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226981/1.m3u8
-#EXTINF:-1 tvg-name="风云足球" group-title="体育",风云足球
+#EXTINF:-1 tvg-name="CCTV-风云足球" group-title="央视频道",CCTV-风云足球
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226984/1.m3u8
 #EXTINF:-1 tvg-name="CCTV电视指南" group-title="央视频道",CCTV电视指南
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226987/1.m3u8
 #EXTINF:-1 tvg-name="金色学堂" group-title="陕西IPTV专区",金色学堂
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226994/index.m3u8
-#EXTINF:-1 tvg-name="山东教育" group-title="陕西IPTV专区",山东教育
+#EXTINF:-1 tvg-name="山东教育" group-title="卫视频道",山东教育
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226238/index.m3u8
 #EXTINF:-1 tvg-name="置业频道" group-title="陕西IPTV专区",置业频道
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226241/index.m3u8
@@ -2289,17 +2287,17 @@ http://[2409:8087:7001:20:2::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3
 http://[2409:8087:7001:20:3::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226219/index.m3u8
 #EXTINF:-1 tvg-name="农林卫视" group-title="卫视频道",农林卫视
 http://[2409:8087:7001:20:3::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226229/index.m3u8
-#EXTINF:-1 tvg-name="文化精品" group-title="卫视频道",文化精品
+#EXTINF:-1 tvg-name="CCTV-央视文化精品" group-title="央视频道",CCTV-央视文化精品
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226981/index.m3u8
 #EXTINF:-1 tvg-name="上海新闻" group-title="卫视频道",上海新闻
 http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000011000031110/index.m3u8?channel-id=bestzb&Contentid=5000000011000031110&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="法治天地" group-title="卫视频道",法治天地
+#EXTINF:-1 tvg-name="法治天地" group-title="陕西IPTV专区",法治天地
 http://[2409:8087:7001:20:1000::88]:6610/000000001000/9001547084732463424/index.m3u8?channel-id=bestzb&Contentid=9001547084732463424&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="第一剧场" group-title="影视剧场",第一剧场
+#EXTINF:-1 tvg-name="CCTV-第一剧场" group-title="央视频道",CCTV-第一剧场
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226959/index.m3u8
-#EXTINF:-1 tvg-name="风云剧场" group-title="影视剧场",风云剧场
+#EXTINF:-1 tvg-name="CCTV-风云剧场" group-title="央视频道",CCTV-风云剧场
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226950/index.m3u8
-#EXTINF:-1 tvg-name="怀旧剧场" group-title="影视剧场",怀旧剧场
+#EXTINF:-1 tvg-name="CCTV-怀旧剧场" group-title="央视频道",CCTV-怀旧剧场
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226972/index.m3u8
 #EXTINF:-1 tvg-name="东方影视" group-title="影视剧场",东方影视
 http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000010000032212/index.m3u8?channel-id=bestzb&Contentid=5000000010000032212&livemode=1&stbId=3
@@ -2307,15 +2305,15 @@ http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000010000032212/index.
 http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000010000017540/index.m3u8?channel-id=bestzb&Contentid=5000000010000017540&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="五星体育" group-title="体育",五星体育
 http://zteres.sn.chinamobile.com:6060/000000001000/2000000002000000007/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000007&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="风云足球" group-title="体育",风云足球
+#EXTINF:-1 tvg-name="CCTV-风云足球" group-title="央视频道",CCTV-风云足球
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226984/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-世界地理" group-title="纪录科教",CCTV-世界地理
+#EXTINF:-1 tvg-name="CCTV-世界地理" group-title="央视频道",CCTV-世界地理
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226947/index.m3u8
-#EXTINF:-1 tvg-name="风云音乐" group-title="音乐戏曲",风云音乐
+#EXTINF:-1 tvg-name="CCTV-风云音乐" group-title="央视频道",CCTV-风云音乐
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226953/index.m3u8
 #EXTINF:-1 tvg-name="北京冬奥纪实" group-title="体育",北京冬奥纪实
 http://39.134.115.163:8080/PLTV/88888910/224/3221225675/index.m3u8
-#EXTINF:-1 tvg-name="江苏优漫卡通" group-title="少儿动漫",江苏优漫卡通
+#EXTINF:-1 tvg-name="优漫卡通" group-title="少儿动漫",优漫卡通
 http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
 http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
@@ -2383,15 +2381,15 @@ http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000060630/index.
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000070630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000070630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱青春" group-title="陕西IPTV专区",IHOT爱青春
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000100630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000100630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱历史" group-title="纪录科教",IHOT爱历史
+#EXTINF:-1 tvg-name="IHOT爱历史" group-title="陕西IPTV专区",IHOT爱历史
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000150630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000150630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱科学" group-title="纪录科教",IHOT爱科学
+#EXTINF:-1 tvg-name="IHOT爱科学" group-title="陕西IPTV专区",IHOT爱科学
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000160630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000160630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱玩具" group-title="陕西IPTV专区",IHOT爱玩具
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000220630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000220630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱电竞" group-title="陕西IPTV专区",IHOT爱电竞
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000230630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000230630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱赛车" group-title="体育",IHOT爱赛车
+#EXTINF:-1 tvg-name="IHOT爱赛车" group-title="陕西IPTV专区",IHOT爱赛车
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000240630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000240630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱旅行" group-title="陕西IPTV专区",IHOT爱旅行
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000250630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000250630&livemode=1&stbId=3
@@ -2399,33 +2397,21 @@ http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000250630/index.
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000260630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000260630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱奇谈" group-title="陕西IPTV专区",IHOT爱奇谈
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000270630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000270630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱动漫" group-title="少儿动漫",IHOT爱动漫
+#EXTINF:-1 tvg-name="IHOT爱动漫" group-title="陕西IPTV专区",IHOT爱动漫
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000280630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000280630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="IHOT爱体育" group-title="体育",IHOT爱体育
+#EXTINF:-1 tvg-name="IHOT爱体育" group-title="陕西IPTV专区",IHOT爱体育
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000290630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000290630&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="CCTV-风云剧场" group-title="央视频道",CCTV-风云剧场
-http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226950/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-风云音乐" group-title="央视频道",CCTV-风云音乐
-http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226953/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-第一剧场" group-title="央视频道",CCTV-第一剧场
-http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226959/index.m3u8
 #EXTINF:-1 tvg-name="第一财经" group-title="陕西IPTV专区",第一财经
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226966/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-女性时尚" group-title="央视频道",CCTV-女性时尚
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226969/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-怀旧剧场" group-title="央视频道",CCTV-怀旧剧场
-http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226972/index.m3u8
 #EXTINF:-1 tvg-name="CCTV兵器科技" group-title="央视频道",CCTV兵器科技
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226975/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-央视文化精品" group-title="央视频道",CCTV-央视文化精品
-http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226981/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-风云足球" group-title="央视频道",CCTV-风云足球
-http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226984/index.m3u8
 #EXTINF:-1 tvg-name="CCTV电视指南" group-title="央视频道",CCTV电视指南
 http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226987/index.m3u8
 #EXTINF:-1 tvg-name="游戏风云" group-title="陕西IPTV专区",游戏风云
 http://[2409:8087:7001:20:2::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226579/index.m3u8
-#EXTINF:-1 tvg-name="老故事" group-title="陕西IPTV专区",老故事
+#EXTINF:-1 tvg-name="中央新影老故事" group-title="央视频道",中央新影老故事
 http://[2409:8087:7001:20:3::5]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226236/index.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
 http://[2409:8087:7001:20:3::6]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226196/index.m3u8
@@ -2575,3 +2561,21 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226391/1.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225617/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-12 社会与法" group-title="央视频道",CCTV-12 社会与法
 http://zteres.sn.chinamobile.com:6060/000000001000/1000000001000001640/1.m3u8?channel-id=ystenlive&Contentid=1000000001000001640&livemode=1&stbId=3
+#EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
+http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=http&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000512
+#EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
+http://t.061899.xyz/tl/tl.php?id=sxws
+#EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
+http://192.151.150.154/live/snwshd.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
+http://107.150.60.122/live/snwshd.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
+#EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道" http-user-agent="AptvPlayer-UA",陕西卫视
+http://101.35.240.114:88/live.php?id=陕西卫视
+#EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
+http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001062/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-name="中央新影老故事" group-title="央视频道",中央新影老故事
+http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226236/index.m3u8
+#EXTINF:-1 tvg-name="中央新影老故事" group-title="央视频道",中央新影老故事
+http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226236/index.m3u8?blog.ntnas.top
