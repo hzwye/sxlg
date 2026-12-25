@@ -1,1 +1,315 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLmkq3mlL7nuqfmo4DmtYvvvJrlr7kgc2l0ZS9saXRlLm0zdSDmr4/kuKrpopHpgZPpgJ/luqbmnIDlv6vnmoTnur/ot6/vvIzlrp7pmYXmi4nlj5blqpLkvZPliIbniYflubbmoKHpqozvvIwK56Gu6K6k6IO95q2j5bi45pKt5pS+77yM54S25ZCO55Sf5oiQ5Zu+5b2i5oql5ZGKIHNpdGUvcGxheXRlc3QuaHRtbCDkuI7mlbDmja4gc2l0ZS9wbGF5dGVzdC5qc29u44CCCgrnlKjms5XvvJoKICAgIHB5dGhvbiBzY3JpcHRzL3BsYXl0ZXN0LnB5ICAgICAgICAgICAgICAgICAgICAjIOm7mOiupOW5tuWPkSAyNeOAgei2heaXtiAxMHMKICAgIHB5dGhvbiBzY3JpcHRzL3BsYXl0ZXN0LnB5IC0td29ya2VycyAzMCAtLXRpbWVvdXQgMTIKIiIiCgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKaW1wb3J0IHRpbWUKZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgQ291bnRlciwgZGVmYXVsdGRpY3QKZnJvbSBjb25jdXJyZW50LmZ1dHVyZXMgaW1wb3J0IFRocmVhZFBvb2xFeGVjdXRvciwgYXNfY29tcGxldGVkCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lLCB0aW1lZGVsdGEsIHRpbWV6b25lCmZyb20gaHRtbCBpbXBvcnQgZXNjYXBlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHVybGxpYi5wYXJzZSBpbXBvcnQgdXJsam9pbgoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50ClNDUklQVFMgPSBST09UIC8gInNjcmlwdHMiClNJVEUgPSBST09UIC8gInNpdGUiCkxJVEVfRklMRSA9IFNJVEUgLyAibGl0ZS5tM3UiCk9VVF9IVE1MID0gU0lURSAvICJwbGF5dGVzdC5odG1sIgpPVVRfSlNPTiA9IFNJVEUgLyAicGxheXRlc3QuanNvbiIKVUEgPSAiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEyMC4wIFNhZmFyaS81MzcuMzYiClRJTUVPVVQgPSAxMAoKCmRlZiBmZXRjaCh1cmwsIGxpbWl0PTY1NTM2LCB0aW1lb3V0PVRJTUVPVVQpOgogICAgIiIi5LiL6L295pyA5aSaIGxpbWl0IOWtl+iKgu+8jOi/lOWbniAoY29kZSwgc2l6ZSwgdHRmYiwgdG90YWwsIGNvbnRlbnRfdHlwZSwgaGVhZF9ieXRlcynjgIIiIiIKICAgIGZkLCB0bXAgPSB0ZW1wZmlsZS5ta3N0ZW1wKCkKICAgIHRyeToKICAgICAgICBwcm9jID0gc3VicHJvY2Vzcy5ydW4oCiAgICAgICAgICAgIFsiY3VybCIsICItc1MiLCAiLWsiLCAiLW8iLCB0bXAsCiAgICAgICAgICAgICAiLXciLCAiJXtodHRwX2NvZGV9XHQle3NpemVfZG93bmxvYWR9XHQle3RpbWVfc3RhcnR0cmFuc2Zlcn1cdCV7dGltZV90b3RhbH1cdCV7Y29udGVudF90eXBlfSIsCiAgICAgICAgICAgICAiLS1tYXgtdGltZSIsIHN0cih0aW1lb3V0KSwgIi1yIiwgZiIwLXtsaW1pdCAtIDF9IiwgIi1BIiwgVUEsIHVybF0sCiAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSwgdGltZW91dD10aW1lb3V0ICsgNCwKICAgICAgICApCiAgICAgICAgcGFydHMgPSBwcm9jLnN0ZG91dC5zdHJpcCgpLnNwbGl0KCJcdCIpCiAgICAgICAgY29kZSA9IHBhcnRzWzBdIGlmIGxlbihwYXJ0cykgPiAwIGVsc2UgIkVSUiIKICAgICAgICBzaXplID0gaW50KHBhcnRzWzFdKSBpZiBsZW4ocGFydHMpID4gMSBhbmQgcGFydHNbMV0uaXNkaWdpdCgpIGVsc2UgMAogICAgICAgIHR0ZmIgPSBmbG9hdChwYXJ0c1syXSkgaWYgbGVuKHBhcnRzKSA+IDIgZWxzZSA5OS4wCiAgICAgICAgdG90YWwgPSBmbG9hdChwYXJ0c1szXSkgaWYgbGVuKHBhcnRzKSA+IDMgZWxzZSA5OS4wCiAgICAgICAgY3R5cGUgPSBwYXJ0c1s0XSBpZiBsZW4ocGFydHMpID4gNCBlbHNlICIiCiAgICAgICAgd2l0aCBvcGVuKHRtcCwgInJiIikgYXMgZjoKICAgICAgICAgICAgaGVhZCA9IGYucmVhZCg0MDk2KQogICAgICAgIHJldHVybiBjb2RlLCBzaXplLCB0dGZiLCB0b3RhbCwgY3R5cGUsIGhlYWQKICAgIGV4Y2VwdCBFeGNlcHRpb246ICAjIG5vcWE6IEJMRTAwMQogICAgICAgIHJldHVybiAiRVJSIiwgMCwgOTkuMCwgOTkuMCwgIiIsIGIiIgogICAgZmluYWxseToKICAgICAgICB0cnk6CiAgICAgICAgICAgIG9zLmNsb3NlKGZkKQogICAgICAgIGV4Y2VwdCBPU0Vycm9yOgogICAgICAgICAgICBwYXNzCiAgICAgICAgdHJ5OgogICAgICAgICAgICBvcy51bmxpbmsodG1wKQogICAgICAgIGV4Y2VwdCBPU0Vycm9yOgogICAgICAgICAgICBwYXNzCgoKZGVmIHZhbGlkX21lZGlhKGhlYWQsIHNpemUpOgogICAgIiIi5Yik5pat5piv5ZCm5Li65Y+v5pKt5pS+55qE5aqS5L2T5pWw5o2u77yITVBFRy1UUyDmiJYgZk1QNO+8ieOAgiIiIgogICAgaWYgbGVuKGhlYWQpID49IDE4OCBhbmQgaGVhZFswXSA9PSAweDQ3IGFuZCBoZWFkWzE4OF0gPT0gMHg0NzoKICAgICAgICByZXR1cm4gVHJ1ZSwgIk1QRUctVFMiCiAgICBpZiBsZW4oaGVhZCkgPj0gMzc2IGFuZCBoZWFkWzBdID09IDB4NDcgYW5kIGhlYWRbMTg4XSA9PSAweDQ3IGFuZCBoZWFkWzM3Nl0gPT0gMHg0NzoKICAgICAgICByZXR1cm4gVHJ1ZSwgIk1QRUctVFMiCiAgICBpZiBiImZ0eXAiIGluIGhlYWRbOjY0XSBhbmQgc2l6ZSA+PSAxMDI0OgogICAgICAgIHJldHVybiBUcnVlLCAiZk1QNCIKICAgIHJldHVybiBGYWxzZSwgIiIKCgpkZWYgZmlyc3Rfc2VnbWVudCh0ZXh0LCBiYXNlKToKICAgICIiIuS7jiBtM3U4IOmHjOino+aekOWHuuesrOS4gOS4quWPr+aSreaUvueahOWqkuS9k+WcsOWdgO+8iOaUr+aMgSBtYXN0ZXIg5LiOIG1lZGlhIHBsYXlsaXN077yJ44CCIiIiCiAgICBsaW5lcyA9IFtsbi5zdHJpcCgpIGZvciBsbiBpbiB0ZXh0LnNwbGl0bGluZXMoKSBpZiBsbi5zdHJpcCgpXQogICAgZm9yIGxuIGluIGxpbmVzOgogICAgICAgIGlmIGxuLnN0YXJ0c3dpdGgoIiMiKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICByZXR1cm4gdXJsam9pbihiYXNlLCBsbikKICAgIHJldHVybiAiIgoKCmRlZiBjaGVja19jaGFubmVsKGl0ZW0sIHRpbWVvdXQpOgogICAgIiIi6L+U5Zue5qOA5rWL57uT5p6cIGRpY3TjgIIiIiIKICAgIG5hbWUsIGdyb3VwLCB1cmwgPSBpdGVtWyJuYW1lIl0sIGl0ZW1bImdyb3VwIl0sIGl0ZW1bInVybCJdCiAgICBjb2RlLCBzaXplLCB0dGZiLCB0b3RhbCwgY3R5cGUsIGhlYWQgPSBmZXRjaCh1cmwsIDY1NTM2LCB0aW1lb3V0KQogICAgb2sgPSBjb2RlIGluICgiMjAwIiwgIjIwNiIsICI0MTYiKQogICAgZm10ID0gIiIKICAgIGRldGFpbCA9ICIiCiAgICBmaW5hbF91cmwgPSB1cmwKCiAgICBpZiBvazoKICAgICAgICB0ZXh0ID0gaGVhZC5kZWNvZGUoInV0Zi04IiwgZXJyb3JzPSJyZXBsYWNlIikKICAgICAgICBpZiB0ZXh0LmxzdHJpcCgpLnN0YXJ0c3dpdGgoIiNFWFRNM1UiKToKICAgICAgICAgICAgc2VnID0gZmlyc3Rfc2VnbWVudCh0ZXh0LCB1cmwpCiAgICAgICAgICAgIGlmIHNlZyBhbmQgc2VnICE9IHVybDoKICAgICAgICAgICAgICAgIGZpbmFsX3VybCA9IHNlZwogICAgICAgICAgICAgICAgc2NvZGUsIHNzaXplLCBzdHRmYiwgc3RvdGFsLCBzY3R5cGUsIHNoZWFkID0gZmV0Y2goc2VnLCA2NTUzNiwgdGltZW91dCkKICAgICAgICAgICAgICAgIG9rID0gc2NvZGUgaW4gKCIyMDAiLCAiMjA2IiwgIjQxNiIpIGFuZCBzc2l6ZSA+PSAxODgKICAgICAgICAgICAgICAgIGNvZGUsIHNpemUsIHR0ZmIsIHRvdGFsLCBjdHlwZSwgaGVhZCA9IHNjb2RlLCBzc2l6ZSwgc3R0ZmIsIHN0b3RhbCwgc2N0eXBlLCBzaGVhZAogICAgICAgICAgICAgICAgaWYgb2s6CiAgICAgICAgICAgICAgICAgICAgdiwgZm10ID0gdmFsaWRfbWVkaWEoaGVhZCwgc2l6ZSkKICAgICAgICAgICAgICAgICAgICBpZiB2OgogICAgICAgICAgICAgICAgICAgICAgICBkZXRhaWwgPSBmIuWIhueJhyB7Zm10fSIKICAgICAgICAgICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgICAgICAgICBvayA9IEZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgIGRldGFpbCA9ICLliIbniYfpnZ7lqpLkvZPmlbDmja4iCiAgICAgICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgICAgIGRldGFpbCA9IGYi5YiG54mHIEhUVFAge3Njb2RlfSIKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIG9rID0gRmFsc2UKICAgICAgICAgICAgICAgIGRldGFpbCA9ICJtM3U4IOaXoOWPr+eUqOWIhueJhyIKICAgICAgICBlbHNlOgogICAgICAgICAgICB2LCBmbXQgPSB2YWxpZF9tZWRpYShoZWFkLCBzaXplKQogICAgICAgICAgICBpZiB2OgogICAgICAgICAgICAgICAgZGV0YWlsID0gZiLnm7Tov54ge2ZtdH0iCiAgICAgICAgICAgIGVsaWYgc2l6ZSA+PSAxNjM4NCBhbmQgInRleHQvaHRtbCIgbm90IGluIGN0eXBlLmxvd2VyKCk6CiAgICAgICAgICAgICAgICBvayA9IFRydWUKICAgICAgICAgICAgICAgIGZtdCA9ICLkuozov5vliLbmtYEiCiAgICAgICAgICAgICAgICBkZXRhaWwgPSAi55u06L+e5LqM6L+b5Yi25rWBIgogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgb2sgPSBGYWxzZQogICAgICAgICAgICAgICAgZGV0YWlsID0gZiLml6DmnInmlYjlqpLkvZPmlbDmja7vvIh7c2l6ZX0gQu+8iSIKICAgIGVsc2U6CiAgICAgICAgZGV0YWlsID0gZiJIVFRQIHtjb2RlfSIKCiAgICBzcGVlZCA9IHJvdW5kKHNpemUgLyBtYXgodG90YWwsIDAuMDAxKSAvIDEwMjQsIDEpIGlmIHNpemUgZWxzZSAwCiAgICByZXR1cm4gewogICAgICAgICJuYW1lIjogbmFtZSwKICAgICAgICAiZ3JvdXAiOiBncm91cCwKICAgICAgICAidXJsIjogdXJsLAogICAgICAgICJmaW5hbF91cmwiOiBmaW5hbF91cmwsCiAgICAgICAgIm9rIjogb2ssCiAgICAgICAgImNvZGUiOiBjb2RlLAogICAgICAgICJ0dGZiIjogcm91bmQodHRmYiwgMyksCiAgICAgICAgInRvdGFsIjogcm91bmQodG90YWwsIDMpLAogICAgICAgICJzaXplIjogc2l6ZSwKICAgICAgICAic3BlZWRfa2JwcyI6IHNwZWVkLAogICAgICAgICJmb3JtYXQiOiBmbXQsCiAgICAgICAgImRldGFpbCI6ICLmraPluLjmkq3mlL4iIGlmIG9rIGVsc2UgZGV0YWlsLAogICAgfQoKCmRlZiBsb2FkX2NoYW5uZWxzKCk6CiAgICBpbXBvcnQgc3lzCiAgICBzeXMucGF0aC5pbnNlcnQoMCwgc3RyKFNDUklQVFMpKQogICAgaW1wb3J0IGJ1aWxkCiAgICBlbnRyaWVzID0gYnVpbGQucGFyc2VfbTN1KExJVEVfRklMRS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICByZXR1cm4gW3sibmFtZSI6IGVbIm5hbWUiXSwgImdyb3VwIjogZVsiZ3JvdXAiXSwgInVybCI6IGVbInVybCJdfSBmb3IgZSBpbiBlbnRyaWVzXQoKCmRlZiByZW5kZXJfaHRtbChyZXN1bHRzLCBnZW5lcmF0ZWRfYXQpOgogICAgdG90YWwgPSBsZW4ocmVzdWx0cykKICAgIHBhc3NlZCA9IFtyIGZvciByIGluIHJlc3VsdHMgaWYgclsib2siXV0KICAgIGZhaWxlZCA9IFtyIGZvciByIGluIHJlc3VsdHMgaWYgbm90IHJbIm9rIl1dCiAgICBwYXNzX3JhdGUgPSByb3VuZChsZW4ocGFzc2VkKSAvIG1heCgxLCB0b3RhbCkgKiAxMDAsIDEpCiAgICBva190dGZiID0gW3JbInR0ZmIiXSBmb3IgciBpbiBwYXNzZWQgaWYgclsidHRmYiJdIDwgOTBdCiAgICBhdmdfdHRmYiA9IHJvdW5kKHN1bShva190dGZiKSAvIGxlbihva190dGZiKSwgMykgaWYgb2tfdHRmYiBlbHNlIDAKICAgIGF2Z19zcGVlZCA9IHJvdW5kKHN1bShyWyJzcGVlZF9rYnBzIl0gZm9yIHIgaW4gcGFzc2VkKSAvIG1heCgxLCBsZW4ocGFzc2VkKSksIDEpCgogICAgIyDliIbnu4TpgJrov4fnjocKICAgIGJ5X2dyb3VwID0gZGVmYXVsdGRpY3QobGFtYmRhOiBbMCwgMF0pCiAgICBmb3IgciBpbiByZXN1bHRzOgogICAgICAgIGJ5X2dyb3VwW3JbImdyb3VwIl1dWzBdICs9IDEKICAgICAgICBieV9ncm91cFtyWyJncm91cCJdXVsxXSArPSAxIGlmIHJbIm9rIl0gZWxzZSAwCiAgICBncm91cF9yb3dzID0gc29ydGVkKGJ5X2dyb3VwLml0ZW1zKCksIGtleT1sYW1iZGEgeDogKC14WzFdWzFdLCB4WzBdKSkKCiAgICAjIOmmluWtl+iKguiAl+aXtuWIhuW4gwogICAgYnVja2V0cyA9IFsoIuKJpDAuM3MiLCAwLCAwLjMpLCAoIjAuM34xcyIsIDAuMywgMSksICgiMX4zcyIsIDEsIDMpLCAoIj4zcyIsIDMsIDk5OSldCiAgICBkaXN0ID0gWyhsYWJlbCwgc3VtKDEgZm9yIHIgaW4gcGFzc2VkIGlmIGxvIDw9IHJbInR0ZmIiXSA8IGhpKSkgZm9yIGxhYmVsLCBsbywgaGkgaW4gYnVja2V0c10KCiAgICBiYXJzID0gIiIuam9pbigKICAgICAgICBmJzxkaXYgY2xhc3M9ImJhci1yb3ciPjxzcGFuIGNsYXNzPSJiYXItbmFtZSI+e2VzY2FwZShnKX08L3NwYW4+JwogICAgICAgIGYnPGRpdiBjbGFzcz0iYmFyLXRyYWNrIj48ZGl2IGNsYXNzPSJiYXItZmlsbCIgc3R5bGU9IndpZHRoOntwIC8gbiAqIDEwMDouMWZ9JSI+PC9kaXY+PC9kaXY+JwogICAgICAgIGYnPHNwYW4gY2xhc3M9ImJhci1udW0iPntwfS97bn08L3NwYW4+PC9kaXY+JwogICAgICAgIGZvciBnLCAobiwgcCkgaW4gZ3JvdXBfcm93cwogICAgKQogICAgZG1heCA9IG1heCgoYyBmb3IgXywgYyBpbiBkaXN0KSwgZGVmYXVsdD0xKSBvciAxCiAgICBkaXN0X2JhcnMgPSAiIi5qb2luKAogICAgICAgIGYnPGRpdiBjbGFzcz0iYmFyLXJvdyI+PHNwYW4gY2xhc3M9ImJhci1uYW1lIj57bGFiZWx9PC9zcGFuPicKICAgICAgICBmJzxkaXYgY2xhc3M9ImJhci10cmFjayI+PGRpdiBjbGFzcz0iYmFyLWZpbGwgZCIgc3R5bGU9IndpZHRoOntjIC8gZG1heCAqIDEwMDouMWZ9JSI+PC9kaXY+PC9kaXY+JwogICAgICAgIGYnPHNwYW4gY2xhc3M9ImJhci1udW0iPntjfTwvc3Bhbj48L2Rpdj4nCiAgICAgICAgZm9yIGxhYmVsLCBjIGluIGRpc3QKICAgICkKCiAgICBwYXNzX3Jvd3MgPSAiIi5qb2luKAogICAgICAgIGYnPHRyPjx0ZD57ZXNjYXBlKHJbIm5hbWUiXSl9PC90ZD48dGQ+e2VzY2FwZShyWyJncm91cCJdKX08L3RkPicKICAgICAgICBmJzx0ZCBjbGFzcz0ibnVtIj57clsidHRmYiJdOi4zZn1zPC90ZD48dGQgY2xhc3M9Im51bSI+e3JbInNwZWVkX2ticHMiXTouMWZ9IEtCL3M8L3RkPicKICAgICAgICBmJzx0ZD57ZXNjYXBlKHJbImZvcm1hdCJdKX08L3RkPjx0ZCBjbGFzcz0idXJsIj57ZXNjYXBlKHJbInVybCJdWzoxMDBdKX08L3RkPjwvdHI+JwogICAgICAgIGZvciByIGluIHNvcnRlZChwYXNzZWQsIGtleT1sYW1iZGEgeDogeFsidHRmYiJdKVs6ODBdCiAgICApCiAgICBmYWlsX3Jvd3MgPSAiIi5qb2luKAogICAgICAgIGYnPHRyPjx0ZD57ZXNjYXBlKHJbIm5hbWUiXSl9PC90ZD48dGQ+e2VzY2FwZShyWyJncm91cCJdKX08L3RkPicKICAgICAgICBmJzx0ZD57ZXNjYXBlKHJbImRldGFpbCJdKX08L3RkPjx0ZCBjbGFzcz0idXJsIj57ZXNjYXBlKHJbInVybCJdWzoxMDBdKX08L3RkPjwvdHI+JwogICAgICAgIGZvciByIGluIGZhaWxlZFs6MTIwXQogICAgKQoKICAgIHJldHVybiBmIiIiPCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9InpoLUNOIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCxpbml0aWFsLXNjYWxlPTEiPgo8dGl0bGU+SVBUViDmkq3mlL7nuqfmtYvor5XmiqXlkYo8L3RpdGxlPgo8c3R5bGU+Cjpyb290e3stLWJnOiMwZjE0MjA7LS1jYXJkOiMxYTIxMzA7LS1saW5lOiMyYjM0NDY7LS10ZXh0OiNlOGVkZjU7LS1tdXRlZDojOWFhN2JiOy0tYWNjZW50OiM1YjlkZmY7LS1vazojMzhkNmEwOy0tYmFkOiNmZjZiNmJ9fQoqe3tib3gtc2l6aW5nOmJvcmRlci1ib3h9fQpib2R5e3ttYXJnaW46MDtiYWNrZ3JvdW5kOnZhcigtLWJnKTtjb2xvcjp2YXIoLS10ZXh0KTtmb250OjE1cHgvMS43IC1hcHBsZS1zeXN0ZW0sQmxpbmtNYWNTeXN0ZW1Gb250LCJTZWdvZSBVSSIsIk1pY3Jvc29mdCBZYUhlaSIsc2Fucy1zZXJpZn19Ci53cmFwe3ttYXgtd2lkdGg6MTAwMHB4O21hcmdpbjowIGF1dG87cGFkZGluZzo0NHB4IDIwcHggNzJweH19Cmgxe3tmb250LXNpemU6MzBweDttYXJnaW46MCAwIDZweH19Ci5zdWJ7e2NvbG9yOnZhcigtLW11dGVkKTttYXJnaW46MCAwIDMycHh9fQouZ3JpZHt7ZGlzcGxheTpncmlkO2dyaWQtdGVtcGxhdGUtY29sdW1uczpyZXBlYXQoYXV0by1maXQsbWlubWF4KDE4MHB4LDFmcikpO2dhcDoxMnB4O21hcmdpbi1ib3R0b206MThweH19Ci5zdGF0e3tiYWNrZ3JvdW5kOnZhcigtLWNhcmQpO2JvcmRlcjoxcHggc29saWQgdmFyKC0tbGluZSk7Ym9yZGVyLXJhZGl1czoxNHB4O3BhZGRpbmc6MThweCAyMHB4fX0KLnN0YXQgYnt7ZGlzcGxheTpibG9jaztmb250LXNpemU6MzBweDtjb2xvcjp2YXIoLS1hY2NlbnQpfX0KLnN0YXQgYi5va3t7Y29sb3I6dmFyKC0tb2spfX0gLnN0YXQgYi5iYWR7e2NvbG9yOnZhcigtLWJhZCl9fQouc3RhdCBzcGFue3tjb2xvcjp2YXIoLS1tdXRlZCk7Zm9udC1zaXplOjEzcHh9fQouY2FyZHt7YmFja2dyb3VuZDp2YXIoLS1jYXJkKTtib3JkZXI6MXB4IHNvbGlkIHZhcigtLWxpbmUpO2JvcmRlci1yYWRpdXM6MTRweDtwYWRkaW5nOjIycHggMjRweDttYXJnaW4tYm90dG9tOjE4cHh9fQouY2FyZCBoMnt7Zm9udC1zaXplOjE3cHg7bWFyZ2luOjAgMCAxNHB4O2ZvbnQtd2VpZ2h0OjYwMH19Ci50d297e2Rpc3BsYXk6Z3JpZDtncmlkLXRlbXBsYXRlLWNvbHVtbnM6MWZyIDFmcjtnYXA6MThweH19CkBtZWRpYShtYXgtd2lkdGg6NzIwcHgpe3sudHdve3tncmlkLXRlbXBsYXRlLWNvbHVtbnM6MWZyfX19fQouYmFyLXJvd3t7ZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtnYXA6MTBweDttYXJnaW46N3B4IDA7Zm9udC1zaXplOjEzcHh9fQouYmFyLW5hbWV7e3dpZHRoOjExMHB4O2NvbG9yOnZhcigtLW11dGVkKTtmbGV4Om5vbmU7dGV4dC1hbGlnbjpyaWdodH19Ci5iYXItdHJhY2t7e2ZsZXg6MTtoZWlnaHQ6OXB4O2JhY2tncm91bmQ6IzEwMTcyNTtib3JkZXItcmFkaXVzOjlweDtvdmVyZmxvdzpoaWRkZW59fQouYmFyLWZpbGx7e2hlaWdodDoxMDAlO2JhY2tncm91bmQ6bGluZWFyLWdyYWRpZW50KDkwZGVnLHZhcigtLWFjY2VudCksdmFyKC0tb2spKTtib3JkZXItcmFkaXVzOjlweH19Ci5iYXItZmlsbC5ke3tiYWNrZ3JvdW5kOmxpbmVhci1ncmFkaWVudCg5MGRlZywjZjdiOTU1LHZhcigtLWFjY2VudCkpfX0KLmJhci1udW17e3dpZHRoOjUycHg7Y29sb3I6dmFyKC0tbXV0ZWQpO2ZsZXg6bm9uZX19CnRhYmxle3t3aWR0aDoxMDAlO2JvcmRlci1jb2xsYXBzZTpjb2xsYXBzZTtmb250LXNpemU6MTNweH19CnRoLHRke3twYWRkaW5nOjhweCAxMHB4O2JvcmRlci1ib3R0b206MXB4IHNvbGlkIHZhcigtLWxpbmUpO3RleHQtYWxpZ246bGVmdH19CnRoe3tjb2xvcjp2YXIoLS1tdXRlZCk7Zm9udC13ZWlnaHQ6NjAwfX0KdGQubnVte3t0ZXh0LWFsaWduOnJpZ2h0O2ZvbnQtdmFyaWFudC1udW1lcmljOnRhYnVsYXItbnVtc319CnRkLnVybHt7Y29sb3I6dmFyKC0tbXV0ZWQpO2ZvbnQtZmFtaWx5OnVpLW1vbm9zcGFjZSxDb25zb2xhcyxtb25vc3BhY2U7Zm9udC1zaXplOjExcHg7d29yZC1icmVhazpicmVhay1hbGx9fQoudGFne3tkaXNwbGF5OmlubGluZS1ibG9jaztwYWRkaW5nOjJweCA4cHg7Ym9yZGVyLXJhZGl1czo2cHg7YmFja2dyb3VuZDpyZ2JhKDU2LDIxNCwxNjAsLjE1KTtjb2xvcjp2YXIoLS1vayk7Zm9udC1zaXplOjEycHh9fQouZm9vdHt7Y29sb3I6IzZmN2Q5Mjtmb250LXNpemU6MTJweDttYXJnaW4tdG9wOjI0cHh9fQo8L3N0eWxlPgo8L2hlYWQ+Cjxib2R5Pgo8ZGl2IGNsYXNzPSJ3cmFwIj4KICA8aDE+SVBUViDmkq3mlL7nuqfmtYvor5XmiqXlkYo8L2gxPgogIDxwIGNsYXNzPSJzdWIiPuajgOa1i+aXtumXtCB7Z2VuZXJhdGVkX2F0fSDCtyDlr7nosaHmmK/mr4/kuKrpopHpgZPpgJ/luqbmnIDlv6vnmoTpgqPmnaHnur/ot68gwrcg5a6e6ZmF5ouJ5Y+W5bm25qCh6aqMIE1QRUctVFMgLyBmTVA0IOWqkuS9k+WIhueJhzwvcD4KCiAgPGRpdiBjbGFzcz0iZ3JpZCI+CiAgICA8ZGl2IGNsYXNzPSJzdGF0Ij48YiBjbGFzcz0ib2siPntwYXNzX3JhdGV9JTwvYj48c3Bhbj7lj6/mraPluLjmkq3mlL7njoc8L3NwYW4+PC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJzdGF0Ij48YiBjbGFzcz0ib2siPntsZW4ocGFzc2VkKX08L2I+PHNwYW4+6YCa6L+H6aKR6YGTPC9zcGFuPjwvZGl2PgogICAgPGRpdiBjbGFzcz0ic3RhdCI+PGIgY2xhc3M9ImJhZCI+e2xlbihmYWlsZWQpfTwvYj48c3Bhbj7mnKrpgJrov4fpopHpgZM8L3NwYW4+PC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJzdGF0Ij48Yj57YXZnX3R0ZmJ9czwvYj48c3Bhbj7lubPlnYfpppblrZfoioLvvIjpgJrov4fpobnvvIk8L3NwYW4+PC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJzdGF0Ij48Yj57YXZnX3NwZWVkfTwvYj48c3Bhbj7lubPlnYfkuIvovb3pgJ/luqYgS0Ivczwvc3Bhbj48L2Rpdj4KICA8L2Rpdj4KCiAgPGRpdiBjbGFzcz0idHdvIj4KICAgIDxkaXYgY2xhc3M9ImNhcmQiPjxoMj7lkITliIbnu4Tlj6/mkq3mlL7njoc8L2gyPntiYXJzfTwvZGl2PgogICAgPGRpdiBjbGFzcz0iY2FyZCI+PGgyPummluWtl+iKguiAl+aXtuWIhuW4g++8iOmAmui/h+mhue+8iTwvaDI+e2Rpc3RfYmFyc30KICAgICAgPHAgc3R5bGU9ImNvbG9yOnZhcigtLW11dGVkKTtmb250LXNpemU6MTJweDttYXJnaW46MTZweCAwIDAiPuWIpOWumuagh+WHhu+8mkhUVFAgMjAwLzIwNiDkuJTov5Tlm57mnInmlYggTVBFRy1UUyDmiJYgZk1QNCDlqpLkvZPliIbniYfvvIzmiJblj6/noa7orqTnmoTkuozov5vliLbmtYHvvJvku4Xov5Tlm57ntKLlvJXjgIHplJnor6/pobXjgIHotoXml7blnYforrDkuLrmnKrpgJrov4fjgII8L3A+CiAgICA8L2Rpdj4KICA8L2Rpdj4KCiAgPGRpdiBjbGFzcz0iY2FyZCI+CiAgICA8aDI+5pyA5b+r6YCa6L+H55qE5YmNIDgwIOS4qumikemBkyA8c3BhbiBjbGFzcz0idGFnIj7mjInpppblrZfoioLmjpLluo88L3NwYW4+PC9oMj4KICAgIDx0YWJsZT48dGhlYWQ+PHRyPjx0aD7popHpgZM8L3RoPjx0aD7liIbnu4Q8L3RoPjx0aCBzdHlsZT0idGV4dC1hbGlnbjpyaWdodCI+6aaW5a2X6IqCPC90aD48dGggc3R5bGU9InRleHQtYWxpZ246cmlnaHQiPuS4i+i9vemAn+W6pjwvdGg+PHRoPuagvOW8jzwvdGg+PHRoPue6v+i3rzwvdGg+PC90cj48L3RoZWFkPjx0Ym9keT57cGFzc19yb3dzfTwvdGJvZHk+PC90YWJsZT4KICA8L2Rpdj4KCiAgPGRpdiBjbGFzcz0iY2FyZCI+CiAgICA8aDI+5pyq6YCa6L+H6aKR6YGT77yIe2xlbihmYWlsZWQpfe+8iTwvaDI+CiAgICA8dGFibGU+PHRoZWFkPjx0cj48dGg+6aKR6YGTPC90aD48dGg+5YiG57uEPC90aD48dGg+5Y6f5ZugPC90aD48dGg+57q/6LevPC90aD48L3RyPjwvdGhlYWQ+PHRib2R5PntmYWlsX3Jvd3Mgb3IgJzx0cj48dGQgY29sc3Bhbj0iNCI+5YWo6YOo6YCa6L+HPC90ZD48L3RyPid9PC90Ym9keT48L3RhYmxlPgogIDwvZGl2PgoKICA8cCBjbGFzcz0iZm9vdCI+5rWL6K+V5Z+65LqO5pys5py6572R57uc546v5aKD77yM6ZmV6KW/IElQVFYg5L+d5bqV57q/6Lev77yI6ZmV6KW/6aKR6YGT5Y+K5ZCMIElQIOaute+8ieWcqOacrOacuuS4jeWPr+i+vuS9huW3suaMieS9oOeahOimgeaxguWFqOmDqOS/neeVme+8jOWcqOS9oOe9kee7nOS4i+WPr+ato+W4uOS9v+eUqO+8m+WFtuS7luacqumAmui/h+mikemBk+iLpeWcqOS9oOe9kee7nOS4i+WPr+eUqO+8jOWPr+aKiiBVUkwg5Yqg5YWlIGRlYWRfdXJscy5qc29uIOeahCBfa2VlcCDmlZHlm57jgII8L3A+CjwvZGl2Pgo8L2JvZHk+CjwvaHRtbD4KIiIiCgoKZGVmIG1haW4oKToKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLXdvcmtlcnMiLCB0eXBlPWludCwgZGVmYXVsdD0yNSwgaGVscD0i5bm25Y+R5pWw77yM6buY6K6kIDI1IikKICAgIGFwLmFkZF9hcmd1bWVudCgiLS10aW1lb3V0IiwgdHlwZT1pbnQsIGRlZmF1bHQ9MTAsIGhlbHA9IuWNleadoei2heaXtuenkuaVsO+8jOm7mOiupCAxMCIpCiAgICBhcmdzID0gYXAucGFyc2VfYXJncygpCgogICAgZ2xvYmFsIFRJTUVPVVQKICAgIFRJTUVPVVQgPSBhcmdzLnRpbWVvdXQKICAgIGNoYW5uZWxzID0gbG9hZF9jaGFubmVscygpCiAgICBwcmludChmIltwbGF5dGVzdF0g5b6F5rWLIHtsZW4oY2hhbm5lbHMpfSDkuKrpopHpgZPvvIjmr4/popHpgZPmnIDlv6vnur/ot6/vvInvvIzlubblj5Ege2FyZ3Mud29ya2Vyc33vvIzotoXml7Yge2FyZ3MudGltZW91dH1zIiwgZmx1c2g9VHJ1ZSkKCiAgICByZXN1bHRzID0gW10KICAgIGRvbmUgPSAwCiAgICB0MCA9IHRpbWUudGltZSgpCiAgICB3aXRoIFRocmVhZFBvb2xFeGVjdXRvcihtYXhfd29ya2Vycz1hcmdzLndvcmtlcnMpIGFzIGV4OgogICAgICAgIGZ1dHVyZXMgPSB7ZXguc3VibWl0KGNoZWNrX2NoYW5uZWwsIGMsIGFyZ3MudGltZW91dCk6IGMgZm9yIGMgaW4gY2hhbm5lbHN9CiAgICAgICAgZm9yIGZ1dCBpbiBhc19jb21wbGV0ZWQoZnV0dXJlcyk6CiAgICAgICAgICAgIHJlc3VsdHMuYXBwZW5kKGZ1dC5yZXN1bHQoKSkKICAgICAgICAgICAgZG9uZSArPSAxCiAgICAgICAgICAgIGlmIGRvbmUgJSA2MCA9PSAwOgogICAgICAgICAgICAgICAgcHJpbnQoZiJbcGxheXRlc3RdIOi/m+W6piB7ZG9uZX0ve2xlbihjaGFubmVscyl977yM6YCa6L+HIHtzdW0oMSBmb3IgciBpbiByZXN1bHRzIGlmIHJbJ29rJ10pfSIsIGZsdXNoPVRydWUpCgogICAgb3JkZXIgPSB7Y1sibmFtZSJdOiBpIGZvciBpLCBjIGluIGVudW1lcmF0ZShjaGFubmVscyl9CiAgICByZXN1bHRzLnNvcnQoa2V5PWxhbWJkYSByOiBvcmRlci5nZXQoclsibmFtZSJdLCA5OTk5KSkKICAgIG5vdyA9IGRhdGV0aW1lLm5vdyh0aW1lem9uZSh0aW1lZGVsdGEoaG91cnM9OCkpKS5zdHJmdGltZSgiJVktJW0tJWQgJUg6JU0iKQogICAgT1VUX0pTT04ud3JpdGVfdGV4dChqc29uLmR1bXBzKHsiZ2VuZXJhdGVkX2F0Ijogbm93LCAicmVzdWx0cyI6IHJlc3VsdHN9LCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSwgZW5jb2Rpbmc9InV0Zi04IikKICAgIE9VVF9IVE1MLndyaXRlX3RleHQocmVuZGVyX2h0bWwocmVzdWx0cywgbm93KSwgZW5jb2Rpbmc9InV0Zi04IiwgbmV3bGluZT0iXG4iKQoKICAgIHBhc3NlZCA9IHN1bSgxIGZvciByIGluIHJlc3VsdHMgaWYgclsib2siXSkKICAgIHByaW50KAogICAgICAgIGYiW3BsYXl0ZXN0XSDlrozmiJDvvJrpgJrov4cge3Bhc3NlZH0ve2xlbihyZXN1bHRzKX3vvIh7cm91bmQocGFzc2VkIC8gbWF4KDEsIGxlbihyZXN1bHRzKSkgKiAxMDAsIDEpfSXvvInvvIwiCiAgICAgICAgZiLogJfml7Yge3JvdW5kKHRpbWUudGltZSgpIC0gdDAsIDEpfXMiLAogICAgICAgIGZsdXNoPVRydWUsCiAgICApCiAgICBwcmludChmIltwbGF5dGVzdF0g5oql5ZGK77yae09VVF9IVE1MfSIsIGZsdXNoPVRydWUpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""播放级检测：对 site/lite.m3u 每个频道速度最快的线路，实际拉取媒体分片并校验，
+确认能正常播放，然后生成图形报告 site/playtest.html 与数据 site/playtest.json。
+
+用法：
+    python scripts/playtest.py                    # 默认并发 25、超时 10s
+    python scripts/playtest.py --workers 30 --timeout 12
+"""
+
+import argparse
+import json
+import os
+import re
+import subprocess
+import tempfile
+import time
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timedelta, timezone
+from html import escape
+from pathlib import Path
+from urllib.parse import urljoin
+
+ROOT = Path(__file__).resolve().parent.parent
+SCRIPTS = ROOT / "scripts"
+SITE = ROOT / "site"
+LITE_FILE = SITE / "lite.m3u"
+OUT_HTML = SITE / "playtest.html"
+OUT_JSON = SITE / "playtest.json"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+TIMEOUT = 10
+
+
+def fetch(url, limit=65536, timeout=TIMEOUT):
+    """下载最多 limit 字节，返回 (code, size, ttfb, total, content_type, head_bytes)。"""
+    fd, tmp = tempfile.mkstemp()
+    try:
+        proc = subprocess.run(
+            ["curl", "-sS", "-k", "-o", tmp,
+             "-w", "%{http_code}\t%{size_download}\t%{time_starttransfer}\t%{time_total}\t%{content_type}",
+             "--max-time", str(timeout), "-r", f"0-{limit - 1}", "-A", UA, url],
+            capture_output=True, text=True, timeout=timeout + 4,
+        )
+        parts = proc.stdout.strip().split("\t")
+        code = parts[0] if len(parts) > 0 else "ERR"
+        size = int(parts[1]) if len(parts) > 1 and parts[1].isdigit() else 0
+        ttfb = float(parts[2]) if len(parts) > 2 else 99.0
+        total = float(parts[3]) if len(parts) > 3 else 99.0
+        ctype = parts[4] if len(parts) > 4 else ""
+        with open(tmp, "rb") as f:
+            head = f.read(4096)
+        return code, size, ttfb, total, ctype, head
+    except Exception:  # noqa: BLE001
+        return "ERR", 0, 99.0, 99.0, "", b""
+    finally:
+        try:
+            os.close(fd)
+        except OSError:
+            pass
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+
+
+def valid_media(head, size):
+    """判断是否为可播放的媒体数据（MPEG-TS 或 fMP4）。"""
+    if len(head) >= 188 and head[0] == 0x47 and head[188] == 0x47:
+        return True, "MPEG-TS"
+    if len(head) >= 376 and head[0] == 0x47 and head[188] == 0x47 and head[376] == 0x47:
+        return True, "MPEG-TS"
+    if b"ftyp" in head[:64] and size >= 1024:
+        return True, "fMP4"
+    return False, ""
+
+
+def first_segment(text, base):
+    """从 m3u8 里解析出第一个可播放的媒体地址（支持 master 与 media playlist）。"""
+    lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+    for ln in lines:
+        if ln.startswith("#"):
+            continue
+        return urljoin(base, ln)
+    return ""
+
+
+def check_channel(item, timeout):
+    """返回检测结果 dict。"""
+    name, group, url = item["name"], item["group"], item["url"]
+    code, size, ttfb, total, ctype, head = fetch(url, 65536, timeout)
+    ok = code in ("200", "206", "416")
+    fmt = ""
+    detail = ""
+    final_url = url
+
+    if ok:
+        text = head.decode("utf-8", errors="replace")
+        if text.lstrip().startswith("#EXTM3U"):
+            seg = first_segment(text, url)
+            if seg and seg != url:
+                final_url = seg
+                scode, ssize, sttfb, stotal, sctype, shead = fetch(seg, 65536, timeout)
+                ok = scode in ("200", "206", "416") and ssize >= 188
+                code, size, ttfb, total, ctype, head = scode, ssize, sttfb, stotal, sctype, shead
+                if ok:
+                    v, fmt = valid_media(head, size)
+                    if v:
+                        detail = f"分片 {fmt}"
+                    else:
+                        ok = False
+                        detail = "分片非媒体数据"
+                else:
+                    detail = f"分片 HTTP {scode}"
+            else:
+                ok = False
+                detail = "m3u8 无可用分片"
+        else:
+            v, fmt = valid_media(head, size)
+            if v:
+                detail = f"直连 {fmt}"
+            elif size >= 16384 and "text/html" not in ctype.lower():
+                ok = True
+                fmt = "二进制流"
+                detail = "直连二进制流"
+            else:
+                ok = False
+                detail = f"无有效媒体数据（{size} B）"
+    else:
+        detail = f"HTTP {code}"
+
+    speed = round(size / max(total, 0.001) / 1024, 1) if size else 0
+    return {
+        "name": name,
+        "group": group,
+        "url": url,
+        "final_url": final_url,
+        "ok": ok,
+        "code": code,
+        "ttfb": round(ttfb, 3),
+        "total": round(total, 3),
+        "size": size,
+        "speed_kbps": speed,
+        "format": fmt,
+        "detail": "正常播放" if ok else detail,
+    }
+
+
+def load_channels():
+    import sys
+    sys.path.insert(0, str(SCRIPTS))
+    import build
+    entries = build.parse_m3u(LITE_FILE.read_text(encoding="utf-8"))
+    return [{"name": e["name"], "group": e["group"], "url": e["url"]} for e in entries]
+
+
+def render_html(results, generated_at):
+    total = len(results)
+    passed = [r for r in results if r["ok"]]
+    failed = [r for r in results if not r["ok"]]
+    pass_rate = round(len(passed) / max(1, total) * 100, 1)
+    ok_ttfb = [r["ttfb"] for r in passed if r["ttfb"] < 90]
+    avg_ttfb = round(sum(ok_ttfb) / len(ok_ttfb), 3) if ok_ttfb else 0
+    avg_speed = round(sum(r["speed_kbps"] for r in passed) / max(1, len(passed)), 1)
+
+    # 分组通过率
+    by_group = defaultdict(lambda: [0, 0])
+    for r in results:
+        by_group[r["group"]][0] += 1
+        by_group[r["group"]][1] += 1 if r["ok"] else 0
+    group_rows = sorted(by_group.items(), key=lambda x: (-x[1][1], x[0]))
+
+    # 首字节耗时分布
+    buckets = [("≤0.3s", 0, 0.3), ("0.3~1s", 0.3, 1), ("1~3s", 1, 3), (">3s", 3, 999)]
+    dist = [(label, sum(1 for r in passed if lo <= r["ttfb"] < hi)) for label, lo, hi in buckets]
+
+    bars = "".join(
+        f'<div class="bar-row"><span class="bar-name">{escape(g)}</span>'
+        f'<div class="bar-track"><div class="bar-fill" style="width:{p / n * 100:.1f}%"></div></div>'
+        f'<span class="bar-num">{p}/{n}</span></div>'
+        for g, (n, p) in group_rows
+    )
+    dmax = max((c for _, c in dist), default=1) or 1
+    dist_bars = "".join(
+        f'<div class="bar-row"><span class="bar-name">{label}</span>'
+        f'<div class="bar-track"><div class="bar-fill d" style="width:{c / dmax * 100:.1f}%"></div></div>'
+        f'<span class="bar-num">{c}</span></div>'
+        for label, c in dist
+    )
+
+    pass_rows = "".join(
+        f'<tr><td>{escape(r["name"])}</td><td>{escape(r["group"])}</td>'
+        f'<td class="num">{r["ttfb"]:.3f}s</td><td class="num">{r["speed_kbps"]:.1f} KB/s</td>'
+        f'<td>{escape(r["format"])}</td><td class="url">{escape(r["url"][:100])}</td></tr>'
+        for r in sorted(passed, key=lambda x: x["ttfb"])[:80]
+    )
+    fail_rows = "".join(
+        f'<tr><td>{escape(r["name"])}</td><td>{escape(r["group"])}</td>'
+        f'<td>{escape(r["detail"])}</td><td class="url">{escape(r["url"][:100])}</td></tr>'
+        for r in failed[:120]
+    )
+
+    return f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IPTV 播放级测试报告</title>
+<style>
+:root{{--bg:#0f1420;--card:#1a2130;--line:#2b3446;--text:#e8edf5;--muted:#9aa7bb;--accent:#5b9dff;--ok:#38d6a0;--bad:#ff6b6b}}
+*{{box-sizing:border-box}}
+body{{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}}
+.wrap{{max-width:1000px;margin:0 auto;padding:44px 20px 72px}}
+h1{{font-size:30px;margin:0 0 6px}}
+.sub{{color:var(--muted);margin:0 0 32px}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:18px}}
+.stat{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}}
+.stat b{{display:block;font-size:30px;color:var(--accent)}}
+.stat b.ok{{color:var(--ok)}} .stat b.bad{{color:var(--bad)}}
+.stat span{{color:var(--muted);font-size:13px}}
+.card{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:18px}}
+.card h2{{font-size:17px;margin:0 0 14px;font-weight:600}}
+.two{{display:grid;grid-template-columns:1fr 1fr;gap:18px}}
+@media(max-width:720px){{.two{{grid-template-columns:1fr}}}}
+.bar-row{{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:13px}}
+.bar-name{{width:110px;color:var(--muted);flex:none;text-align:right}}
+.bar-track{{flex:1;height:9px;background:#101725;border-radius:9px;overflow:hidden}}
+.bar-fill{{height:100%;background:linear-gradient(90deg,var(--accent),var(--ok));border-radius:9px}}
+.bar-fill.d{{background:linear-gradient(90deg,#f7b955,var(--accent))}}
+.bar-num{{width:52px;color:var(--muted);flex:none}}
+table{{width:100%;border-collapse:collapse;font-size:13px}}
+th,td{{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}}
+th{{color:var(--muted);font-weight:600}}
+td.num{{text-align:right;font-variant-numeric:tabular-nums}}
+td.url{{color:var(--muted);font-family:ui-monospace,Consolas,monospace;font-size:11px;word-break:break-all}}
+.tag{{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(56,214,160,.15);color:var(--ok);font-size:12px}}
+.foot{{color:#6f7d92;font-size:12px;margin-top:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>IPTV 播放级测试报告</h1>
+  <p class="sub">检测时间 {generated_at} · 对象是每个频道速度最快的那条线路 · 实际拉取并校验 MPEG-TS / fMP4 媒体分片</p>
+
+  <div class="grid">
+    <div class="stat"><b class="ok">{pass_rate}%</b><span>可正常播放率</span></div>
+    <div class="stat"><b class="ok">{len(passed)}</b><span>通过频道</span></div>
+    <div class="stat"><b class="bad">{len(failed)}</b><span>未通过频道</span></div>
+    <div class="stat"><b>{avg_ttfb}s</b><span>平均首字节（通过项）</span></div>
+    <div class="stat"><b>{avg_speed}</b><span>平均下载速度 KB/s</span></div>
+  </div>
+
+  <div class="two">
+    <div class="card"><h2>各分组可播放率</h2>{bars}</div>
+    <div class="card"><h2>首字节耗时分布（通过项）</h2>{dist_bars}
+      <p style="color:var(--muted);font-size:12px;margin:16px 0 0">判定标准：HTTP 200/206 且返回有效 MPEG-TS 或 fMP4 媒体分片，或可确认的二进制流；仅返回索引、错误页、超时均记为未通过。</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>最快通过的前 80 个频道 <span class="tag">按首字节排序</span></h2>
+    <table><thead><tr><th>频道</th><th>分组</th><th style="text-align:right">首字节</th><th style="text-align:right">下载速度</th><th>格式</th><th>线路</th></tr></thead><tbody>{pass_rows}</tbody></table>
+  </div>
+
+  <div class="card">
+    <h2>未通过频道（{len(failed)}）</h2>
+    <table><thead><tr><th>频道</th><th>分组</th><th>原因</th><th>线路</th></tr></thead><tbody>{fail_rows or '<tr><td colspan="4">全部通过</td></tr>'}</tbody></table>
+  </div>
+
+  <p class="foot">测试基于本机网络环境，陕西 IPTV 保底线路（陕西频道及同 IP 段）在本机不可达但已按你的要求全部保留，在你网络下可正常使用；其他未通过频道若在你网络下可用，可把 URL 加入 dead_urls.json 的 _keep 救回。</p>
+</div>
+</body>
+</html>
+"""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--workers", type=int, default=25, help="并发数，默认 25")
+    ap.add_argument("--timeout", type=int, default=10, help="单条超时秒数，默认 10")
+    args = ap.parse_args()
+
+    global TIMEOUT
+    TIMEOUT = args.timeout
+    channels = load_channels()
+    print(f"[playtest] 待测 {len(channels)} 个频道（每频道最快线路），并发 {args.workers}，超时 {args.timeout}s", flush=True)
+
+    results = []
+    done = 0
+    t0 = time.time()
+    with ThreadPoolExecutor(max_workers=args.workers) as ex:
+        futures = {ex.submit(check_channel, c, args.timeout): c for c in channels}
+        for fut in as_completed(futures):
+            results.append(fut.result())
+            done += 1
+            if done % 60 == 0:
+                print(f"[playtest] 进度 {done}/{len(channels)}，通过 {sum(1 for r in results if r['ok'])}", flush=True)
+
+    order = {c["name"]: i for i, c in enumerate(channels)}
+    results.sort(key=lambda r: order.get(r["name"], 9999))
+    now = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
+    OUT_JSON.write_text(json.dumps({"generated_at": now, "results": results}, ensure_ascii=False, indent=2), encoding="utf-8")
+    OUT_HTML.write_text(render_html(results, now), encoding="utf-8", newline="\n")
+
+    passed = sum(1 for r in results if r["ok"])
+    print(
+        f"[playtest] 完成：通过 {passed}/{len(results)}（{round(passed / max(1, len(results)) * 100, 1)}%），"
+        f"耗时 {round(time.time() - t0, 1)}s",
+        flush=True,
+    )
+    print(f"[playtest] 报告：{OUT_HTML}", flush=True)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,1 +1,23 @@
-ewogICJf6K+05piOIjogIuS4jumZleilv+mikemBk+WQjCBJUCDmrrUv5Z+f5ZCN55qE57q/6Lev5rC45LmF5L+d5bqV77yaYnVpbGQucHkg5q+P5qyh5p6E5bu66Ieq5Yqo5oqK5ZG95Lit55qE5LiK5ri457q/6Lev5bm25YWlIHBlcm1hbmVudC5tM3XvvIjlj6rlop7kuI3lh4/vvInvvIzkuJTosYHlhY3pu5HlkI3ljZXjgILlj6/mjInpnIDlop7ooaUgaXB2NF9jaWRycyAvIGlwdjZfY2lkcnMgLyBkb21haW5z44CCIiwKICAiaXB2NF9jaWRycyI6IFsKICAgICIzOS4xMzQuMjQuMC8yNCIsCiAgICAiMzkuMTM0LjE4LjAvMjQiLAogICAgIjM5LjEzNC4xOS4wLzI0IgogIF0sCiAgImlwdjRfY2lkcnNfcGx0dl9vbmx5IjogWwogICAgIjM5LjEzNC42NS4wLzI0IiwKICAgICIzOS4xMzQuNjYuMC8yNCIsCiAgICAiMzkuMTM1LjEzOC4wLzI0IiwKICAgICIzOS4xMzQuMTE1LjAvMjQiCiAgXSwKICAiX2lwdjRfY2lkcnNfcGx0dl9vbmx56K+05piOIjogIumZleilv+enu+WKqCBJUFRWIOWQjOS9k+ezuyBQTFRWIENETiDnvJPlrZjmrrXvvJvku4XlvZMgVVJMIOi3r+W+hOWQqyAvUExUVi8g5pe25omN57qz5YWl5L+d5bqV77yM6YG/5YWN6K+v5pS25ZCMIElQIOWFtuS7luS4muWKoSIsCiAgImlwdjZfY2lkcnMiOiBbCiAgICAiMjQwOTo4MDg3OjcwMDA6Oi81MiIsCiAgICAiMjQwOTo4MDg3OjcwMDE6Oi80OCIKICBdLAogICJkb21haW5zIjogWwogICAgImRiaXB0di5zbi5jaGluYW1vYmlsZS5jb20iLAogICAgInp0ZXJlcy5zbi5jaGluYW1vYmlsZS5jb20iCiAgXQp9Cg==
+{
+  "_说明": "与陕西频道同 IP 段/域名的线路永久保底：build.py 每次构建自动把命中的上游线路并入 permanent.m3u（只增不减），且豁免黑名单。可按需增补 ipv4_cidrs / ipv6_cidrs / domains。",
+  "ipv4_cidrs": [
+    "39.134.24.0/24",
+    "39.134.18.0/24",
+    "39.134.19.0/24"
+  ],
+  "ipv4_cidrs_pltv_only": [
+    "39.134.65.0/24",
+    "39.134.66.0/24",
+    "39.135.138.0/24",
+    "39.134.115.0/24"
+  ],
+  "_ipv4_cidrs_pltv_only说明": "陕西移动 IPTV 同体系 PLTV CDN 缓存段；仅当 URL 路径含 /PLTV/ 时才纳入保底，避免误收同 IP 其他业务",
+  "ipv6_cidrs": [
+    "2409:8087:7000::/52",
+    "2409:8087:7001::/48"
+  ],
+  "domains": [
+    "dbiptv.sn.chinamobile.com",
+    "zteres.sn.chinamobile.com"
+  ]
+}

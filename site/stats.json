@@ -1,1 +1,61 @@
-ew0KICAic3RhdHMiOiB7DQogICAgImdlbmVyYXRlZF9hdCI6ICIyMDI2LTEyLTI1IDEyOjIzIiwNCiAgICAic291cmNlIjogImh0dHBzOi8vc3hkbGcuYXBwLndvcmtidWRkeS5ob3N0L2xpdmUubTN1P3NoYXJlY29kZT1ESDU3M0VYN01ZIiwNCiAgICAic3RyZWFtcyI6IDE5NDEsDQogICAgImNoYW5uZWxzIjogNjcxLA0KICAgICJncm91cHMiOiAxMiwNCiAgICAibG9nb19jb3ZlcmFnZSI6IDY1LA0KICAgICJwZXJtYW5lbnRfc3RyZWFtcyI6IDEyODMNCiAgfSwNCiAgImdyb3VwcyI6IFsNCiAgICBbDQogICAgICAi5aSu6KeG6aKR6YGTIiwNCiAgICAgIDUwNw0KICAgIF0sDQogICAgWw0KICAgICAgIuWNq+inhumikemBkyIsDQogICAgICA0NjgNCiAgICBdLA0KICAgIFsNCiAgICAgICLpmZXopb/popHpgZMiLA0KICAgICAgMTY0DQogICAgXSwNCiAgICBbDQogICAgICAi6ZmV6KW/SVBUVuS4k+WMuiIsDQogICAgICAyNDANCiAgICBdLA0KICAgIFsNCiAgICAgICLmuK/mvrPlj7AiLA0KICAgICAgNjkNCiAgICBdLA0KICAgIFsNCiAgICAgICI0Sy84S+i2hemrmOa4hSIsDQogICAgICA1MA0KICAgIF0sDQogICAgWw0KICAgICAgIuS9k+iCsiIsDQogICAgICAxMjcNCiAgICBdLA0KICAgIFsNCiAgICAgICLlsJHlhL/liqjmvKsiLA0KICAgICAgMzgNCiAgICBdLA0KICAgIFsNCiAgICAgICLnuqrlvZXnp5HmlZkiLA0KICAgICAgNDUNCiAgICBdLA0KICAgIFsNCiAgICAgICLpn7PkuZDmiI/mm7IiLA0KICAgICAgMTINCiAgICBdLA0KICAgIFsNCiAgICAgICLlvbHop4bliaflnLoiLA0KICAgICAgMTYzDQogICAgXSwNCiAgICBbDQogICAgICAi5pil5pma5LiT6aKYIiwNCiAgICAgIDU4DQogICAgXQ0KICBdDQp9
+{
+  "stats": {
+    "generated_at": "2026-12-25 12:23",
+    "source": "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
+    "streams": 1941,
+    "channels": 671,
+    "groups": 12,
+    "logo_coverage": 65,
+    "permanent_streams": 1283
+  },
+  "groups": [
+    [
+      "央视频道",
+      507
+    ],
+    [
+      "卫视频道",
+      468
+    ],
+    [
+      "陕西频道",
+      164
+    ],
+    [
+      "陕西IPTV专区",
+      240
+    ],
+    [
+      "港澳台",
+      69
+    ],
+    [
+      "4K/8K超高清",
+      50
+    ],
+    [
+      "体育",
+      127
+    ],
+    [
+      "少儿动漫",
+      38
+    ],
+    [
+      "纪录科教",
+      45
+    ],
+    [
+      "音乐戏曲",
+      12
+    ],
+    [
+      "影视剧场",
+      163
+    ],
+    [
+      "春晚专题",
+      58
+    ]
+  ]
+}
