@@ -17,8 +17,11 @@
 │   ├── sources.json       # 节目源地址列表（新增源改这里）
 │   ├── group_rules.json   # 分组规则：改名/换序/合并/隐藏/关键词归类
 │   ├── dead_urls.json     # 失效线路黑名单（测活生成，可手动编辑救回）
+│   ├── extra_sources.m3u  # 陕西同频段补充源（每周六自动只增不减地并入）
+│   ├── public_sources.json # 公开清单来源列表（供 update_extra.py 抓取）
+│   ├── update_extra.py    # 定时抓取公开清单并按保底网段筛选补充线路
 │   └── source_cache.m3u   # 源站不可用时的回退缓存（首次运行后生成）
-├── .github/workflows/update.yml  # 每天 02:23（北京时间）自动重建并发布
+├── .github/workflows/update.yml  # 每天 02:23 自动重建发布；每周六 03:17 额外更新补充源
 ├── site/                  # 构建产物（由 Actions 直接部署到 Pages）
 │   ├── live.m3u / live.txt       # 完整版：每个频道保留多条备选线路
 │   ├── lite.m3u / lite.txt       # 精简版：每个频道只留一条最优线路
@@ -60,7 +63,7 @@ python scripts/build.py
 
    m3u 用于 VLC / PotPlayer / IPTV Pro / Tivimate；txt（`#genre#` 分组格式，线路附 `|User-Agent=`）用于 TVBox / FongMi / APTV。说明页：`https://<你的用户名>.github.io/<仓库名>/`
 
-之后 Actions 会每天北京时间 02:23 自动重建并发布，无需手动维护。想立即更新随时去 Actions 点 `Run workflow`。
+之后 Actions 会每天北京时间 02:23 自动重建并发布，每周六 03:17 额外抓取公开清单、按 `permanent_hosts.json` 同网段规则只增不减地补充 `extra_sources.m3u` 并立即重建发布，无需手动维护。想立即更新随时去 Actions 点 `Run workflow`；勾选 `强制抓取公开清单更新补充源` 可手动触发一次补充源更新。
 
 > 注：GitHub 对**定时触发**有节能机制——仓库连续 60 天无提交会暂停 cron，一旦你手动 push 或 Run workflow 就会恢复。本项目每天自动运行并部署，通常不会触发该限制。
 
