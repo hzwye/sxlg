@@ -511,6 +511,23 @@ def load_channel_order():
         return {}
 
 
+def load_channel_sequence():
+    """读取频道固定顺序表 {分组: {频道名: 序号}}，用于保持命名统一前的排列。"""
+    try:
+        data = json.loads(ORDER_FILE.read_text(encoding="utf-8"))
+        raw = data.get("sequence", {}) if isinstance(data, dict) else {}
+        if not isinstance(raw, dict):
+            return {}
+        return {
+            group: {n: i for i, n in enumerate(names) if isinstance(n, str)}
+            for group, names in raw.items()
+            if isinstance(names, list)
+        }
+    except Exception as exc:  # noqa: BLE001
+        log(f"频道顺序表读取失败，忽略：{exc}")
+        return {}
+
+
 def load_speed_scores():
     """读取线路测速分数 {url: 首字节秒数}，越小越快；无记录视为 999。"""
     if not SPEED_FILE.exists():
@@ -553,14 +570,15 @@ def shaanxi_tier(name):
     return 2
 
 
-def channel_sort_key(entry, pin_map):
+def channel_sort_key(entry, pin_map, seq_map=None):
     name = entry["name"]
-    # 置顶频道优先，其余按自然排序
+    # 置顶频道优先 → 固定顺序表 → 陕西分级与自然排序兜底
     pin = pin_map.get(name, len(pin_map))
+    seq = (seq_map or {}).get(entry["group"], {}).get(name, 10**6)
     is_shaanxi = entry["group"] == "陕西频道"
     tier = shaanxi_tier(name) if is_shaanxi else 0
     sort_name = cn_digit_normalize(name) if is_shaanxi else name
-    return (group_rank(entry["group"]), pin, tier, natural_key(sort_name))
+    return (group_rank(entry["group"]), pin, seq, tier, natural_key(sort_name))
 
 
 def esc(value):
@@ -760,6 +778,7 @@ def main():
 
     # 排序：分组顺序 → 置顶清单 → 自然排序（数字按数值）→ 同频道内按测速由快到慢
     pin_map = load_channel_order()
+    seq_map = load_channel_sequence()
     speeds = load_speed_scores()
 
     # 完整版：同频道的多条线路按首字节响应时间升序，最快的排第 1 个
@@ -768,6 +787,7 @@ def main():
         is_shaanxi = e["group"] == "陕西频道"
         sort_name = cn_digit_normalize(e["name"]) if is_shaanxi else e["name"]
         return (group_rank(e["group"]), pin_map.get(e["name"], len(pin_map)),
+                seq_map.get(e["group"], {}).get(e["name"], 10**6),
                 shaanxi_tier(e["name"]) if is_shaanxi else 0,
                 natural_key(sort_name), speeds.get(e["url"], 999.0), order[e["name"]])
 
@@ -783,7 +803,7 @@ def main():
         cur = best.get(e["name"])
         if cur is None or line_rank(e) < line_rank(cur):
             best[e["name"]] = e
-    lite = sorted(best.values(), key=lambda e: channel_sort_key(e, pin_map))
+    lite = sorted(best.values(), key=lambda e: channel_sort_key(e, pin_map, seq_map))
 
     # 保底版：只包含永久保底线路（陕西频道及同 IP 段/域名），可单独访问
     logo_by_url = {e["url"]: e["logo"] for e in unique}
