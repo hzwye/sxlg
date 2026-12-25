@@ -807,6 +807,10 @@ http://[2409:8087:7001:20:3::5]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3
 http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226236/index.m3u8
 #EXTINF:-1 tvg-name="中央新影老故事" tvg-logo="https://live.fanmingming.com/tv/老故事.png" group-title="央视频道",中央新影老故事
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226236/index.m3u8?blog.ntnas.top
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="央视频道",CGTN
+http://39.134.24.24/PLTV/88888888/224/3221225736/index.m3u8
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="央视频道",CGTN
+http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225745/index.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225799/index.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
@@ -1509,6 +1513,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
 http://101.35.240.114:88/live.php?id=陕西卫视
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001062/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
+http://112.46.85.60:8009/hls/17/index.m3u8
 #EXTINF:-1 tvg-name="陕西影视" tvg-logo="https://live.fanmingming.com/tv/陕西影视.png" group-title="陕西频道",陕西影视
 http://39.134.24.24/PLTV/88888888/224/3221225997/index.m3u8
 #EXTINF:-1 tvg-name="陕西影视" tvg-logo="https://live.fanmingming.com/tv/陕西影视.png" group-title="陕西频道",陕西影视
@@ -1619,6 +1625,8 @@ http://39.134.24.24/PLTV/88888888/224/3221225991/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226366/index.m3u8
 #EXTINF:-1 tvg-name="西安新闻综合" tvg-logo="https://live.fanmingming.com/tv/西安新闻综合.png" group-title="陕西频道",西安新闻综合
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226366/1.m3u8
+#EXTINF:-1 tvg-name="西安新闻综合" tvg-logo="https://live.fanmingming.com/tv/西安新闻综合.png" group-title="陕西频道",西安新闻综合
+http://112.46.85.60:8009/hls/28/index.m3u8
 #EXTINF:-1 tvg-name="西安都市" group-title="陕西频道",西安都市
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226367/index.m3u8
 #EXTINF:-1 tvg-name="西安都市" group-title="陕西频道",西安都市
@@ -1733,6 +1741,16 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226389/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226000/index.m3u8
 #EXTINF:-1 tvg-name="陕视直播" group-title="陕西频道",陕视直播
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226408/index.m3u8
+#EXTINF:-1 tvg-name="陕西秦腔" group-title="陕西频道",陕西秦腔
+http://112.46.85.60:8009/hls/22/index.m3u8
+#EXTINF:-1 tvg-name="陕西资讯" group-title="陕西频道",陕西资讯
+http://112.46.85.60:8009/hls/18/index.m3u8
+#EXTINF:-1 tvg-name="西安都市频道" tvg-logo="https://live.fanmingming.com/tv/西安都市频道.png" group-title="陕西频道",西安都市频道
+http://112.46.85.60:8009/hls/29/index.m3u8
+#EXTINF:-1 tvg-name="都市青春" group-title="陕西频道",都市青春
+http://112.46.85.60:8009/hls/19/index.m3u8
+#EXTINF:-1 tvg-name="银岭" group-title="陕西频道",银岭
+http://112.46.85.60:8009/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="IHOT爱喜剧" tvg-logo="https://live.fanmingming.com/tv/IHOT爱喜剧.png" group-title="陕西IPTV专区",IHOT爱喜剧
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000010630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000010630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱喜剧" tvg-logo="https://live.fanmingming.com/tv/IHOT爱喜剧.png" group-title="陕西IPTV专区",IHOT爱喜剧

@@ -2525,3 +2525,21 @@ http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001062/index.m3
 http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226236/index.m3u8
 #EXTINF:-1 tvg-name="中央新影老故事" group-title="央视频道",中央新影老故事
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226236/index.m3u8?blog.ntnas.top
+#EXTINF:-1 tvg-name="CGTN" group-title="央视频道",CGTN
+http://39.134.24.24/PLTV/88888888/224/3221225736/index.m3u8
+#EXTINF:-1 tvg-name="CGTN" group-title="央视频道",CGTN
+http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225745/index.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
+http://112.46.85.60:8009/hls/17/index.m3u8
+#EXTINF:-1 tvg-name="陕西资讯" group-title="陕西频道",陕西资讯
+http://112.46.85.60:8009/hls/18/index.m3u8
+#EXTINF:-1 tvg-name="都市青春" group-title="陕西频道",都市青春
+http://112.46.85.60:8009/hls/19/index.m3u8
+#EXTINF:-1 tvg-name="银岭" group-title="陕西频道",银岭
+http://112.46.85.60:8009/hls/20/index.m3u8
+#EXTINF:-1 tvg-name="陕西秦腔" group-title="陕西频道",陕西秦腔
+http://112.46.85.60:8009/hls/22/index.m3u8
+#EXTINF:-1 tvg-name="西安新闻综合" group-title="陕西频道",西安新闻综合
+http://112.46.85.60:8009/hls/28/index.m3u8
+#EXTINF:-1 tvg-name="西安都市频道" group-title="陕西频道",西安都市频道
+http://112.46.85.60:8009/hls/29/index.m3u8
