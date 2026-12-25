@@ -38,6 +38,7 @@ CACHE_FILE = SCRIPTS / "source_cache.m3u"
 LOGO_FILE = SCRIPTS / "logos.json"
 ORDER_FILE = SCRIPTS / "channel_order.json"
 FILTER_FILE = SCRIPTS / "channel_filter.json"
+ALIASES_FILE = SCRIPTS / "channel_aliases.json"
 SOURCES_FILE = SCRIPTS / "sources.json"
 DEAD_FILE = SCRIPTS / "dead_urls.json"
 RULES_FILE = SCRIPTS / "group_rules.json"
@@ -222,9 +223,33 @@ def norm(text):
     return re.sub(r"[\s\-_.·,，。()（）\[\]【】「」:：/\\]", "", text)
 
 
+_CHANNEL_ALIASES = None
+
+
+def load_channel_aliases():
+    """读取频道名统一映射表（按 norm 归一化后精确匹配）。"""
+    global _CHANNEL_ALIASES
+    if _CHANNEL_ALIASES is not None:
+        return _CHANNEL_ALIASES
+    try:
+        data = json.loads(ALIASES_FILE.read_text(encoding="utf-8"))
+        _CHANNEL_ALIASES = {
+            norm(k): v
+            for k, v in (data.get("aliases") or {}).items()
+            if isinstance(k, str) and isinstance(v, str)
+        }
+    except Exception as exc:  # noqa: BLE001
+        log(f"频道名统一映射读取失败，忽略：{exc}")
+        _CHANNEL_ALIASES = {}
+    return _CHANNEL_ALIASES
+
+
 def standardize_channel_name(name):
-    """把 CCTV 数字频道的英文/下划线/高清变体统一为标准中文名，其余保持原样。"""
+    """按统一别名表与 CCTV 标准名规则归一频道名，其余保持原样。"""
     key = norm(name)
+    aliases = load_channel_aliases()
+    if key in aliases:
+        return aliases[key]
     if not key.startswith("cctv"):
         return name
     suffixes = "高清|超清|超高清|标清|" + "|".join(v.split(" ", 1)[1] for v in CCTV_STANDARD_NAMES.values())
