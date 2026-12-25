@@ -1,0 +1,24 @@
+{
+  "_说明": "公开清单来源，供 scripts/update_extra.py 定时抓取；仅保留命中 permanent_hosts.json 同网段/域名的线路，只增不减地并入 extra_sources.m3u。新增来源直接加进 urls 数组即可。",
+  "urls": [
+    "https://gitee.com/scx0/tv/raw/d60d87a8c499ad70271b6cd7f216e438b21d5f2b/zby.m3u",
+    "https://gitee.com/xingzj/ipv6/raw/master/IPV6",
+    "https://gitee.com/zane0514/zhibo/raw/master/ipv6.m3u",
+    "https://gitee.com/junho1688/iptv-source/raw/master/cn2.txt",
+    "https://gitee.com/lxf509078/IPTV/raw/master/CS",
+    "https://gitee.com/xuanbi/IPTV/raw/main/home.m3u8",
+    "https://gitee.com/zhengyf07/qz/raw/master/ip4.m3u",
+    "https://github.com/LivNaruto/MyIPTV/raw/master/陕西PLTV移动CDN版.txt",
+    "https://github.com/colinwanglong/myIPTV/raw/main/移动IPTV.m3u",
+    "https://github.com/ek404-sk/gao/raw/a2db194822b6f9ce2960c91b46b05d1d8fcaa827/list.m3u",
+    "https://github.com/wxt998-tiger/MyIPTV/raw/master/陕西PLTV安康移动ip版.txt",
+    "https://iptvjs.github.io/list/fmml_ipv6.list",
+    "https://iptv.b2og.com/list/o_s_cn.list",
+    "https://itv.aptv.app/china-iptv/sxyd.m3u",
+    "https://live.zbds.top/tv/iptv4.m3u",
+    "https://live.zbds.top/tv/iptv6.m3u",
+    "https://peterhchina.github.io/iptv/IPTV-V4.m3u",
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
+    "https://91zhibo.net/iptv/live.m3u"
+  ]
+}
