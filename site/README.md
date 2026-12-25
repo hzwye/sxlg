@@ -12,7 +12,7 @@
 ├── scripts/
 │   ├── build.py           # 加工脚本：拉取 → 清洗去重 → 补台标/EPG → 生成静态站
 │   ├── logos.json         # 台标库文件名索引（来自 fanmingming/live）
-│   ├── channel_order.json # 置顶频道清单（可选，改这里调整频道顺序）
+│   ├── channel_order.json # 置顶清单 top + 分组固定顺序 sequence
 │   ├── channel_filter.json # 英文频道白名单（无中文频道只保留名单内的）
 │   ├── sources.json       # 节目源地址列表（新增源改这里）
 │   ├── group_rules.json   # 分组规则：改名/换序/合并/隐藏/关键词归类
@@ -142,7 +142,7 @@ python scripts/build.py
 
 - **分组顺序**：改 `scripts/build.py` 里的 `GROUP_ORDER` 列表。当前顺序：央视频道 → 卫视频道 → 陕西频道 → 港澳台 → …（其余不动）。
 - **陕西频道**：组内按 **省 → 市 → 县** 分层排列。省级为"陕西"开头的频道（一套、二套、新闻资讯等），市级为 `SHAANXI_CITIES` 列表里的 10 个地级市 + 杨凌（西安、咸阳、宝鸡、渭南、延安、汉中、榆林、安康、商洛），其余为县级。中文数字按数值排（一套 → 二套 → 三套）。要增减市级名单改 `SHAANXI_CITIES` 即可。
-- **置顶频道**：编辑 `scripts/channel_order.json` 的 `top` 数组，把频道名按你想要的顺序写进去即可，写在最前面的排在最前。名字要和源里的频道名完全一致（可从 `site/lite.m3u` 里复制）。不在清单里的频道按自然排序跟在后面。
+- **频道顺序**：`scripts/channel_order.json` 中 `top` 是置顶清单（写在最前面的排在最前），`sequence` 是按分组记录的固定顺序表（保持频道名统一前的排列）。想调整某个频道的顺序，改 `top` 或在 `sequence` 对应分组里挪动即可；名字要和 `site/lite.m3u` 里的标准名完全一致。新出现的频道不在 `sequence` 里时按自然排序跟在后面。
 - **自然排序**：数字按数值大小排，`CCTV-1 → CCTV-2 → … → CCTV-10`，`CCTV-5+` 紧跟 `CCTV-5`，不再出现 `CCTV-1、CCTV-10、CCTV-2` 这种乱序。
 
 改完本地跑 `python scripts/build.py` 看效果；在 GitHub 上则把改动 commit 推送，工作流下次运行会自动应用。
