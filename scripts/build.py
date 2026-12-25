@@ -315,7 +315,7 @@ def group_rank(group):
 def load_group_rules():
     """读取分组规则配置，返回规整后的字典。"""
     default = {
-        "keyword_move": [], "merge": {}, "hide": [],
+        "keyword_move": [], "merge": {}, "hide": [], "hide_channels": [],
         "rename": {}, "order": list(GROUP_ORDER),
     }
     if not RULES_FILE.exists():
@@ -323,7 +323,7 @@ def load_group_rules():
     try:
         data = json.loads(RULES_FILE.read_text(encoding="utf-8"))
         out = dict(default)
-        for key in ("keyword_move", "merge", "hide", "rename", "order"):
+        for key in ("keyword_move", "merge", "hide", "hide_channels", "rename", "order"):
             val = data.get(key)
             if val is not None:
                 out[key] = val
@@ -331,6 +331,13 @@ def load_group_rules():
     except Exception as exc:  # noqa: BLE001
         log(f"分组规则读取失败，用默认：{exc}")
         return default
+
+
+def load_hidden_channels(rules=None):
+    """读取按频道名隐藏的名单，返回归一化后的名称集合。"""
+    if rules is None:
+        rules = load_group_rules()
+    return {norm(n) for n in (rules.get("hide_channels") or []) if isinstance(n, str)}
 
 
 def apply_group_rules(entries, rules):
@@ -342,6 +349,11 @@ def apply_group_rules(entries, rules):
     global GROUP_ORDER
 
     hide = set(rules.get("hide") or [])
+
+    # 0) 按频道名精确隐藏单个频道（非本组属性、测试信号、点播/串烧等）
+    hidden_names = load_hidden_channels(rules)
+    if hidden_names:
+        entries = [e for e in entries if norm(e["name"]) not in hidden_names]
 
     # 1) 按频道名关键词归类（跳过隐藏组）
     moves = rules.get("keyword_move") or []
@@ -748,12 +760,18 @@ def main():
     # 陕西频道及同 IP 段/域名线路永久保底：并入 permanent.m3u（只增不减）
     hosts = load_permanent_hosts()
     keep = load_channel_filter()
+    hidden_names = load_hidden_channels(rules)
     upstream_perm = [
         e for e in entries
         if (e["group"] == PERMANENT_GROUP or match_permanent_host(e["url"], hosts))
         and not is_garbled(e["name"], e["display"], keep)
+        and norm(e["name"]) not in hidden_names
     ]
-    permanent = save_permanent(disambiguate_migu_channels(load_permanent() + upstream_perm))
+    kept_perm = [e for e in load_permanent() if norm(e["name"]) not in hidden_names]
+    dropped_perm = len(load_permanent()) - len(kept_perm)
+    if dropped_perm:
+        log(f"保底表隐藏频道：移除 {dropped_perm} 条")
+    permanent = save_permanent(disambiguate_migu_channels(kept_perm + upstream_perm))
     perm_urls = {e["url"] for e in permanent}
     log(f"永久保底（陕西频道 + 同 IP 段/域名）：{len(permanent)} 条（本次上游命中 {len(upstream_perm)} 条）")
 

@@ -165,6 +165,7 @@ def main():
     hosts = B.load_permanent_hosts()
     keep = B.load_channel_filter()
     rules = B.load_group_rules()
+    hidden = B.load_hidden_channels(rules)
     by_url, by_pid = load_refs()
 
     existing = B.parse_m3u(EXTRA_FILE.read_text(encoding="utf-8")) if EXTRA_FILE.exists() else []
@@ -181,6 +182,8 @@ def main():
         for e in parse_any(text):
             e["url"] = clean_entry_url(e["url"])
             if not e["url"]:
+                continue
+            if B.norm(e["name"]) in hidden:
                 continue
             if not B.match_permanent_host(e["url"], hosts):
                 continue
@@ -212,6 +215,8 @@ def main():
             e["name"] = name
             e["display"] = display
             e["group"] = group
+            if B.norm(name) in hidden:
+                continue
             key = (name, e["url"])
             if e["url"] in known_urls or key in known_keys or key in seen:
                 continue
