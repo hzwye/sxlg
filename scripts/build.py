@@ -92,6 +92,29 @@ LOGO_ALIASES = {
     "香港卫视": "香港卫视.png",
 }
 
+# CCTV 数字频道标准中文名（与 LOGO_ALIASES 一致）：把 CCTV-15 / CCTV15 / CCTV-15_音乐 等
+# 英文或下划线变体统一归一，避免无中文名被过滤屏蔽、同一频道分裂成多条。
+CCTV_STANDARD_NAMES = {
+    "1": "CCTV-1 综合",
+    "2": "CCTV-2 财经",
+    "3": "CCTV-3 综艺",
+    "4": "CCTV-4 中文国际",
+    "5": "CCTV-5 体育",
+    "5+": "CCTV-5+ 体育赛事",
+    "6": "CCTV-6 电影",
+    "7": "CCTV-7 国防军事",
+    "8": "CCTV-8 电视剧",
+    "9": "CCTV-9 纪录",
+    "10": "CCTV-10 科教",
+    "11": "CCTV-11 戏曲",
+    "12": "CCTV-12 社会与法",
+    "13": "CCTV-13 新闻",
+    "14": "CCTV-14 少儿",
+    "15": "CCTV-15 音乐",
+    "16": "CCTV-16 奥林匹克",
+    "17": "CCTV-17 农业农村",
+}
+
 
 def log(msg):
     print(f"[build] {msg}", flush=True)
@@ -182,6 +205,8 @@ def parse_m3u(text):
             continue
         if line.startswith("#EXTINF"):
             pending = parse_extinf(line)
+            pending["name"] = standardize_channel_name(pending["name"])
+            pending["display"] = standardize_channel_name(pending["display"])
         elif line.startswith("#"):
             continue
         elif pending:
@@ -195,6 +220,18 @@ def parse_m3u(text):
 def norm(text):
     text = unicodedata.normalize("NFKC", text).lower()
     return re.sub(r"[\s\-_.·,，。()（）\[\]【】「」:：/\\]", "", text)
+
+
+def standardize_channel_name(name):
+    """把 CCTV 数字频道的英文/下划线/高清变体统一为标准中文名，其余保持原样。"""
+    key = norm(name)
+    if not key.startswith("cctv"):
+        return name
+    suffixes = "高清|超清|超高清|标清|" + "|".join(v.split(" ", 1)[1] for v in CCTV_STANDARD_NAMES.values())
+    m = re.fullmatch(rf"cctv(\d{{1,2}}\+?)(?:{suffixes})?", key)
+    if not m:
+        return name
+    return CCTV_STANDARD_NAMES.get(m.group(1), name)
 
 
 def load_logo_index():
