@@ -64,6 +64,11 @@ def fetch_one(url):
         return url, None, str(exc)[:120]
 
 
+def clean_entry_url(url):
+    """公开清单常用 url1#url2#url3 表示主备线路；只取第一段，避免把多地址拼成一条无效 URL。"""
+    return B.clean_url(url.split("#", 1)[0])
+
+
 def parse_txt(text):
     """解析 #genre# 分组格式的 TXT 订阅。"""
     entries = []
@@ -84,7 +89,7 @@ def parse_txt(text):
         url = url_part.strip()
         if "|User-Agent=" in url:
             url, ua = url.split("|User-Agent=", 1)
-        url = B.clean_url(url)
+        url = clean_entry_url(url)
         if not url:
             continue
         name = name.strip()
@@ -174,6 +179,9 @@ def main():
     added = []
     for url, text in ok:
         for e in parse_any(text):
+            e["url"] = clean_entry_url(e["url"])
+            if not e["url"]:
+                continue
             if not B.match_permanent_host(e["url"], hosts):
                 continue
             if B.is_garbled(e["name"], e["display"], keep):
