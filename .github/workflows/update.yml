@@ -2,8 +2,8 @@ name: 更新 IPTV 订阅
 
 on:
   schedule:
-    # 每天 02:00（北京时间）= UTC 18:00
-    - cron: '0 18 * * *'
+    # 每天 02:23（北京时间）= UTC 18:23；避开整点高峰（GitHub 官方建议），减少排队延迟
+    - cron: '23 18 * * *'
   workflow_dispatch:
   push:
     branches:
