@@ -2,7 +2,10 @@
   "_说明": "分组规则，处理后顺序：keyword_move(按频道名归类) → merge(合并分组) → hide(隐藏分组) → rename(改名) → 按 order 排序。默认全部留空=保持现状。",
 
   "_keyword_move_用法": "按频道名关键词把频道移到目标分组。match=关键词(子串)，to=目标分组，from=只对哪个原分组生效(留空=对所有分组)。例：{\"match\":\"新闻综合\",\"to\":\"地方资讯\",\"from\":\"其他频道\"}",
-  "keyword_move": [],
+  "keyword_move": [
+    {"match": "IHOT", "to": "陕西IPTV专区"},
+    {"match": "NewTV", "to": "陕西IPTV专区"}
+  ],
 
   "_merge_用法": "把 key 分组整体并入 value 分组。例：\"春晚专题\": \"影视剧场\" 表示把春晚专题并入影视剧场。",
   "merge": {
