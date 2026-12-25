@@ -4,7 +4,14 @@ on:
   schedule:
     # 每天 02:23（北京时间）= UTC 18:23；避开整点高峰（GitHub 官方建议），减少排队延迟
     - cron: '23 18 * * *'
+    # 每周六 03:17（北京时间）= UTC 19:17；抓取公开清单更新补充源并构建部署
+    - cron: '17 19 * * 6'
   workflow_dispatch:
+    inputs:
+      update_extra:
+        description: '强制抓取公开清单更新补充源'
+        type: boolean
+        default: false
   push:
     branches:
       - main
@@ -14,7 +21,7 @@ on:
       - '.github/workflows/update.yml'
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -28,6 +35,20 @@ jobs:
     steps:
       - name: 检出仓库
         uses: actions/checkout@v5
+
+      - name: 抓取公开清单更新补充源
+        id: extra
+        if: github.event.schedule == '17 19 * * 6' || inputs.update_extra
+        run: python scripts/update_extra.py
+
+      - name: 提交补充源更新
+        if: steps.extra.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/extra_sources.m3u
+          git commit -m "chore: auto update extra_sources.m3u"
+          git push
 
       - name: 安装 Python
         uses: actions/setup-python@v6
