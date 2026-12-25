@@ -40,16 +40,6 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225660/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225965/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226010/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226583/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226246/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226408/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226552/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合
 http://39.134.66.110/PLTV/88888888/224/3221225816/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV-1 综合
 http://39.134.66.48/PLTV/88888888/224/3221225816/index.m3u8
@@ -413,8 +403,6 @@ http://39.134.24.24/PLTV/88888888/224/3221225666/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225759/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="央视频道",CCTV-8 电视剧
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226407/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="央视频道",CCTV-8 电视剧
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226012/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="央视频道",CCTV-8 电视剧
 http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226012/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="央视频道",CCTV-8 电视剧
@@ -2066,8 +2054,6 @@ http://[2409:8087:7001:20:3::6]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3
 #EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://live.fanmingming.com/tv/陕西都市青春.png" group-title="陕西频道",陕西都市青春
 http://39.134.24.24/PLTV/88888888/224/3221225999/index.m3u8
 #EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://live.fanmingming.com/tv/陕西都市青春.png" group-title="陕西频道",陕西都市青春
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226358/index.m3u8
-#EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://live.fanmingming.com/tv/陕西都市青春.png" group-title="陕西频道",陕西都市青春
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001593/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="陕西都市青春" tvg-logo="https://live.fanmingming.com/tv/陕西都市青春.png" group-title="陕西频道",陕西都市青春
 http://[2409:8087:7001:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226358/1.m3u8
@@ -2151,14 +2137,6 @@ http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001062/index.m3
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225821/index.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226388/index.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226032/index.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226356/index.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226458/index.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226893/index.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226246/index.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
@@ -2379,8 +2357,6 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226556/index.m3u8
 http://[2409:8087:7000:20::4]/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226556/index.m3u8
 #EXTINF:-1 tvg-name="镇巴" group-title="陕西频道",镇巴
 http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226457/1.m3u8
-#EXTINF:-1 tvg-name="镇巴" group-title="陕西频道",镇巴
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226457/index.m3u8
 #EXTINF:-1 tvg-name="城固" group-title="陕西频道",城固
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226920/index.m3u8
 #EXTINF:-1 tvg-name="安塞" group-title="陕西频道",安塞
@@ -2750,8 +2726,6 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226346/index.m3u8
 #EXTINF:-1 tvg-name="家庭理财" tvg-logo="https://live.fanmingming.com/tv/家庭理财.png" group-title="陕西IPTV专区",家庭理财
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226244/index.m3u8
 #EXTINF:-1 tvg-name="家庭理财" tvg-logo="https://live.fanmingming.com/tv/家庭理财.png" group-title="陕西IPTV专区",家庭理财
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226247/index.m3u8
-#EXTINF:-1 tvg-name="家庭理财" tvg-logo="https://live.fanmingming.com/tv/家庭理财.png" group-title="陕西IPTV专区",家庭理财
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226247/index.m3u8
 #EXTINF:-1 tvg-name="SiTV欢笑剧场4K" group-title="陕西IPTV专区",SiTV欢笑剧场4K
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226582/index.m3u8
@@ -2781,8 +2755,6 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226574/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226583/index.m3u8
 #EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://live.fanmingming.com/tv/游戏风云.png" group-title="陕西IPTV专区",游戏风云
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226579/index.m3u8
-#EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://live.fanmingming.com/tv/游戏风云.png" group-title="陕西IPTV专区",游戏风云
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226803/index.m3u8
 #EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://live.fanmingming.com/tv/游戏风云.png" group-title="陕西IPTV专区",游戏风云
 http://[2409:8087:7001:20:2::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226579/index.m3u8
 #EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://live.fanmingming.com/tv/游戏风云.png" group-title="陕西IPTV专区",游戏风云
@@ -2815,12 +2787,6 @@ http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000007000010003/index.
 http://zteres.sn.chinamobile.com:6060/000000001000/2000000002000000090/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000090&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://live.fanmingming.com/tv/东方财经.png" group-title="陕西IPTV专区",东方财经
 http://zteres.sn.chinamobile.com:6060/000000001000/5000000007000010003/1.m3u8?channel-id=bestzb&Contentid=5000000007000010003&livemode=1&stbId=3
-#EXTINF:-1 tvg-name="中视购物" tvg-logo="https://live.fanmingming.com/tv/中视购物.png" group-title="陕西IPTV专区",中视购物
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226900/index.m3u8
-#EXTINF:-1 tvg-name="乐游" tvg-logo="https://live.fanmingming.com/tv/乐游.png" group-title="陕西IPTV专区",乐游
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226580/index.m3u8
-#EXTINF:-1 tvg-name="乐游" tvg-logo="https://live.fanmingming.com/tv/乐游.png" group-title="陕西IPTV专区",乐游
-http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226580/index.m3u8
 #EXTINF:-1 tvg-name="北京家有购物" group-title="陕西IPTV专区",北京家有购物
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226355/index.m3u8
 #EXTINF:-1 tvg-name="吉林家家购物" group-title="陕西IPTV专区",吉林家家购物
@@ -2921,8 +2887,6 @@ http://39.134.24.24/PLTV/88888888/224/3221226007/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226350/index.m3u8
 #EXTINF:-1 tvg-name="财富天下" tvg-logo="https://live.fanmingming.com/tv/财富天下.png" group-title="陕西IPTV专区",财富天下
 http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226350/index.m3u8
-#EXTINF:-1 tvg-name="江西风尚购物" group-title="陕西IPTV专区",江西风尚购物
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226326/index.m3u8
 #EXTINF:-1 tvg-name="法治天地" tvg-logo="https://live.fanmingming.com/tv/法治天地.png" group-title="陕西IPTV专区",法治天地
 http://[2409:8087:7001:20:1000::88]:6610/000000001000/9001547084732463424/index.m3u8?channel-id=bestzb&Contentid=9001547084732463424&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="法治天地" tvg-logo="https://live.fanmingming.com/tv/法治天地.png" group-title="陕西IPTV专区",法治天地
@@ -3237,8 +3201,6 @@ http://101.35.240.114:88/live.php?id=五星体育
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226803/index.m3u8
 #EXTINF:-1 tvg-name="劲爆体育" tvg-logo="https://live.fanmingming.com/tv/劲爆体育.png" group-title="体育",劲爆体育
 http://[2409:8087:7001:20:3::6]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226239/index.m3u8
-#EXTINF:-1 tvg-name="北京体育休闲" tvg-logo="https://live.fanmingming.com/tv/北京体育休闲.png" group-title="体育",北京体育休闲
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226232/index.m3u8
 #EXTINF:-1 tvg-name="北京冬奥纪实" group-title="体育",北京冬奥纪实
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226232/index.m3u8
 #EXTINF:-1 tvg-name="北京冬奥纪实" group-title="体育",北京冬奥纪实
@@ -3305,10 +3267,6 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225836/index.m3u8
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225839/index.m3u8
 #EXTINF:-1 tvg-name="百视通体育" group-title="体育",百视通体育
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225845/index.m3u8
-#EXTINF:-1 tvg-name="百视通体育" group-title="体育",百视通体育
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225835/index.m3u8
-#EXTINF:-1 tvg-name="百视通体育" group-title="体育",百视通体育
-http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225837/index.m3u8
 #EXTINF:-1 tvg-name="百视通体育" group-title="体育",百视通体育
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225848/index.m3u8
 #EXTINF:-1 tvg-name="百视通体育" group-title="体育",百视通体育

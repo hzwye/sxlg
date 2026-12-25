@@ -45,6 +45,7 @@ RULES_FILE = SCRIPTS / "group_rules.json"
 PERMANENT_FILE = SCRIPTS / "permanent.m3u"
 PERMANENT_HOSTS_FILE = SCRIPTS / "permanent_hosts.json"
 SPEED_FILE = SCRIPTS / "speed_scores.json"  # 线路首字节响应时间（秒），越小越快
+PID_NAMES_FILE = SCRIPTS / "pid_names.json"  # PID -> 权威频道名，冲突线路按此剔除
 PERMANENT_GROUP = "陕西频道"  # 该组永久保底：不受黑名单影响，上游新增自动并入，上游丢失不减
 MIGU_BASE_NAMES = {"咪咕直播", "咪咕视频"}  # 陕西 IPTV 中每个节目 ID 是独立频道，需按序号区分
 
@@ -338,6 +339,55 @@ def load_hidden_channels(rules=None):
     if rules is None:
         rules = load_group_rules()
     return {norm(n) for n in (rules.get("hide_channels") or []) if isinstance(n, str)}
+
+
+def load_pid_names():
+    """读取 PID -> 权威频道名映射（标准名），用于剔除同 PID 标成其它名字的冲突线路。"""
+    if not PID_NAMES_FILE.exists():
+        return {}
+    try:
+        data = json.loads(PID_NAMES_FILE.read_text(encoding="utf-8"))
+        raw = data.get("pids", {}) if isinstance(data, dict) else data
+        return {
+            str(pid): standardize_channel_name(name)
+            for pid, name in raw.items()
+            if str(pid).isdigit() and isinstance(name, str) and name.strip()
+        }
+    except Exception as exc:  # noqa: BLE001
+        log(f"PID 权威名表读取失败，忽略：{exc}")
+        return {}
+
+
+def filter_url_conflicts(entries, pid_names):
+    """同一 URL 被多个频道名共用时只保留权威名下的线路，其余频道名的该条剔除。
+
+    PID 编号只在本平台内有效（同一 PID 在 88888888 / 88888890 / 其它省份平台上
+    可能是不同频道），所以冲突按「完全相同的 URL」判定，不跨平台按 PID 全局匹配。
+    权威名优先取 pid_names.json 的 PID -> 频道名，未收录时退回该 URL 上出现
+    次数最多的名字（并列取首次出现）。
+    """
+    by_url = {}
+    for e in entries:
+        by_url.setdefault(e["url"], []).append(e)
+    dropped = []
+    drop_keys = set()
+    for url, items in by_url.items():
+        names = list(dict.fromkeys(e["name"] for e in items))
+        if len(names) < 2:
+            continue
+        m = re.search(r"/224/(\d+)/", url)
+        auth = pid_names.get(m.group(1)) if m else None
+        if auth not in names:
+            counts = Counter(e["name"] for e in entries)
+            auth = max(names, key=lambda n: counts[n])
+            log(f"URL 冲突未收录权威名，暂留出现最多的：{auth}（{url.split('/224/')[-1][:14]}）")
+        for e in items:
+            if e["name"] != auth:
+                dropped.append((e["name"], auth, url))
+                drop_keys.add(id(e))
+    if not dropped:
+        return entries, []
+    return [e for e in entries if id(e) not in drop_keys], dropped
 
 
 def apply_group_rules(entries, rules):
@@ -752,6 +802,13 @@ def main():
     entries = disambiguate_migu_channels(entries)
     log(f"解析出 {len(entries)} 条线路")
 
+    # 同一 URL 冲突：只保留权威名下的线路，标成其它频道名的同 URL 条目剔除
+    pid_names = load_pid_names()
+    entries, pid_dropped = filter_url_conflicts(entries, pid_names)
+    for name, auth, url in pid_dropped:
+        log(f"  URL 冲突剔除：{name} -> 保留 {auth}（{url.split('/224/')[-1][:14]}）")
+    log(f"URL 权威名去冲突：移除 {len(pid_dropped)} 条")
+
     # 应用分组规则（关键词归类 → 合并 → 隐藏 → 改名）
     rules = load_group_rules()
     entries = apply_group_rules(entries, rules)
@@ -771,6 +828,11 @@ def main():
     dropped_perm = len(load_permanent()) - len(kept_perm)
     if dropped_perm:
         log(f"保底表隐藏频道：移除 {dropped_perm} 条")
+    kept_perm, perm_pid_dropped = filter_url_conflicts(kept_perm, pid_names)
+    if perm_pid_dropped:
+        for name, auth, url in perm_pid_dropped:
+            log(f"  保底表 URL 冲突剔除：{name} -> 保留 {auth}（{url.split('/224/')[-1][:14]}）")
+        log(f"保底表 URL 权威名去冲突：移除 {len(perm_pid_dropped)} 条")
     permanent = save_permanent(disambiguate_migu_channels(kept_perm + upstream_perm))
     perm_urls = {e["url"] for e in permanent}
     log(f"永久保底（陕西频道 + 同 IP 段/域名）：{len(permanent)} 条（本次上游命中 {len(upstream_perm)} 条）")
