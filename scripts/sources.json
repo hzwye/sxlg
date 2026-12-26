@@ -1,6 +1,7 @@
 {
   "_说明": "节目源地址列表。新增源就往 sources 数组里加一行 URL，删除源就去掉对应行。",
   "sources": [
-    "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY"
+    "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
+    "https://raw.githubusercontent.com/hzwye/sxlgybb/main/playlist.m3u"
   ]
 }

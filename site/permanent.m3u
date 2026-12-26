@@ -1743,6 +1743,10 @@ http://101.35.240.114:88/live.php?id=陕西卫视
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001062/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
 http://112.46.85.60:8009/hls/17/index.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
+http://stream.snrtv.com/sxbc-star-bgsuU2.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="陕西频道",陕西卫视
+http://gd.109926.xyz:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="陕西影视" tvg-logo="https://live.fanmingming.com/tv/陕西影视.png" group-title="陕西频道",陕西影视
 http://39.134.24.24/PLTV/88888888/224/3221225997/index.m3u8
 #EXTINF:-1 tvg-name="陕西影视" tvg-logo="https://live.fanmingming.com/tv/陕西影视.png" group-title="陕西频道",陕西影视
@@ -1975,12 +1979,24 @@ http://112.46.85.60:8009/hls/22/index.m3u8
 http://112.46.85.60:8009/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="西安都市频道" tvg-logo="https://live.fanmingming.com/tv/西安都市频道.png" group-title="陕西频道",西安都市频道
 http://112.46.85.60:8009/hls/29/index.m3u8
+#EXTINF:-1 tvg-name="体育休闲" group-title="陕西频道",体育休闲
+http://stream.snrtv.com/sxbc-7-yEGR48.m3u8
 #EXTINF:-1 tvg-name="城园" group-title="陕西频道",城园
 http://[2409:8087:7000:20::4]/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226920/index.m3u8
+#EXTINF:-1 tvg-name="新闻资讯" group-title="陕西频道",新闻资讯
+http://stream.snrtv.com/sxbc-1-jmJTU8.m3u8
+#EXTINF:-1 tvg-name="秦腔频道" group-title="陕西频道",秦腔频道
+http://stream.snrtv.com/sxbc-5-degCMP.m3u8
+#EXTINF:-1 tvg-name="移动电视" group-title="陕西频道",移动电视
+http://stream.snrtv.com/sxbc-yd-dknJRX.m3u8
 #EXTINF:-1 tvg-name="都市青春" group-title="陕西频道",都市青春
 http://112.46.85.60:8009/hls/19/index.m3u8
+#EXTINF:-1 tvg-name="都市青春" group-title="陕西频道",都市青春
+http://stream.snrtv.com/sxbc-2-cDFW25.m3u8
 #EXTINF:-1 tvg-name="银岭" group-title="陕西频道",银岭
 http://112.46.85.60:8009/hls/20/index.m3u8
+#EXTINF:-1 tvg-name="银龄频道" group-title="陕西频道",银龄频道
+http://stream.snrtv.com/sxbc-3-hjlzIW.m3u8
 #EXTINF:-1 tvg-name="IHOT爱喜剧" tvg-logo="https://live.fanmingming.com/tv/IHOT爱喜剧.png" group-title="陕西IPTV专区",IHOT爱喜剧
 http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000010630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000010630&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="IHOT爱喜剧" tvg-logo="https://live.fanmingming.com/tv/IHOT爱喜剧.png" group-title="陕西IPTV专区",IHOT爱喜剧
