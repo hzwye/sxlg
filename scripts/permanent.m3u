@@ -2781,3 +2781,17 @@ http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001699/index.m3
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000002485/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="CCTV-风云音乐" group-title="央视频道",CCTV-风云音乐
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000002525/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-name="IPTV8+" group-title="陕西IPTV专区",IPTV8+
+http://39.134.24.24/PLTV/88888888/224/3221226013/index.m3u8
+#EXTINF:-1 tvg-name="IPTV5+" group-title="陕西IPTV专区",IPTV5+
+http://39.134.24.24/PLTV/88888888/224/3221226015/index.m3u8
+#EXTINF:-1 tvg-name="IPTV3+" group-title="陕西IPTV专区",IPTV3+
+http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226341/index.m3u8
+#EXTINF:-1 tvg-name="IPTV5+" group-title="陕西IPTV专区",IPTV5+
+http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226342/index.m3u8
+#EXTINF:-1 tvg-name="IPTV6+" group-title="陕西IPTV专区",IPTV6+
+http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226343/index.m3u8
+#EXTINF:-1 tvg-name="IPTV8+" group-title="陕西IPTV专区",IPTV8+
+http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226344/index.m3u8
+#EXTINF:-1 tvg-name="IPTV5+" group-title="陕西IPTV专区",IPTV5+
+http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226345/index.m3u8

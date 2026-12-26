@@ -1,12 +1,12 @@
 {
   "stats": {
-    "generated_at": "2026-12-26 17:02",
+    "generated_at": "2026-12-26 17:09",
     "source": "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
-    "streams": 1951,
-    "channels": 421,
+    "streams": 1958,
+    "channels": 425,
     "groups": 12,
     "logo_coverage": 75,
-    "permanent_streams": 1391
+    "permanent_streams": 1398
   },
   "groups": [
     [
@@ -23,7 +23,7 @@
     ],
     [
       "陕西IPTV专区",
-      296
+      303
     ],
     [
       "港澳台",
