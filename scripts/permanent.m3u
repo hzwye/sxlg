@@ -2800,18 +2800,4 @@ http://zteres.sn.chinamobile.com:6060/000000001000/2000000003000000033/1.m3u8?ch
 #EXTINF:-1 tvg-name="城园" group-title="陕西频道",城园
 http://[2409:8087:7000:20::4]/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226920/index.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
-http://stream.snrtv.com/sxbc-star-bgsuU2.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="陕西频道",陕西卫视
 http://gd.109926.xyz:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="新闻资讯" group-title="陕西频道",新闻资讯
-http://stream.snrtv.com/sxbc-1-jmJTU8.m3u8
-#EXTINF:-1 tvg-name="都市青春" group-title="陕西频道",都市青春
-http://stream.snrtv.com/sxbc-2-cDFW25.m3u8
-#EXTINF:-1 tvg-name="银龄频道" group-title="陕西频道",银龄频道
-http://stream.snrtv.com/sxbc-3-hjlzIW.m3u8
-#EXTINF:-1 tvg-name="秦腔频道" group-title="陕西频道",秦腔频道
-http://stream.snrtv.com/sxbc-5-degCMP.m3u8
-#EXTINF:-1 tvg-name="体育休闲" group-title="陕西频道",体育休闲
-http://stream.snrtv.com/sxbc-7-yEGR48.m3u8
-#EXTINF:-1 tvg-name="移动电视" group-title="陕西频道",移动电视
-http://stream.snrtv.com/sxbc-yd-dknJRX.m3u8

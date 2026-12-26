@@ -633,17 +633,19 @@ http://192.151.150.154/live/wsjk.m3u8
 #EXTINF:-1 tvg-name="CCTV-卫生健康" group-title="央视频道",CCTV-卫生健康
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wsjk
 #EXTINF:-1 tvg-name="CCTV-卫生健康" group-title="央视频道",CCTV-卫生健康
+http://198.204.228.26/live/wsjk.m3u8
+#EXTINF:-1 tvg-name="CCTV-卫生健康" group-title="央视频道",CCTV-卫生健康
 http://107.150.60.122/live/wsjk.m3u8
 #EXTINF:-1 tvg-name="CCTV移动" group-title="央视频道",CCTV移动
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/649e19038fa74514ab3f00febbcd6de0/1200.m3u8
+#EXTINF:-1 tvg-name="央视网品味辽宁" group-title="央视频道",央视网品味辽宁
+https://live.yang-1989.eu.org/douyin/25664317329
 #EXTINF:-1 tvg-name="央视网美学" group-title="央视频道",央视网美学
 https://live.yang-1989.eu.org/douyin/48025733893
 #EXTINF:-1 tvg-name="央视文艺" group-title="央视频道",央视文艺
 https://live.yang-1989.eu.org/douyin/1027321223
 #EXTINF:-1 tvg-name="央视网新闻" group-title="央视频道",央视网新闻
 https://live.yang-1989.eu.org/douyin/1606137427
-#EXTINF:-1 tvg-name="央视网品味辽宁" group-title="央视频道",央视网品味辽宁
-https://live.yang-1989.eu.org/douyin/25664317329
 #EXTINF:-1 tvg-name="央视网超级工厂" group-title="央视频道",央视网超级工厂
 https://live.yang-1989.eu.org/douyin/23265780613
 #EXTINF:-1 tvg-name="央视网" group-title="央视频道",央视网
@@ -2398,6 +2400,8 @@ http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hycxldb
 #EXTINF:-1 tvg-name="陈翔六点半" group-title="影视剧场",陈翔六点半
 https://live.yang-1989.eu.org/huya/11274154
+#EXTINF:-1 tvg-name="TheAsylumMovies" group-title="影视剧场",TheAsylumMovies
+https://live.yang-1989.eu.org/twitch/theasylummovies
 #EXTINF:-1 tvg-name="周星驰" group-title="影视剧场",周星驰
 http://173.208.234.146/live/vlzxc.m3u8
 #EXTINF:-1 tvg-name="成龙" group-title="影视剧场",成龙
@@ -2416,8 +2420,6 @@ https://alimov2.a.kwimgs.com/upic/2022/06/02/07/BMjAyMjA2MDIwNzI2MzZfOTU2MzA3MDg
 https://vip.ffzy-play7.com/20230204/13202_2844d10a/index.m3u8
 #EXTINF:-1 tvg-name="天若有情" group-title="影视剧场",天若有情
 https://vip.ffzy-play6.com/20221112/6132_760d67fd/index.m3u8
-#EXTINF:-1 tvg-name="TheAsylumMovies" group-title="影视剧场",TheAsylumMovies
-https://live.yang-1989.eu.org/twitch/theasylummovies
 #EXTINF:-1 tvg-name="周润发" group-title="影视剧场",周润发
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbzrf
 #EXTINF:-1 tvg-name="林正英" group-title="影视剧场",林正英
@@ -2508,12 +2510,12 @@ http://[2409:8087:7000:20:1000::22]:6060/000000001000/6000000006000290630/index.
 http://211.33.246.4:32954/cj_live/myStream.sdp/chunklist_w517347500.m3u8
 #EXTINF:-1 tvg-name="虎牙英雄联盟赛事" group-title="体育",虎牙英雄联盟赛事
 https://live.yang-1989.eu.org/huya/lpl
-#EXTINF:-1 tvg-name="华少体育解说" group-title="体育",华少体育解说
-https://live.yang-1989.eu.org/douyin/75604127264
 #EXTINF:-1 tvg-name="武术世界" group-title="体育",武术世界
 http://live.dxhmt.cn:9080/live/yshnpre.m3u8
 #EXTINF:-1 tvg-name="武术世界" group-title="体育",武术世界
 http://129.204.52.87:1800/hntv-156
+#EXTINF:-1 tvg-name="华少体育解说" group-title="体育",华少体育解说
+https://live.yang-1989.eu.org/douyin/75604127264
 #EXTINF:-1 tvg-name="北京卡酷少儿" group-title="少儿动漫",北京卡酷少儿
 http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&amp;protocol=http&amp;accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&amp;playtoken=ABCDEFGH&amp;programid=4200000106
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="少儿动漫",金鹰卡通
@@ -3345,6 +3347,8 @@ http://antiserver.kuwo.cn/anti.s?rid=MUSIC_24042019&response=res&format=mp4&type
 #EXTINF:-1 tvg-name="凤凰传奇-御龙归字谣" group-title="其他频道",凤凰传奇-御龙归字谣
 http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1164118&response=res&format=mp4&type=convert_url
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="其他频道",湖南爱晚
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MzI1NzA0JnV1aWQ9ZTAzMmQ5NmE0MzhjNGI0ZWIzZWEyOTQ0MTczZGJlNzYmcz0wNWQ5MWQzMmM0NmMxOWI1MTVjYjE0MWZlNjRhYjMzYyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
+#EXTINF:-1 tvg-name="湖南爱晚" group-title="其他频道",湖南爱晚
 http://129.204.52.87:1800/proxy/mgtv-261.m3u8
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="其他频道",湖南爱晚
 http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MzE0OTA1JnV1aWQ9YTRiZjk0ZjA3NDU3NGIwZjk2ODE1MDMyNTE3MDhkYWImcz03MjFlMTJiMWFiNWJjZjBkYTc0ZjZkMmUwOWYxZmQzYyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
@@ -3362,8 +3366,6 @@ http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1
 http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MjAzMzA1JnV1aWQ9ZjUyMWE4Nzk3M2RiNDEzYzlkZTU2ZjVlMmYxYmJiZjkmcz05ODBhMjFiMzA3YjA2MjRkMmEwOGVhMDg1OGVhMTZhMiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="其他频道",湖南爱晚
 http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTY2MDA0JnV1aWQ9ZDBiMzUxMTU0ZTY1NDk0YTk5MmU2YmZhZDlkODllYzQmcz0zYmYzMDhjZTQ3NjI5OTNlMWZlN2IwMTY0NjU2NzYxMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
-#EXTINF:-1 tvg-name="湖南爱晚" group-title="其他频道",湖南爱晚
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MzAwODA0JnV1aWQ9ZGJiODQyZTczMzc5NDJlZDlhNzAzMjMxNWEwMzVhZjcmcz0wYTdkNDZkYmM4MzU0MDI3YjlkYjQyZDVhMDk0ODgxNyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
 #EXTINF:-1 tvg-name="湖南经视" group-title="其他频道",湖南经视
 http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MzE4ODIwJnV1aWQ9MWUyNzRhMTgzZTQ0NDc3ZWE3NGYzODAwZWExZTM3NjMmcz1mOGE3MDI4MDZkMzg5ZTk4ZjYyMmQ0ZDdiZjdhMDJkOCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8
 #EXTINF:-1 tvg-name="湖南经视" group-title="其他频道",湖南经视
@@ -5716,8 +5718,8 @@ https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 https://epg.yang-1989.xyz/v/302.mp4
 #EXTINF:-1 tvg-name="維護時間:2026-7-28 #佛系維護..." group-title="其他频道",維護時間:2026-7-28 #佛系維護...
 https://epg.yang-1989.xyz/v/301.mp4
-#EXTINF:-1 tvg-name="「斗鱼」绝地求生" group-title="其他频道",「斗鱼」绝地求生
-https://live.yang-1989.eu.org/douyu/100
+#EXTINF:-1 tvg-name="「B站」王者荣耀 2" group-title="其他频道",「B站」王者荣耀 2
+https://live.yang-1989.eu.org/bilibili/21654762
 #EXTINF:-1 tvg-name="「虎牙」CSGO" group-title="其他频道",「虎牙」CSGO
 https://live.yang-1989.eu.org/huya/483917
 #EXTINF:-1 tvg-name="「虎牙」王者荣耀 1" group-title="其他频道",「虎牙」王者荣耀 1
@@ -5726,28 +5728,28 @@ https://live.yang-1989.eu.org/huya/660002
 https://live.yang-1989.eu.org/huya/660579
 #EXTINF:-1 tvg-name="OneMicroSpace" group-title="其他频道",OneMicroSpace
 https://live.yang-1989.eu.org/bilibili/390508
-#EXTINF:-1 tvg-name="v猫诺v" group-title="其他频道",v猫诺v
-https://live.yang-1989.eu.org/bilibili/308543
 #EXTINF:-1 tvg-name="丿丶夜曦" group-title="其他频道",丿丶夜曦
 https://live.yang-1989.eu.org/bilibili/4421957
 #EXTINF:-1 tvg-name="宇晨-国一马可" group-title="其他频道",宇晨-国一马可
 https://live.yang-1989.eu.org/bilibili/1946291015
+#EXTINF:-1 tvg-name="我要吃一饭一一" group-title="其他频道",我要吃一饭一一
+https://live.yang-1989.eu.org/bilibili/1225820
 #EXTINF:-1 tvg-name="星伊云同桌自习室" group-title="其他频道",星伊云同桌自习室
 https://live.yang-1989.eu.org/bilibili/12618111
+#EXTINF:-1 tvg-name="白噪音助眠" group-title="其他频道",白噪音助眠
+https://live.yang-1989.eu.org/bilibili/25248835
+#EXTINF:-1 tvg-name="白夕Seal" group-title="其他频道",白夕Seal
+https://live.yang-1989.eu.org/bilibili/23336970
 #EXTINF:-1 tvg-name="粘玉米好甜" group-title="其他频道",粘玉米好甜
 https://live.yang-1989.eu.org/bilibili/26145297
 #EXTINF:-1 tvg-name="艾尔莎_Channel" group-title="其他频道",艾尔莎_Channel
 https://live.yang-1989.eu.org/bilibili/81004
-#EXTINF:-1 tvg-name="费德勒21考研已上岸" group-title="其他频道",费德勒21考研已上岸
-https://live.yang-1989.eu.org/bilibili/21782709
+#EXTINF:-1 tvg-name="莫非Cs" group-title="其他频道",莫非Cs
+https://live.yang-1989.eu.org/bilibili/22781595
 #EXTINF:-1 tvg-name="魅魔之恋" group-title="其他频道",魅魔之恋
 https://live.yang-1989.eu.org/bilibili/1805598741
-#EXTINF:-1 tvg-name="Cc有筐花生🥜?" group-title="其他频道",Cc有筐花生🥜?
-https://live.yang-1989.eu.org/douyin/757430167196
-#EXTINF:-1 tvg-name="国家大剧院" group-title="其他频道",国家大剧院
-https://live.yang-1989.eu.org/douyin/953500247
-#EXTINF:-1 tvg-name="秘鹿" group-title="其他频道",秘鹿
-https://live.yang-1989.eu.org/douyin/283384595638
+#EXTINF:-1 tvg-name="牛牛茉莉环游记(浪迹天涯版)" group-title="其他频道",牛牛茉莉环游记(浪迹天涯版)
+https://live.yang-1989.eu.org/douyin/40076672682
 #EXTINF:-1 tvg-name="第一现场" group-title="其他频道",第一现场
 https://live.yang-1989.eu.org/douyin/881575999
 #EXTINF:-1 tvg-name="西西🌸" group-title="其他频道",西西🌸
@@ -5756,16 +5758,20 @@ https://live.yang-1989.eu.org/douyin/25644869844
 https://live.yang-1989.eu.org/douyin/747432029416
 #EXTINF:-1 tvg-name="阿瞒(头部游戏主播)" group-title="其他频道",阿瞒(头部游戏主播)
 https://live.yang-1989.eu.org/douyin/35635856762
+#EXTINF:-1 tvg-name="757户外" group-title="其他频道",757户外
+https://live.yang-1989.eu.org/douyu/757122
+#EXTINF:-1 tvg-name="JJ斗地主官方" group-title="其他频道",JJ斗地主官方
+https://live.yang-1989.eu.org/douyu/488743
+#EXTINF:-1 tvg-name="JJ斗地主官方" group-title="其他频道",JJ斗地主官方
+https://live.yang-1989.eu.org/bilibili/22021983
+#EXTINF:-1 tvg-name="国民大舅哥" group-title="其他频道",国民大舅哥
+https://live.yang-1989.eu.org/douyu/182102
 #EXTINF:-1 tvg-name="孙悟空丨兰林汉" group-title="其他频道",孙悟空丨兰林汉
 https://live.yang-1989.eu.org/douyu/475252
-#EXTINF:-1 tvg-name="小刘_qq" group-title="其他频道",小刘_qq
-https://live.yang-1989.eu.org/douyu/52887
 #EXTINF:-1 tvg-name="暴走的银剑君丶" group-title="其他频道",暴走的银剑君丶
 https://live.yang-1989.eu.org/douyu/251783
-#EXTINF:-1 tvg-name="若若跑的贼快" group-title="其他频道",若若跑的贼快
-https://live.yang-1989.eu.org/douyu/9263298
-#EXTINF:-1 tvg-name="酷炫你你你" group-title="其他频道",酷炫你你你
-https://live.yang-1989.eu.org/douyu/454867
+#EXTINF:-1 tvg-name="猫叔灬灬" group-title="其他频道",猫叔灬灬
+https://live.yang-1989.eu.org/douyu/47378
 #EXTINF:-1 tvg-name="驴酱的冯雨大王" group-title="其他频道",驴酱的冯雨大王
 https://live.yang-1989.eu.org/douyu/317422
 #EXTINF:-1 tvg-name="HelloKitty" group-title="其他频道",HelloKitty
@@ -5806,12 +5812,12 @@ https://live.yang-1989.eu.org/huya/880261
 https://live.yang-1989.eu.org/soop/wnnw
 #EXTINF:-1 tvg-name="박우주" group-title="其他频道",박우주
 https://live.yang-1989.eu.org/soop/soclato
-#EXTINF:-1 tvg-name="유은" group-title="其他频道",유은
-https://live.yang-1989.eu.org/soop/dbdms139
-#EXTINF:-1 tvg-name="으악이네" group-title="其他频道",으악이네
-https://live.yang-1989.eu.org/soop/ahfotlrp0675
+#EXTINF:-1 tvg-name="임마초" group-title="其他频道",임마초
+https://live.yang-1989.eu.org/soop/klimbella17
 #EXTINF:-1 tvg-name="자유의몸이다" group-title="其他频道",자유의몸이다
 https://live.yang-1989.eu.org/soop/gorh004
+#EXTINF:-1 tvg-name="츠보미♥" group-title="其他频道",츠보미♥
+https://live.yang-1989.eu.org/soop/flowerbud1
 #EXTINF:-1 tvg-name="해리〃민경" group-title="其他频道",해리〃민경
 https://live.yang-1989.eu.org/soop/dkdleliii
 #EXTINF:-1 tvg-name="ASMR_Arale" group-title="其他频道",ASMR_Arale
@@ -5824,92 +5830,84 @@ https://live.yang-1989.eu.org/twitch/colawaytv
 https://live.yang-1989.eu.org/twitch/jinnytty
 #EXTINF:-1 tvg-name="Jinnytty" group-title="其他频道",Jinnytty
 https://live.yang-1989.eu.org/twitch/Jinnytty
+#EXTINF:-1 tvg-name="Mellooow_" group-title="其他频道",Mellooow_
+https://live.yang-1989.eu.org/twitch/Mellooow_
+#EXTINF:-1 tvg-name="NonStopFashion" group-title="其他频道",NonStopFashion
+https://live.yang-1989.eu.org/twitch/nonstopfashion
 #EXTINF:-1 tvg-name="PGL" group-title="其他频道",PGL
 https://live.yang-1989.eu.org/twitch/pgl
-#EXTINF:-1 tvg-name="QBunnyTV" group-title="其他频道",QBunnyTV
-https://live.yang-1989.eu.org/twitch/QBunnyTV
+#EXTINF:-1 tvg-name="dancetempt" group-title="其他频道",dancetempt
+https://live.yang-1989.eu.org/twitch/dancetempt
 #EXTINF:-1 tvg-name="justketh" group-title="其他频道",justketh
 https://live.yang-1989.eu.org/twitch/justketh
-#EXTINF:-1 tvg-name="lilianasana" group-title="其他频道",lilianasana
-https://live.yang-1989.eu.org/twitch/lilianasana
 #EXTINF:-1 tvg-name="mirayogax" group-title="其他频道",mirayogax
 https://live.yang-1989.eu.org/twitch/mirayogax
-#EXTINF:-1 tvg-name="sickemoangel24" group-title="其他频道",sickemoangel24
-https://live.yang-1989.eu.org/twitch/sickemoangel24
+#EXTINF:-1 tvg-name="雪羽婭露露" group-title="其他频道",雪羽婭露露
+https://live.yang-1989.eu.org/twitch/isyourlulu
 #EXTINF:-1 tvg-name="少寒Shine" group-title="其他频道",少寒Shine
 https://live.yang-1989.eu.org/yy/1357
 #EXTINF:-1 tvg-name="德云社相声郭德纲相声娇娇" group-title="其他频道",德云社相声郭德纲相声娇娇
 https://live.yang-1989.eu.org/yy/34025318
 #EXTINF:-1 tvg-name="燃舞993" group-title="其他频道",燃舞993
 https://live.yang-1989.eu.org/yy/993
-#EXTINF:-1 tvg-name="0verthink1NG" group-title="其他频道",0verthink1NG
-https://live.yang-1989.eu.org/bilibili/26571233
-#EXTINF:-1 tvg-name="JJ斗地主官方" group-title="其他频道",JJ斗地主官方
-https://live.yang-1989.eu.org/bilibili/22021983
-#EXTINF:-1 tvg-name="JJ斗地主官方" group-title="其他频道",JJ斗地主官方
-https://live.yang-1989.eu.org/douyu/488743
-#EXTINF:-1 tvg-name="两仪滚" group-title="其他频道",两仪滚
-https://live.yang-1989.eu.org/bilibili/388
+#EXTINF:-1 tvg-name="燃舞蹈-大坵坵(超级无敌白)" group-title="其他频道",燃舞蹈-大坵坵(超级无敌白)
+https://live.yang-1989.eu.org/yy/9419
+#EXTINF:-1 tvg-name="夜莲Annbbers" group-title="其他频道",夜莲Annbbers
+https://live.yang-1989.eu.org/bilibili/24160384
+#EXTINF:-1 tvg-name="宇宙大福" group-title="其他频道",宇宙大福
+https://live.yang-1989.eu.org/bilibili/27791712
+#EXTINF:-1 tvg-name="皮特174" group-title="其他频道",皮特174
+https://live.yang-1989.eu.org/bilibili/1746
+#EXTINF:-1 tvg-name="破碎的星光brkstar" group-title="其他频道",破碎的星光brkstar
+https://live.yang-1989.eu.org/bilibili/9576151
 #EXTINF:-1 tvg-name="老实憨厚的笑笑" group-title="其他频道",老实憨厚的笑笑
 https://live.yang-1989.eu.org/bilibili/7777
-#EXTINF:-1 tvg-name="vx30" group-title="其他频道",vx30
-https://live.yang-1989.eu.org/douyin/543221183540
-#EXTINF:-1 tvg-name="三金打野教学(国一马超)" group-title="其他频道",三金打野教学(国一马超)
-https://live.yang-1989.eu.org/douyin/43753160728
+#EXTINF:-1 tvg-name="风行云" group-title="其他频道",风行云
+https://live.yang-1989.eu.org/bilibili/1829181560
 #EXTINF:-1 tvg-name="升级职业联赛" group-title="其他频道",升级职业联赛
 https://live.yang-1989.eu.org/douyin/69069695385
-#EXTINF:-1 tvg-name="升级职业锦标赛" group-title="其他频道",升级职业锦标赛
-https://live.yang-1989.eu.org/douyin/95963759473
-#EXTINF:-1 tvg-name="城城吖(盼之账号)" group-title="其他频道",城城吖(盼之账号)
-https://live.yang-1989.eu.org/douyin/744280177745
 #EXTINF:-1 tvg-name="小耳东" group-title="其他频道",小耳东
 https://live.yang-1989.eu.org/douyin/1118151807
 #EXTINF:-1 tvg-name="小蓝(CODM)" group-title="其他频道",小蓝(CODM)
 https://live.yang-1989.eu.org/douyin/39100358605
-#EXTINF:-1 tvg-name="李天命(国一白起)" group-title="其他频道",李天命(国一白起)
-https://live.yang-1989.eu.org/douyin/281720919128
-#EXTINF:-1 tvg-name="王者荣耀-莫云(国服赵怀真)" group-title="其他频道",王者荣耀-莫云(国服赵怀真)
-https://live.yang-1989.eu.org/douyin/63797478008
-#EXTINF:-1 tvg-name="金铲铲孙策" group-title="其他频道",金铲铲孙策
-https://live.yang-1989.eu.org/douyin/76204423664
+#EXTINF:-1 tvg-name="自律的守着她(127段国服钟馗)" group-title="其他频道",自律的守着她(127段国服钟馗)
+https://live.yang-1989.eu.org/douyin/2083693737
 #EXTINF:-1 tvg-name="Evelinas" group-title="其他频道",Evelinas
 https://live.yang-1989.eu.org/douyu/10197652
-#EXTINF:-1 tvg-name="MrGemini" group-title="其他频道",MrGemini
-https://live.yang-1989.eu.org/douyu/36252
 #EXTINF:-1 tvg-name="Nostalie" group-title="其他频道",Nostalie
 https://live.yang-1989.eu.org/douyu/142488
-#EXTINF:-1 tvg-name="QuQu非常规大师" group-title="其他频道",QuQu非常规大师
-https://live.yang-1989.eu.org/douyu/178432
 #EXTINF:-1 tvg-name="pigff" group-title="其他频道",pigff
 https://live.yang-1989.eu.org/douyu/24422
 #EXTINF:-1 tvg-name="三酒OuO" group-title="其他频道",三酒OuO
 https://live.yang-1989.eu.org/douyu/2421040
-#EXTINF:-1 tvg-name="中年人拳师七号" group-title="其他频道",中年人拳师七号
-https://live.yang-1989.eu.org/douyu/1476712
+#EXTINF:-1 tvg-name="丶不喜欢喝水水" group-title="其他频道",丶不喜欢喝水水
+https://live.yang-1989.eu.org/douyu/11239476
 #EXTINF:-1 tvg-name="刘嘉俊Sylar1" group-title="其他频道",刘嘉俊Sylar1
 https://live.yang-1989.eu.org/douyu/762484
 #EXTINF:-1 tvg-name="叫我老陈就好了" group-title="其他频道",叫我老陈就好了
 https://live.yang-1989.eu.org/douyu/74960
-#EXTINF:-1 tvg-name="异灵术老师" group-title="其他频道",异灵术老师
-https://live.yang-1989.eu.org/douyu/93589
+#EXTINF:-1 tvg-name="四国军棋欠你幸福" group-title="其他频道",四国军棋欠你幸福
+https://live.yang-1989.eu.org/douyu/280087
+#EXTINF:-1 tvg-name="椰汁糕冬瓜强" group-title="其他频道",椰汁糕冬瓜强
+https://live.yang-1989.eu.org/douyu/63136
 #EXTINF:-1 tvg-name="洞主丨歌神洞庭湖" group-title="其他频道",洞主丨歌神洞庭湖
 https://live.yang-1989.eu.org/douyu/138243
+#EXTINF:-1 tvg-name="流星丶Meteor丶丶" group-title="其他频道",流星丶Meteor丶丶
+https://live.yang-1989.eu.org/douyu/11969011
 #EXTINF:-1 tvg-name="玩机器丶Machine" group-title="其他频道",玩机器丶Machine
 https://live.yang-1989.eu.org/douyu/6979222
-#EXTINF:-1 tvg-name="电棍" group-title="其他频道",电棍
-https://live.yang-1989.eu.org/douyu/12306
-#EXTINF:-1 tvg-name="白鲨AyoM" group-title="其他频道",白鲨AyoM
-https://live.yang-1989.eu.org/douyu/12821
+#EXTINF:-1 tvg-name="神奇的维C" group-title="其他频道",神奇的维C
+https://live.yang-1989.eu.org/douyu/9830066
 #EXTINF:-1 tvg-name="艾琳bigbaby" group-title="其他频道",艾琳bigbaby
 https://live.yang-1989.eu.org/douyu/10639765
-#EXTINF:-1 tvg-name="邦Sa" group-title="其他频道",邦Sa
-https://live.yang-1989.eu.org/douyu/5720533
+#EXTINF:-1 tvg-name="解说HasFin" group-title="其他频道",解说HasFin
+https://live.yang-1989.eu.org/douyu/190448
 #EXTINF:-1 tvg-name="龙四爷攻略组" group-title="其他频道",龙四爷攻略组
 https://live.yang-1989.eu.org/douyu/479079
 #EXTINF:-1 tvg-name="龚建ZSMJ" group-title="其他频道",龚建ZSMJ
 https://live.yang-1989.eu.org/douyu/52876
-#EXTINF:-1 tvg-name="ToadAmarillo" group-title="其他频道",ToadAmarillo
-https://live.yang-1989.eu.org/twitch/ToadAmarillo
+#EXTINF:-1 tvg-name="ESLCS" group-title="其他频道",ESLCS
+https://live.yang-1989.eu.org/twitch/ESLCS
 #EXTINF:-1 tvg-name="JJ斗地主冠军杯精选" group-title="其他频道",JJ斗地主冠军杯精选
 https://live.yang-1989.eu.org/yy/1355501191
 #EXTINF:-1 tvg-name="LofiGirl" group-title="其他频道",LofiGirl
@@ -5918,22 +5916,24 @@ https://live.yang-1989.eu.org/bilibili/27519423
 https://live.yang-1989.eu.org/bilibili/2957705
 #EXTINF:-1 tvg-name="索松村大空里民宿" group-title="其他频道",索松村大空里民宿
 https://live.yang-1989.eu.org/bilibili/23046729
+#EXTINF:-1 tvg-name="蓝原延珠_" group-title="其他频道",蓝原延珠_
+https://live.yang-1989.eu.org/bilibili/10112
 #EXTINF:-1 tvg-name="PUMA官方旗舰店" group-title="其他频道",PUMA官方旗舰店
 https://live.yang-1989.eu.org/douyin/87524611523
-#EXTINF:-1 tvg-name="与辉同行" group-title="其他频道",与辉同行
-https://live.yang-1989.eu.org/douyin/56697889278
-#EXTINF:-1 tvg-name="柴响Jackson🎩(小柴努力跳舞)" group-title="其他频道",柴响Jackson🎩(小柴努力跳舞)
-https://live.yang-1989.eu.org/douyin/77314325755
 #EXTINF:-1 tvg-name="八卦象棋大师" group-title="其他频道",八卦象棋大师
 https://live.yang-1989.eu.org/douyu/851040
+#EXTINF:-1 tvg-name="神机小诸葛" group-title="其他频道",神机小诸葛
+https://live.yang-1989.eu.org/douyu/259676
+#EXTINF:-1 tvg-name="雷疯小叔" group-title="其他频道",雷疯小叔
+https://live.yang-1989.eu.org/douyu/291514
 #EXTINF:-1 tvg-name="去疼片" group-title="其他频道",去疼片
 https://live.yang-1989.eu.org/huya/15373958
 #EXTINF:-1 tvg-name="山药视频" group-title="其他频道",山药视频
 https://live.yang-1989.eu.org/huya/16797006
 #EXTINF:-1 tvg-name="ADanaLife_" group-title="其他频道",ADanaLife_
 https://live.yang-1989.eu.org/twitch/adanalife_
-#EXTINF:-1 tvg-name="TheRealElvira" group-title="其他频道",TheRealElvira
-https://live.yang-1989.eu.org/twitch/therealelvira
+#EXTINF:-1 tvg-name="issaboveyou" group-title="其他频道",issaboveyou
+https://live.yang-1989.eu.org/twitch/issaboveyou
 #EXTINF:-1 tvg-name="燃舞蹈-福星" group-title="其他频道",燃舞蹈-福星
 https://live.yang-1989.eu.org/yy/22490906
 #EXTINF:-1 tvg-name="SOOP「其他」暂无主播在线" group-title="其他频道",SOOP「其他」暂无主播在线
@@ -5942,32 +5942,82 @@ https://live.yang-1989.eu.org/Live.m3u
 https://live.yang-1989.eu.org/douyu/8189873
 #EXTINF:-1 tvg-name="崔杋圭五颜一" group-title="其他频道",崔杋圭五颜一
 http://45.192.97.170:8880/play/10969.m3u8
-#EXTINF:-1 tvg-name="白噪音助眠" group-title="其他频道",白噪音助眠
-https://live.yang-1989.eu.org/bilibili/25248835
+#EXTINF:-1 tvg-name="「斗鱼」绝地求生" group-title="其他频道",「斗鱼」绝地求生
+https://live.yang-1989.eu.org/douyu/100
+#EXTINF:-1 tvg-name="v猫诺v" group-title="其他频道",v猫诺v
+https://live.yang-1989.eu.org/bilibili/308543
+#EXTINF:-1 tvg-name="费德勒21考研已上岸" group-title="其他频道",费德勒21考研已上岸
+https://live.yang-1989.eu.org/bilibili/21782709
+#EXTINF:-1 tvg-name="Cc有筐花生🥜?" group-title="其他频道",Cc有筐花生🥜?
+https://live.yang-1989.eu.org/douyin/757430167196
+#EXTINF:-1 tvg-name="国家大剧院" group-title="其他频道",国家大剧院
+https://live.yang-1989.eu.org/douyin/953500247
+#EXTINF:-1 tvg-name="秘鹿" group-title="其他频道",秘鹿
+https://live.yang-1989.eu.org/douyin/283384595638
+#EXTINF:-1 tvg-name="小刘_qq" group-title="其他频道",小刘_qq
+https://live.yang-1989.eu.org/douyu/52887
+#EXTINF:-1 tvg-name="若若跑的贼快" group-title="其他频道",若若跑的贼快
+https://live.yang-1989.eu.org/douyu/9263298
+#EXTINF:-1 tvg-name="酷炫你你你" group-title="其他频道",酷炫你你你
+https://live.yang-1989.eu.org/douyu/454867
+#EXTINF:-1 tvg-name="유은" group-title="其他频道",유은
+https://live.yang-1989.eu.org/soop/dbdms139
+#EXTINF:-1 tvg-name="으악이네" group-title="其他频道",으악이네
+https://live.yang-1989.eu.org/soop/ahfotlrp0675
+#EXTINF:-1 tvg-name="QBunnyTV" group-title="其他频道",QBunnyTV
+https://live.yang-1989.eu.org/twitch/QBunnyTV
+#EXTINF:-1 tvg-name="lilianasana" group-title="其他频道",lilianasana
+https://live.yang-1989.eu.org/twitch/lilianasana
+#EXTINF:-1 tvg-name="sickemoangel24" group-title="其他频道",sickemoangel24
+https://live.yang-1989.eu.org/twitch/sickemoangel24
+#EXTINF:-1 tvg-name="0verthink1NG" group-title="其他频道",0verthink1NG
+https://live.yang-1989.eu.org/bilibili/26571233
+#EXTINF:-1 tvg-name="两仪滚" group-title="其他频道",两仪滚
+https://live.yang-1989.eu.org/bilibili/388
+#EXTINF:-1 tvg-name="vx30" group-title="其他频道",vx30
+https://live.yang-1989.eu.org/douyin/543221183540
+#EXTINF:-1 tvg-name="三金打野教学(国一马超)" group-title="其他频道",三金打野教学(国一马超)
+https://live.yang-1989.eu.org/douyin/43753160728
+#EXTINF:-1 tvg-name="升级职业锦标赛" group-title="其他频道",升级职业锦标赛
+https://live.yang-1989.eu.org/douyin/95963759473
+#EXTINF:-1 tvg-name="城城吖(盼之账号)" group-title="其他频道",城城吖(盼之账号)
+https://live.yang-1989.eu.org/douyin/744280177745
+#EXTINF:-1 tvg-name="李天命(国一白起)" group-title="其他频道",李天命(国一白起)
+https://live.yang-1989.eu.org/douyin/281720919128
+#EXTINF:-1 tvg-name="王者荣耀-莫云(国服赵怀真)" group-title="其他频道",王者荣耀-莫云(国服赵怀真)
+https://live.yang-1989.eu.org/douyin/63797478008
+#EXTINF:-1 tvg-name="金铲铲孙策" group-title="其他频道",金铲铲孙策
+https://live.yang-1989.eu.org/douyin/76204423664
+#EXTINF:-1 tvg-name="MrGemini" group-title="其他频道",MrGemini
+https://live.yang-1989.eu.org/douyu/36252
+#EXTINF:-1 tvg-name="QuQu非常规大师" group-title="其他频道",QuQu非常规大师
+https://live.yang-1989.eu.org/douyu/178432
+#EXTINF:-1 tvg-name="中年人拳师七号" group-title="其他频道",中年人拳师七号
+https://live.yang-1989.eu.org/douyu/1476712
+#EXTINF:-1 tvg-name="异灵术老师" group-title="其他频道",异灵术老师
+https://live.yang-1989.eu.org/douyu/93589
+#EXTINF:-1 tvg-name="电棍" group-title="其他频道",电棍
+https://live.yang-1989.eu.org/douyu/12306
+#EXTINF:-1 tvg-name="白鲨AyoM" group-title="其他频道",白鲨AyoM
+https://live.yang-1989.eu.org/douyu/12821
+#EXTINF:-1 tvg-name="邦Sa" group-title="其他频道",邦Sa
+https://live.yang-1989.eu.org/douyu/5720533
+#EXTINF:-1 tvg-name="ToadAmarillo" group-title="其他频道",ToadAmarillo
+https://live.yang-1989.eu.org/twitch/ToadAmarillo
+#EXTINF:-1 tvg-name="与辉同行" group-title="其他频道",与辉同行
+https://live.yang-1989.eu.org/douyin/56697889278
+#EXTINF:-1 tvg-name="柴响Jackson🎩(小柴努力跳舞)" group-title="其他频道",柴响Jackson🎩(小柴努力跳舞)
+https://live.yang-1989.eu.org/douyin/77314325755
+#EXTINF:-1 tvg-name="TheRealElvira" group-title="其他频道",TheRealElvira
+https://live.yang-1989.eu.org/twitch/therealelvira
 #EXTINF:-1 tvg-name="章章今天在干嘛" group-title="其他频道",章章今天在干嘛
 https://live.yang-1989.eu.org/bilibili/25324873
 #EXTINF:-1 tvg-name="阿凡提农场场主" group-title="其他频道",阿凡提农场场主
 https://live.yang-1989.eu.org/bilibili/1740574405
-#EXTINF:-1 tvg-name="牛牛茉莉环游记(浪迹天涯版)" group-title="其他频道",牛牛茉莉环游记(浪迹天涯版)
-https://live.yang-1989.eu.org/douyin/40076672682
-#EXTINF:-1 tvg-name="757户外" group-title="其他频道",757户外
-https://live.yang-1989.eu.org/douyu/757122
 #EXTINF:-1 tvg-name="ICEKING" group-title="其他频道",ICEKING
 https://live.yang-1989.eu.org/douyu/3567521
-#EXTINF:-1 tvg-name="国民大舅哥" group-title="其他频道",国民大舅哥
-https://live.yang-1989.eu.org/douyu/182102
-#EXTINF:-1 tvg-name="猫叔灬灬" group-title="其他频道",猫叔灬灬
-https://live.yang-1989.eu.org/douyu/47378
 #EXTINF:-1 tvg-name="轰轰仔" group-title="其他频道",轰轰仔
 https://live.yang-1989.eu.org/douyu/6925114
-#EXTINF:-1 tvg-name="츠보미♥" group-title="其他频道",츠보미♥
-https://live.yang-1989.eu.org/soop/flowerbud1
-#EXTINF:-1 tvg-name="Mellooow_" group-title="其他频道",Mellooow_
-https://live.yang-1989.eu.org/twitch/Mellooow_
-#EXTINF:-1 tvg-name="NonStopFashion" group-title="其他频道",NonStopFashion
-https://live.yang-1989.eu.org/twitch/nonstopfashion
-#EXTINF:-1 tvg-name="dancetempt" group-title="其他频道",dancetempt
-https://live.yang-1989.eu.org/twitch/dancetempt
 #EXTINF:-1 tvg-name="墨雨pubg(新版本抗毒)" group-title="其他频道",墨雨pubg(新版本抗毒)
 https://live.yang-1989.eu.org/douyin/592099267952
 #EXTINF:-1 tvg-name="飞雨CD" group-title="其他频道",飞雨CD
@@ -5976,28 +6026,16 @@ https://live.yang-1989.eu.org/douyin/74614661014
 https://live.yang-1989.eu.org/douyu/796833
 #EXTINF:-1 tvg-name="yyfyyf" group-title="其他频道",yyfyyf
 https://live.yang-1989.eu.org/douyu/9999
-#EXTINF:-1 tvg-name="丶不喜欢喝水水" group-title="其他频道",丶不喜欢喝水水
-https://live.yang-1989.eu.org/douyu/11239476
 #EXTINF:-1 tvg-name="果小果是个弟弟" group-title="其他频道",果小果是个弟弟
 https://live.yang-1989.eu.org/douyu/6558897
-#EXTINF:-1 tvg-name="椰汁糕冬瓜强" group-title="其他频道",椰汁糕冬瓜强
-https://live.yang-1989.eu.org/douyu/63136
-#EXTINF:-1 tvg-name="流星丶Meteor丶丶" group-title="其他频道",流星丶Meteor丶丶
-https://live.yang-1989.eu.org/douyu/11969011
-#EXTINF:-1 tvg-name="神奇的维C" group-title="其他频道",神奇的维C
-https://live.yang-1989.eu.org/douyu/9830066
 #EXTINF:-1 tvg-name="网友张顺飞" group-title="其他频道",网友张顺飞
 https://live.yang-1989.eu.org/douyu/2561707
-#EXTINF:-1 tvg-name="ESLCS" group-title="其他频道",ESLCS
-https://live.yang-1989.eu.org/twitch/ESLCS
 #EXTINF:-1 tvg-name="城市街景321" group-title="其他频道",城市街景321
 https://live.yang-1989.eu.org/bilibili/23120489
 #EXTINF:-1 tvg-name="点点柏" group-title="其他频道",点点柏
 https://live.yang-1989.eu.org/bilibili/1812807508
 #EXTINF:-1 tvg-name="浙BA官方账号" group-title="其他频道",浙BA官方账号
 https://live.yang-1989.eu.org/douyin/93853171417
-#EXTINF:-1 tvg-name="「B站」王者荣耀 2" group-title="其他频道",「B站」王者荣耀 2
-https://live.yang-1989.eu.org/bilibili/21654762
 #EXTINF:-1 tvg-name="Asaki大人" group-title="其他频道",Asaki大人
 https://live.yang-1989.eu.org/bilibili/732
 #EXTINF:-1 tvg-name="Experiment陆贰陆" group-title="其他频道",Experiment陆贰陆
@@ -6006,34 +6044,16 @@ https://live.yang-1989.eu.org/bilibili/22973029
 https://live.yang-1989.eu.org/bilibili/25559603
 #EXTINF:-1 tvg-name="机器工具人" group-title="其他频道",机器工具人
 https://live.yang-1989.eu.org/bilibili/164725
-#EXTINF:-1 tvg-name="莫非Cs" group-title="其他频道",莫非Cs
-https://live.yang-1989.eu.org/bilibili/22781595
 #EXTINF:-1 tvg-name="迷影社" group-title="其他频道",迷影社
 https://live.yang-1989.eu.org/bilibili/545007
 #EXTINF:-1 tvg-name="NaNa娜娜" group-title="其他频道",NaNa娜娜
 https://live.yang-1989.eu.org/douyin/26304584
-#EXTINF:-1 tvg-name="燃舞蹈-大坵坵(超级无敌白)" group-title="其他频道",燃舞蹈-大坵坵(超级无敌白)
-https://live.yang-1989.eu.org/yy/9419
-#EXTINF:-1 tvg-name="宇宙大福" group-title="其他频道",宇宙大福
-https://live.yang-1989.eu.org/bilibili/27791712
 #EXTINF:-1 tvg-name="梦幻高必(旭旭宝宝传媒)" group-title="其他频道",梦幻高必(旭旭宝宝传媒)
 https://live.yang-1989.eu.org/douyin/363423432
-#EXTINF:-1 tvg-name="自律的守着她(127段国服钟馗)" group-title="其他频道",自律的守着她(127段国服钟馗)
-https://live.yang-1989.eu.org/douyin/2083693737
 #EXTINF:-1 tvg-name="余小C真的很强" group-title="其他频道",余小C真的很强
 https://live.yang-1989.eu.org/douyu/1126960
-#EXTINF:-1 tvg-name="四国军棋欠你幸福" group-title="其他频道",四国军棋欠你幸福
-https://live.yang-1989.eu.org/douyu/280087
 #EXTINF:-1 tvg-name="立直喵急便" group-title="其他频道",立直喵急便
 https://live.yang-1989.eu.org/douyu/8876271
-#EXTINF:-1 tvg-name="蓝原延珠_" group-title="其他频道",蓝原延珠_
-https://live.yang-1989.eu.org/bilibili/10112
-#EXTINF:-1 tvg-name="神机小诸葛" group-title="其他频道",神机小诸葛
-https://live.yang-1989.eu.org/douyu/259676
-#EXTINF:-1 tvg-name="雷疯小叔" group-title="其他频道",雷疯小叔
-https://live.yang-1989.eu.org/douyu/291514
-#EXTINF:-1 tvg-name="issaboveyou" group-title="其他频道",issaboveyou
-https://live.yang-1989.eu.org/twitch/issaboveyou
 #EXTINF:-1 tvg-name="嬌兔" group-title="其他频道",嬌兔
 https://live.yang-1989.eu.org/twitch/zrush
 #EXTINF:-1 tvg-name="Xinjiang TV 5" group-title="其他频道",Xinjiang TV 5
@@ -6046,26 +6066,10 @@ https://live.yang-1989.eu.org/douyu/288016
 https://live.yang-1989.eu.org/bilibili/21586546
 #EXTINF:-1 tvg-name="云墨染s" group-title="其他频道",云墨染s
 https://live.yang-1989.eu.org/bilibili/9193634
-#EXTINF:-1 tvg-name="我要吃一饭一一" group-title="其他频道",我要吃一饭一一
-https://live.yang-1989.eu.org/bilibili/1225820
-#EXTINF:-1 tvg-name="白夕Seal" group-title="其他频道",白夕Seal
-https://live.yang-1989.eu.org/bilibili/23336970
 #EXTINF:-1 tvg-name="悍匪(逆水寒手游)" group-title="其他频道",悍匪(逆水寒手游)
 https://live.yang-1989.eu.org/douyin/35523007818
-#EXTINF:-1 tvg-name="임마초" group-title="其他频道",임마초
-https://live.yang-1989.eu.org/soop/klimbella17
 #EXTINF:-1 tvg-name="喬希啊" group-title="其他频道",喬希啊
 https://live.yang-1989.eu.org/twitch/josie5297
-#EXTINF:-1 tvg-name="雪羽婭露露" group-title="其他频道",雪羽婭露露
-https://live.yang-1989.eu.org/twitch/isyourlulu
-#EXTINF:-1 tvg-name="夜莲Annbbers" group-title="其他频道",夜莲Annbbers
-https://live.yang-1989.eu.org/bilibili/24160384
-#EXTINF:-1 tvg-name="皮特174" group-title="其他频道",皮特174
-https://live.yang-1989.eu.org/bilibili/1746
-#EXTINF:-1 tvg-name="破碎的星光brkstar" group-title="其他频道",破碎的星光brkstar
-https://live.yang-1989.eu.org/bilibili/9576151
-#EXTINF:-1 tvg-name="风行云" group-title="其他频道",风行云
-https://live.yang-1989.eu.org/bilibili/1829181560
 #EXTINF:-1 tvg-name="DL丶拖米" group-title="其他频道",DL丶拖米
 https://live.yang-1989.eu.org/douyu/793400
 #EXTINF:-1 tvg-name="王sir(守望先锋)" group-title="其他频道",王sir(守望先锋)
@@ -6080,8 +6084,6 @@ https://live.yang-1989.eu.org/douyu/500269
 https://live.yang-1989.eu.org/douyin/49217516777
 #EXTINF:-1 tvg-name="余想的room" group-title="其他频道",余想的room
 https://live.yang-1989.eu.org/douyu/7183329
-#EXTINF:-1 tvg-name="解说HasFin" group-title="其他频道",解说HasFin
-https://live.yang-1989.eu.org/douyu/190448
 #EXTINF:-1 tvg-name="快看" group-title="其他频道",快看
 https://live.yang-1989.eu.org/douyin/832345075447
 #EXTINF:-1 tvg-name="효둥" group-title="其他频道",효둥
@@ -6324,220 +6326,3 @@ https://live.yang-1989.eu.org/twitch/Nein1203
 https://live.yang-1989.eu.org/bilibili/13355
 #EXTINF:-1 tvg-name="西南69" group-title="其他频道",西南69
 https://live.yang-1989.eu.org/twitch/Kr1stw
-#EXT-X-TVG-URL="https://qidian.sxtvs.com/api/v3/program/tv?channel=1"
-#EXTINF:-1 tvg-id="1" tvg-name="新闻资讯" tvg-logo="http://res.cnwest.com/t/site/10001/a209bcf3e52b0593bd2c51ae47c9d6ab/assets/sxtvs2020/images/tv/1.png" group-title="陕西广电",新闻资讯
-http://stream.snrtv.com/sxbc-1-jmJTU8.m3u8
-#EXTINF:-1 tvg-id="2" tvg-name="都市青春" tvg-logo="http://res.cnwest.com/t/site/10001/a209bcf3e52b0593bd2c51ae47c9d6ab/assets/sxtvs2020/images/tv/2.png" group-title="陕西广电",都市青春
-http://stream.snrtv.com/sxbc-2-cDFW25.m3u8
-#EXTINF:-1 tvg-id="3" tvg-name="银龄频道" tvg-logo="http://res.cnwest.com/t/site/10001/a209bcf3e52b0593bd2c51ae47c9d6ab/assets/sxtvs2020/images/tv/3-1.png" group-title="陕西广电",银龄频道
-http://stream.snrtv.com/sxbc-3-hjlzIW.m3u8
-#EXTINF:-1 tvg-id="5" tvg-name="秦腔频道" tvg-logo="http://res.cnwest.com/t/site/10001/a209bcf3e52b0593bd2c51ae47c9d6ab/assets/sxtvs2020/images/tv/5.png" group-title="陕西广电",秦腔频道
-http://stream.snrtv.com/sxbc-5-degCMP.m3u8
-#EXTINF:-1 tvg-id="7" tvg-name="体育休闲" tvg-logo="http://res.cnwest.com/t/site/10001/a209bcf3e52b0593bd2c51ae47c9d6ab/assets/sxtvs2020/images/tv/7.png" group-title="陕西广电",体育休闲
-http://stream.snrtv.com/sxbc-7-yEGR48.m3u8
-#EXTINF:-1 tvg-id="11" tvg-name="移动电视" tvg-logo="http://res.cnwest.com/t/site/10001/a209bcf3e52b0593bd2c51ae47c9d6ab/assets/sxtvs2020/images/tv/yidong.png" group-title="陕西广电",移动电视
-http://stream.snrtv.com/sxbc-yd-dknJRX.m3u8
-#EXTINF:-1 tvg-id="star" tvg-name="陕西卫视" tvg-logo="http://res.cnwest.com/t/site/10001/a209bcf3e52b0593bd2c51ae47c9d6ab/assets/sxtvs2020/images/tv/star.png" group-title="陕西广电",陕西卫视
-http://stream.snrtv.com/sxbc-star-bgsuU2.m3u8
-#EXTINF:-1 tvg-id="nl" tvg-name="农林卫视" tvg-logo="http://res.cnwest.com/t/site/10001/a209bcf3e52b0593bd2c51ae47c9d6ab/assets/sxtvs2020/images/tv/nl.png" group-title="陕西广电",农林卫视
-http://stream.snrtv.com/sxbc-nl-ikMNPU.m3u8
-#EXTINF:-1 tvg-id="cctv1" tvg-name="CCTV-1 综合" tvg-logo="https://t.live.cntv.cn/imagehd/cctv1_01.png" group-title="央视官网",CCTV-1 综合
-http://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8
-#EXTINF:-1 tvg-id="cctv13" tvg-name="CCTV-13 新闻" tvg-logo="https://t.live.cntv.cn/imagehd/cctv13_01.png" group-title="央视官网",CCTV-13 新闻
-http://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" group-title="央视全频道",CCTV-1 综合
-http://122.136.195.178:8085/hls/1/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-2 财经" tvg-name="CCTV-2 财经" group-title="央视全频道",CCTV-2 财经
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-2 财经" tvg-name="CCTV-2 财经" group-title="央视全频道",CCTV-2 财经
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-3 综艺" tvg-name="CCTV-3 综艺" group-title="央视全频道",CCTV-3 综艺
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv3_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-3 综艺" tvg-name="CCTV-3 综艺" group-title="央视全频道",CCTV-3 综艺
-http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-4 中文国际（亚）" tvg-name="CCTV-4 中文国际（亚）" group-title="央视全频道",CCTV-4 中文国际（亚）
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv4_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-4 中文国际（亚）" tvg-name="CCTV-4 中文国际（亚）" group-title="央视全频道",CCTV-4 中文国际（亚）
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv4_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-4 中文国际（欧）" tvg-name="CCTV-4 中文国际（欧）" group-title="央视全频道",CCTV-4 中文国际（欧）
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTV-5 体育" tvg-name="CCTV-5 体育" group-title="央视全频道",CCTV-5 体育
-http://120.76.248.139/live/bfgd/4200000064.m3u8
-#EXTINF:-1 tvg-id="CCTV-5 体育" tvg-name="CCTV-5 体育" group-title="央视全频道",CCTV-5 体育
-http://120.76.248.139/live/bfgd/4200000246.m3u8
-#EXTINF:-1 tvg-id="CCTV-6 电影" tvg-name="CCTV-6 电影" group-title="央视全频道",CCTV-6 电影
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-6 电影" tvg-name="CCTV-6 电影" group-title="央视全频道",CCTV-6 电影
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-7 国防军事" tvg-name="CCTV-7 国防军事" group-title="央视全频道",CCTV-7 国防军事
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-7 国防军事" tvg-name="CCTV-7 国防军事" group-title="央视全频道",CCTV-7 国防军事
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-8 电视剧" tvg-name="CCTV-8 电视剧" group-title="央视全频道",CCTV-8 电视剧
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-8 电视剧" tvg-name="CCTV-8 电视剧" group-title="央视全频道",CCTV-8 电视剧
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-9 纪录" tvg-name="CCTV-9 纪录" group-title="央视全频道",CCTV-9 纪录
-http://play.kankanlive.com/live/1698423397390920.m3u8
-#EXTINF:-1 tvg-id="CCTV-9 纪录" tvg-name="CCTV-9 纪录" group-title="央视全频道",CCTV-9 纪录
-http://74.91.26.218:82/live/cctv9hd.m3u8
-#EXTINF:-1 tvg-id="CCTV-10 科教" tvg-name="CCTV-10 科教" group-title="央视全频道",CCTV-10 科教
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-10 科教" tvg-name="CCTV-10 科教" group-title="央视全频道",CCTV-10 科教
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-11 戏曲" tvg-name="CCTV-11 戏曲" group-title="央视全频道",CCTV-11 戏曲
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv11_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-11 戏曲" tvg-name="CCTV-11 戏曲" group-title="央视全频道",CCTV-11 戏曲
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv11_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-12 社会与法" tvg-name="CCTV-12 社会与法" group-title="央视全频道",CCTV-12 社会与法
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-12 社会与法" tvg-name="CCTV-12 社会与法" group-title="央视全频道",CCTV-12 社会与法
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-13 新闻" tvg-name="CCTV-13 新闻" group-title="央视全频道",CCTV-13 新闻
-http://120.76.248.139/live/bfgd/4200000067.m3u8
-#EXTINF:-1 tvg-id="CCTV-13 新闻" tvg-name="CCTV-13 新闻" group-title="央视全频道",CCTV-13 新闻
-http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-#EXTINF:-1 tvg-id="CCTV-14 少儿" tvg-name="CCTV-14 少儿" group-title="央视全频道",CCTV-14 少儿
-http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV-15 音乐" tvg-name="CCTV-15 音乐" group-title="央视全频道",CCTV-15 音乐
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-15 音乐" tvg-name="CCTV-15 音乐" group-title="央视全频道",CCTV-15 音乐
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-16 奥林匹克" tvg-name="CCTV-16 奥林匹克" group-title="央视全频道",CCTV-16 奥林匹克
-http://122.136.195.178:8085/hls/16/index.m3u8
-#EXTINF:-1 tvg-id="CCTV-16 奥林匹克" tvg-name="CCTV-16 奥林匹克" group-title="央视全频道",CCTV-16 奥林匹克
-https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
-#EXTINF:-1 tvg-id="CCTV-17 农业农村" tvg-name="CCTV-17 农业农村" group-title="央视全频道",CCTV-17 农业农村
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="CCTV-17 农业农村" tvg-name="CCTV-17 农业农村" group-title="央视全频道",CCTV-17 农业农村
-https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?b=200-4000
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="地方卫视",东方卫视
-http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="地方卫视",东方卫视
-https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="地方卫视",重庆卫视
-http://120.76.248.139/live/bfgd/4200000107.m3u8
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="地方卫视",山西卫视
-http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="地方卫视",内蒙古卫视
-http://120.76.248.139/live/bfgd/4200000110.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="地方卫视",内蒙古卫视
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708827.m3u8
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="地方卫视",吉林卫视
-http://120.76.248.139/live/bfgd/4200000097.m3u8
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="地方卫视",吉林卫视
-http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="地方卫视",黑龙江卫视
-http://120.76.248.139/live/bfgd/4200000095.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="地方卫视",黑龙江卫视
-https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/chunks.m3u8
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="地方卫视",江苏卫视
-http://120.76.248.139/live/bfgd/4200000085.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="地方卫视",浙江卫视
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="地方卫视",浙江卫视
-https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="地方卫视",东南卫视
-http://120.76.248.139/live/bfgd/4200000483.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="地方卫视",东南卫视
-http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="地方卫视",江西卫视
-http://120.76.248.139/live/bfgd/4200000098.m3u8
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="地方卫视",山东卫视
-http://120.76.248.139/live/bfgd/4200000099.m3u8
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="地方卫视",河南卫视
-http://120.76.248.139/live/bfgd/4200000339.m3u8
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="地方卫视",河南卫视
-http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="地方卫视",湖北卫视
-http://120.76.248.139/live/bfgd/4200000102.m3u8
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="地方卫视",湖北卫视
-http://183.129.255.66:8480/hls/41/index.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="地方卫视",湖南卫视
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="地方卫视",湖南卫视
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="地方卫视",广东卫视
-https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="地方卫视",广西卫视
-http://120.76.248.139/live/bfgd/4200000116.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="地方卫视",广西卫视
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="地方卫视",海南卫视
-http://120.76.248.139/live/bfgd/4200000473.m3u8
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="地方卫视",海南卫视
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="地方卫视",四川卫视
-http://120.76.248.139/live/bfgd/4200000103.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="地方卫视",贵州卫视
-http://120.76.248.139/live/bfgd/4200000101.m3u8
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="地方卫视",贵州卫视
-http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="地方卫视",云南卫视
-http://120.76.248.139/live/bfgd/4200000482.m3u8
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="地方卫视",云南卫视
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="地方卫视",西藏卫视
-http://120.76.248.139/live/bfgd/4200000121.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="地方卫视",西藏卫视
-http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="地方卫视",陕西卫视
-http://gd.109926.xyz:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="地方卫视",甘肃卫视
-http://120.76.248.139/live/bfgd/4200000119.m3u8
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="地方卫视",青海卫视
-http://120.76.248.139/live/bfgd/4200000111.m3u8
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" group-title="地方卫视",宁夏卫视
-http://124.90.45.52:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" group-title="地方卫视",新疆卫视
-http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="地方卫视",三沙卫视
-http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" group-title="地方卫视",兵团卫视
-http://120.76.248.139/live/bfgd/4200000124.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="地方卫视",深圳卫视
-http://120.76.248.139/live/bfgd/4200000100.m3u8
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" group-title="地方卫视",厦门卫视
-http://110.80.17.38:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" group-title="地方卫视",海峡卫视
-http://by4.nty.tv189.cn/live/tm-xphxws-4000k.m3u8
-#EXTINF:-1 tvg-id="海峡卫视" tvg-name="海峡卫视" group-title="地方卫视",海峡卫视
-https://168.sryze.cc/163189/hxws
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" group-title="地方卫视",延边卫视
-http://120.76.248.139/live/bfgd/4200000117.m3u8
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" group-title="地方卫视",延边卫视
-http://stream2.jlntv.cn/jlyb/sd/live.m3u8
-#EXTINF:-1 tvg-id="康巴卫视" tvg-name="康巴卫视" group-title="地方卫视",康巴卫视
-http://110.185.237.164:8888/hls/30/index.m3u8
-#EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" group-title="地方卫视",安多卫视
-http://play.kankanlive.com/live/1711956137852982.m3u8
-#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" group-title="地方卫视",农林卫视
-http://120.76.248.139/live/bfgd/4200000122.m3u8
-#EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" group-title="地方卫视",山东教育卫视
-http://dassby.qqff.top:99/live/山东教育卫视/index.m3u8
-#EXTINF:-1 tvg-id="TVB 翡翠台" tvg-name="TVB 翡翠台" group-title="中国香港",TVB 翡翠台
-https://cdn3.indevs.in/stream/tvb/fct/
-#EXTINF:-1 tvg-id="TVB 翡翠台" tvg-name="TVB 翡翠台" group-title="中国香港",TVB 翡翠台
-https://cdn3.indevs.in/stream/live/hlt/
-#EXTINF:-1 tvg-id="TVB 明珠台" tvg-name="TVB 明珠台" group-title="中国香港",TVB 明珠台
-https://cdn3.indevs.in/stream/tvb/mzt/
-#EXTINF:-1 tvg-id="TVB 明珠台" tvg-name="TVB 明珠台" group-title="中国香港",TVB 明珠台
-http://122.152.202.33/s/81a8a44f/index.m3u8?id=23
-#EXTINF:-1 tvg-id="TVB 星河台" tvg-name="TVB 星河台" group-title="中国香港",TVB 星河台
-https://cdn3.indevs.in/stream/live/tvbxh/
-#EXTINF:-1 tvg-id="TVB 星河台" tvg-name="TVB 星河台" group-title="中国香港",TVB 星河台
-http://cdn3.indevs.in/stream/live/tvbxh/
-#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus" group-title="中国香港",TVB Plus
-https://cdn3.indevs.in/stream/tvb/tvbp/
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" group-title="中国香港",无线新闻台
-https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" group-title="中国香港",无线新闻台
-https://cdn6.cc.cd/163189/wxxw
-#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" group-title="中国香港",香港卫视
-https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
-#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" group-title="中国香港",香港卫视
-https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8
-#EXTINF:-1 tvg-id="凤凰卫视香港台" tvg-name="凤凰卫视香港台" group-title="中国香港",凤凰卫视香港台
-http://122.152.202.33/s/81a8a44f/index.m3u8?id=fhhk
-#EXTINF:-1 tvg-id="凤凰卫视香港台" tvg-name="凤凰卫视香港台" group-title="中国香港",凤凰卫视香港台
-https://cdn6.cc.cd/163189/fhhk
