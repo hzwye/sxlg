@@ -1,0 +1,29 @@
+name: 测活报告（只读）
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v5
+
+      - name: 安装 Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: 运行测活（不修改订阅或黑名单）
+        run: python .github/scripts/probe_report.py --out probe_report.json --workers 40 --timeout 8 --retries 1
+
+      - name: 上传报告
+        uses: actions/upload-artifact@v4
+        with:
+          name: probe-report
+          path: probe_report.json
+          retention-days: 7
