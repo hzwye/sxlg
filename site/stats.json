@@ -1,21 +1,21 @@
 {
   "stats": {
-    "generated_at": "2026-12-25 21:37",
+    "generated_at": "2026-12-26 16:55",
     "source": "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
-    "streams": 1867,
-    "channels": 418,
+    "streams": 1877,
+    "channels": 419,
     "groups": 12,
     "logo_coverage": 74,
-    "permanent_streams": 1314
+    "permanent_streams": 1320
   },
   "groups": [
     [
       "央视频道",
-      568
+      572
     ],
     [
       "卫视频道",
-      475
+      479
     ],
     [
       "陕西频道",
@@ -39,7 +39,7 @@
     ],
     [
       "少儿动漫",
-      30
+      32
     ],
     [
       "纪录科教",
