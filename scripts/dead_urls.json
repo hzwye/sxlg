@@ -1,6 +1,11 @@
 {
   "_说明": "测活失败的线路黑名单，build.py 自动跳过。误杀的移到 _keep 救回；手动要屏蔽的放进 manual_dead，测活不会冲掉。",
   "_keep": [
+    "https://live.yang-1989.eu.org/douyin/25664317329",
+    "https://live.yang-1989.eu.org/douyin/48025733893",
+    "https://live.yang-1989.eu.org/douyin/1606137427",
+    "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
+    "https://live.yang-1989.eu.org/huya/11601968",
     "http://101.35.240.114:88/live.php?id=CCTV10",
     "http://101.35.240.114:88/live.php?id=CCTV11",
     "http://101.35.240.114:88/live.php?id=CCTV12",

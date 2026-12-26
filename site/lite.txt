@@ -58,6 +58,9 @@ CHC高清电影,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226463/in
 中央新影发现之旅,http://39.134.24.24/PLTV/88888888/224/3221225879/index.m3u8
 中央新影老故事,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226236/index.m3u8
 CGTN,http://39.134.24.24/PLTV/88888888/224/3221225736/index.m3u8
+央视网品味辽宁,https://live.yang-1989.eu.org/douyin/25664317329
+央视网新闻,https://live.yang-1989.eu.org/douyin/1606137427
+央视网美学,https://live.yang-1989.eu.org/douyin/48025733893
 卫视频道,#genre#
 湖南卫视,http://58.57.40.22:9901/tsfile/live/1028_1.m3u8
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
@@ -105,6 +108,7 @@ CGTN,http://39.134.24.24/PLTV/88888888/224/3221225736/index.m3u8
 BRTV,http://112.46.85.60:8009/hls/69/index.m3u8
 天津卫视-极清,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001343/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 山东卫视-极清,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001341/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+广东珠江,http://zteres.sn.chinamobile.com:6060/000000001000/2000000003000000033/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000033&livemode=1&stbId=3
 陕西频道,#genre#
 陕西新闻资讯,http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226357/1.m3u8
 陕西都市青春,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226358/1.m3u8
@@ -161,6 +165,7 @@ BRTV,http://112.46.85.60:8009/hls/69/index.m3u8
 陕西秦腔,http://112.46.85.60:8009/hls/22/index.m3u8
 陕西资讯,http://112.46.85.60:8009/hls/18/index.m3u8
 西安都市频道,http://112.46.85.60:8009/hls/29/index.m3u8
+城园,http://[2409:8087:7000:20::4]/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226920/index.m3u8
 都市青春,http://112.46.85.60:8009/hls/19/index.m3u8
 银岭,http://112.46.85.60:8009/hls/20/index.m3u8
 陕西IPTV专区,#genre#
@@ -306,6 +311,7 @@ Taiwan Plus TV,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV78.m3u8
 环球电视,http://utv1.hqtvzb.com:9999/hls/world.m3u8
 纬来体育,https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8
 香港卫视,https://epg.pw/stream/99980f8e82d6d4111c77f2fe961013e7d1ee153a55c7a9be69cfa17143933fd1.m3u8
+无线新闻,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 4K/8K超高清,#genre#
 东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php|User-Agent=aliplayer
@@ -397,6 +403,7 @@ RT Documentary(英语纪录),https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m
 黑莓电影,https://epg.pw/stream/ffcb6572863f0745a7369fbd9d901f1dfd0ab8fab8bad8bebb4e01c90b303c47.m3u8
 周润发电影,http://198.204.228.26/live/lbzrf.m3u8
 林正英影院,http://198.204.228.26/live/lblzy.m3u8
+虎牙影院,https://live.yang-1989.eu.org/huya/11601968
 春晚专题,#genre#
 1983年春晚,https://alimov2.a.kwimgs.com/upic/2022/01/31/15/BMjAyMjAxMzExNTU5MTRfNDAzMDAxOTlfNjYyNzMxNjcwMjBfMF8z_b_Beb3bda599f76c60c463c433ca7460153.mp4
 1984年春晚,http://txmov2.a.kwimgs.com/upic/2022/01/31/15/BMjAyMjAxMzExNTU5NTRfNDAzMDAxOTlfNjYyNzMyMzg3MTRfMF8z_b_B192356dadbc90d207ba16964d4c2914c.mp4

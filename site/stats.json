@@ -1,25 +1,25 @@
 {
   "stats": {
-    "generated_at": "2026-12-26 17:09",
+    "generated_at": "2026-12-26 17:17",
     "source": "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
-    "streams": 1958,
-    "channels": 425,
+    "streams": 1965,
+    "channels": 432,
     "groups": 12,
     "logo_coverage": 75,
-    "permanent_streams": 1398
+    "permanent_streams": 1400
   },
   "groups": [
     [
       "央视频道",
-      602
+      605
     ],
     [
       "卫视频道",
-      519
+      520
     ],
     [
       "陕西频道",
-      176
+      177
     ],
     [
       "陕西IPTV专区",
@@ -27,7 +27,7 @@
     ],
     [
       "港澳台",
-      73
+      74
     ],
     [
       "4K/8K超高清",
@@ -51,7 +51,7 @@
     ],
     [
       "影视剧场",
-      60
+      61
     ],
     [
       "春晚专题",

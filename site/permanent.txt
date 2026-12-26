@@ -813,6 +813,7 @@ CGTN,http://112.46.85.60:8009/hls/16/index.m3u8
 BRTV,http://112.46.85.60:8009/hls/69/index.m3u8
 天津卫视-极清,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001343/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 山东卫视-极清,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001341/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+广东珠江,http://zteres.sn.chinamobile.com:6060/000000001000/2000000003000000033/1.m3u8?channel-id=hnbblive&Contentid=2000000003000000033&livemode=1&stbId=3
 陕西频道,#genre#
 陕西新闻资讯,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001719/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 陕西新闻资讯,http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226357/1.m3u8
@@ -988,6 +989,7 @@ BRTV,http://112.46.85.60:8009/hls/69/index.m3u8
 陕西秦腔,http://112.46.85.60:8009/hls/22/index.m3u8
 陕西资讯,http://112.46.85.60:8009/hls/18/index.m3u8
 西安都市频道,http://112.46.85.60:8009/hls/29/index.m3u8
+城园,http://[2409:8087:7000:20::4]/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226920/index.m3u8
 都市青春,http://112.46.85.60:8009/hls/19/index.m3u8
 银岭,http://112.46.85.60:8009/hls/20/index.m3u8
 陕西IPTV专区,#genre#
