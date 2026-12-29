@@ -200,6 +200,14 @@ def parse_extinf(line):
     }
 
 
+TIER_SUFFIX_RE = re.compile(r"\s*#\s*Tier:\s*[A-Za-z]\s*Score:\s*\d+\s*$")
+
+
+def strip_tier_suffix(name):
+    """去掉上游质量评分注释后缀，如「浙江卫视 # Tier:A Score:10」。"""
+    return TIER_SUFFIX_RE.sub("", name).strip()
+
+
 def parse_m3u(text):
     entries = []
     pending = None
@@ -209,8 +217,8 @@ def parse_m3u(text):
             continue
         if line.startswith("#EXTINF"):
             pending = parse_extinf(line)
-            pending["name"] = standardize_channel_name(pending["name"])
-            pending["display"] = standardize_channel_name(pending["display"])
+            pending["name"] = standardize_channel_name(strip_tier_suffix(pending["name"]))
+            pending["display"] = standardize_channel_name(strip_tier_suffix(pending["display"]))
         elif line.startswith("#"):
             continue
         elif pending:
