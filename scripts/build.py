@@ -417,9 +417,10 @@ def apply_group_rules(entries, rules):
                 src = rule.get("from")
                 if not match or not to:
                     continue
-                if match in e["name"] and (not src or e["group"] == src):
-                    e["group"] = to
-                    break
+                if not src or e["group"] == src or (isinstance(src, list) and e["group"] in src):
+                    if match in e["name"]:
+                        e["group"] = to
+                        break
 
     # 2) 合并分组（不把隐藏组条目并入其它组）
     for src, dst in (rules.get("merge") or {}).items():
