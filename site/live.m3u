@@ -1172,6 +1172,8 @@ https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="央视频道",CGTN西班牙语
 http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=20261230140243c9558ff0ccda401b9dc1706d3205f9b8&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139×tamp=20261230140243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=218.28.233.106&SecurityKey=20261230140243&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=72b2e9b268f3b192a576a11cc0799e29
 #EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="央视频道",CGTN西班牙语
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=20261230220242f6e516d6947f43cb90e09510ef788063&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139×tamp=20261230220242&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=218.28.233.106&SecurityKey=20261230220242&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3d2b03ca0aa12b83f87cfb1a39545d32
+#EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="央视频道",CGTN西班牙语
 http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=20261230180243265a7174abd94bc287277f68f1a04c64&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139×tamp=20261230180243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=218.28.233.106&SecurityKey=20261230180243&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0f635be33580bdb7a088938a7a07f922
 #EXTINF:-1 tvg-name="CGTN西班牙语" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="央视频道",CGTN西班牙语
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002716/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -1328,6 +1330,8 @@ http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jb
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
+http://218.13.170.98:9901/tsfile/live/1001_1.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
 http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
 http://39.134.24.24/PLTV/88888888/224/3221225694/index.m3u8
@@ -1433,6 +1437,8 @@ http://183.11.239.36:808/hls/38/index.m3u8
 http://182.150.23.74:808/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="卫视频道" http-user-agent="AptvPlayer-UA",江苏卫视
 http://101.35.240.114:88/live.php?id=江苏卫视
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="卫视频道",江苏卫视
+http://218.13.170.98:9901/tsfile/live/1003_1.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="卫视频道",江苏卫视
 http://39.134.24.24/PLTV/88888888/224/3221225602/index.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="卫视频道",江苏卫视
@@ -1902,6 +1908,8 @@ http://183.11.239.36:808/hls/40/index.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/安徽卫视.png" group-title="卫视频道",安徽卫视
 http://61.136.172.236:9901/tsfile/live/0130_1.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/安徽卫视.png" group-title="卫视频道",安徽卫视
+http://182.150.23.74:808/hls/25/index.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/安徽卫视.png" group-title="卫视频道",安徽卫视
 http://39.134.24.24/PLTV/88888888/224/3221225847/index.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/安徽卫视.png" group-title="卫视频道",安徽卫视
 http://39.134.24.24/PLTV/88888888/224/3221225638/index.m3u8
@@ -2172,6 +2180,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
 http://61.136.172.236:9901/tsfile/live/0132_1.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
+http://182.150.23.74:808/hls/28/index.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
 http://39.134.24.24/PLTV/88888888/224/3221225863/index.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
 http://39.134.24.24/PLTV/88888888/224/3221225674/index.m3u8
@@ -2363,6 +2373,8 @@ http://107.150.60.122/live/hljwshd.m3u8
 http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
+http://218.13.170.98:9901/tsfile/live/1006_1.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
 http://39.134.24.24/PLTV/88888888/224/3221225690/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
@@ -3361,6 +3373,8 @@ http://101.35.240.114:88/live.php?id=浙江卫视4K
 http://45.192.97.170:8880/play/6561.m3u8
 #EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="4K/8K超高清",浙江卫视4K
 http://45.192.97.170:5211/play/801210/1880.m3u8
+#EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="4K/8K超高清",浙江卫视4K
+http://45.192.97.170:5211/play/801210/6561.m3u8
 #EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://live.fanmingming.com/tv/深圳卫视4K.png" group-title="4K/8K超高清",深圳卫视4K
 http://38.75.136.137:98/gslb/dsdqbv/szwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://live.fanmingming.com/tv/深圳卫视4K.png" group-title="4K/8K超高清",深圳卫视4K
@@ -4577,7 +4591,7 @@ https://alimov2.a.kwimgs.com/upic/2022/06/01/18/BMjAyMjA2MDExODE0MzZfOTU2MzA3MDg
 https://alimov2.a.kwimgs.com/upic/2022/05/12/08/BMjAyMjA1MTIwODUxMDRfOTU2MzA3MDg4Xzc0MjA5MTAwMjAzXzJfMw==_b_B2862d8a760125751a5225f1758ef5a47.mp4?clientCacheKey=3x43573qtdk8ntu_b.mp4&tt=b&di=24710b15&bp=10000
 #EXTINF:-1 tvg-name="崔杋圭五颜一" group-title="音乐戏曲",崔杋圭五颜一
 https://live.yang-1989.eu.org/douyu/8189873
-#EXTINF:-1 tvg-name="崔杋圭五颜一" group-title="音乐戏曲",崔杋圭五颜一
+#EXTINF:-1 tvg-name="崔杋圭五颜一" group-title="音乐戏曲" http-user-agent="bingcha/1.1 (mianfeifenxiang)",崔杋圭五颜一
 http://45.192.97.170:8880/play/10969.m3u8
 #EXTINF:-1 tvg-name="巫启贤-只因你伤心" group-title="音乐戏曲",巫启贤-只因你伤心
 http://vodcdn.video.taobao.com/oss/ali-video/c28acbe36530da595b04161855bba004/video.m3u8
@@ -5802,9 +5816,9 @@ http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8
 #EXTINF:-1 tvg-name="浙江教科影视" tvg-logo="https://live.fanmingming.com/tv/浙江教科影视.png" group-title="影视剧场",浙江教科影视
 https://ali-xwl.cztv.com/live/channel04720Pnew.m3u8
 #EXTINF:-1 tvg-name="浙江教科影视" tvg-logo="https://live.fanmingming.com/tv/浙江教科影视.png" group-title="影视剧场",浙江教科影视
-http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江教科影视" tvg-logo="https://live.fanmingming.com/tv/浙江教科影视.png" group-title="影视剧场",浙江教科影视
 https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江教科影视" tvg-logo="https://live.fanmingming.com/tv/浙江教科影视.png" group-title="影视剧场",浙江教科影视
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 tvg-name="电影_洪金宝" group-title="影视剧场",电影_洪金宝
 https://live.metshop.top/huya/11279251
 #EXTINF:-1 tvg-name="电影_洪金宝" group-title="影视剧场" http-user-agent="okhttp/3.15",电影_洪金宝
@@ -5813,6 +5827,8 @@ http://1.14.124.206:35455/huya/11279251
 http://8.155.43.98:35455/huya/11279251
 #EXTINF:-1 tvg-name="电影_港片" group-title="影视剧场",电影_港片
 https://live.metshop.top/huya/11602043
+#EXTINF:-1 tvg-name="电影_港片" group-title="影视剧场",电影_港片
+http://1.14.124.206:35455/huya/11602043
 #EXTINF:-1 tvg-name="电影_港片" group-title="影视剧场" http-user-agent="okhttp/3.15",电影_港片
 http://8.155.43.98:35455/huya/11602043
 #EXTINF:-1 tvg-name="精彩电影" group-title="影视剧场",精彩电影
@@ -5894,6 +5910,8 @@ http://8.155.43.98:35455/yy/1352811698
 #EXTINF:-1 tvg-name="康熙微服私访记" group-title="影视剧场",康熙微服私访记
 https://live.metshop.top/huya/11342418
 #EXTINF:-1 tvg-name="康熙微服私访记" group-title="影视剧场",康熙微服私访记
+http://222.186.39.21:35466/yy/1352811698
+#EXTINF:-1 tvg-name="康熙微服私访记" group-title="影视剧场",康熙微服私访记
 http://tx.flv.huya.com/src/1250011-1250011-5368756364640256-2789274536-10057-A-0-1.flv?wsSecret=ea31e98767cb86af25e5a8195a41226c&wsTime=61c07294&uid=581998485&seqid=1640520618000.0&t=103&uuid=3033579190&ver=1&ctype=tars_mobile&sv=2110211124&ratio=2000
 #EXTINF:-1 tvg-name="康熙王朝" group-title="影视剧场",康熙王朝
 http://173.208.234.146/live/lbkangxiwc.m3u8
@@ -5905,6 +5923,8 @@ http://live.metshop.top/huya/11352940
 https://live.metshop.top/huya/26355864
 #EXTINF:-1 tvg-name="延禧攻略" group-title="影视剧场",延禧攻略
 http://live.metshop.top/huya/26355864
+#EXTINF:-1 tvg-name="延禧攻略" group-title="影视剧场",延禧攻略
+http://222.186.39.21:35466/huya/26355864
 #EXTINF:-1 tvg-name="强森电影" group-title="影视剧场",强森电影
 https://live.metshop.top/huya/21059581
 #EXTINF:-1 tvg-name="怪兽电影" group-title="影视剧场",怪兽电影
@@ -6091,6 +6111,10 @@ http://live.metshop.top/huya/29465862
 https://live.metshop.top/huya/29580970
 #EXTINF:-1 tvg-name="雪豹" group-title="影视剧场",雪豹
 http://live.metshop.top/huya/29580970
+#EXTINF:-1 tvg-name="韩国电影1" group-title="影视剧场",韩国电影1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
+#EXTINF:-1 tvg-name="韩国电影2" group-title="影视剧场",韩国电影2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
 #EXTINF:-1 tvg-name="鬼吹灯之精绝古城" group-title="影视剧场",鬼吹灯之精绝古城
 https://live.metshop.top/huya/11352871
 #EXTINF:-1 tvg-name="鬼吹灯之龙岭迷窟" group-title="影视剧场",鬼吹灯之龙岭迷窟

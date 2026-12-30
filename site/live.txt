@@ -585,6 +585,7 @@ CGTN英语,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch000000909900000010
 CGTN英语,http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225745/index.m3u8
 CGTN西班牙语,https://0472.org/hls/cgtnx.m3u8
 CGTN西班牙语,http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=20261230140243c9558ff0ccda401b9dc1706d3205f9b8&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139×tamp=20261230140243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=218.28.233.106&SecurityKey=20261230140243&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=72b2e9b268f3b192a576a11cc0799e29
+CGTN西班牙语,http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=20261230220242f6e516d6947f43cb90e09510ef788063&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139×tamp=20261230220242&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=218.28.233.106&SecurityKey=20261230220242&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3d2b03ca0aa12b83f87cfb1a39545d32
 CGTN西班牙语,http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=20261230180243265a7174abd94bc287277f68f1a04c64&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139×tamp=20261230180243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=218.28.233.106&SecurityKey=20261230180243&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0f635be33580bdb7a088938a7a07f922
 CGTN西班牙语,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002716/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CGTN阿拉伯语,https://0472.org/hls/cgtna.m3u8
@@ -664,6 +665,7 @@ CGTN,http://112.46.85.60:8009/hls/16/index.m3u8
 湖南卫视,http://61.136.172.236:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+湖南卫视,http://218.13.170.98:9901/tsfile/live/1001_1.m3u8
 湖南卫视,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
 湖南卫视,http://39.134.24.24/PLTV/88888888/224/3221225694/index.m3u8
 湖南卫视,http://39.134.24.24/PLTV/88888888/224/3221225837/index.m3u8
@@ -717,6 +719,7 @@ CGTN,http://112.46.85.60:8009/hls/16/index.m3u8
 江苏卫视,http://183.11.239.36:808/hls/38/index.m3u8
 江苏卫视,http://182.150.23.74:808/hls/18/index.m3u8
 江苏卫视,http://101.35.240.114:88/live.php?id=江苏卫视|User-Agent=AptvPlayer-UA
+江苏卫视,http://218.13.170.98:9901/tsfile/live/1003_1.m3u8
 江苏卫视,http://39.134.24.24/PLTV/88888888/224/3221225602/index.m3u8
 江苏卫视,http://39.134.24.24/PLTV/88888888/224/3221225734/index.m3u8
 江苏卫视,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8
@@ -951,6 +954,7 @@ CGTN,http://112.46.85.60:8009/hls/16/index.m3u8
 安徽卫视,http://198.204.228.26/live/ahwshd.m3u8
 安徽卫视,http://183.11.239.36:808/hls/40/index.m3u8
 安徽卫视,http://61.136.172.236:9901/tsfile/live/0130_1.m3u8
+安徽卫视,http://182.150.23.74:808/hls/25/index.m3u8
 安徽卫视,http://39.134.24.24/PLTV/88888888/224/3221225847/index.m3u8
 安徽卫视,http://39.134.24.24/PLTV/88888888/224/3221225638/index.m3u8
 安徽卫视,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226196/index.m3u8
@@ -1086,6 +1090,7 @@ CGTN,http://112.46.85.60:8009/hls/16/index.m3u8
 深圳卫视,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001029/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 湖北卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
 湖北卫视,http://61.136.172.236:9901/tsfile/live/0132_1.m3u8
+湖北卫视,http://182.150.23.74:808/hls/28/index.m3u8
 湖北卫视,http://39.134.24.24/PLTV/88888888/224/3221225863/index.m3u8
 湖北卫视,http://39.134.24.24/PLTV/88888888/224/3221225674/index.m3u8
 湖北卫视,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226194/index.m3u8
@@ -1182,6 +1187,7 @@ CGTN,http://112.46.85.60:8009/hls/16/index.m3u8
 黑龙江卫视,http://107.150.60.122/live/hljwshd.m3u8
 黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 黑龙江卫视,http://yncbn.ks-cdn.gitv.tv/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+黑龙江卫视,http://218.13.170.98:9901/tsfile/live/1006_1.m3u8
 黑龙江卫视,http://39.134.24.24/PLTV/88888888/224/3221225690/index.m3u8
 黑龙江卫视,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226215/index.m3u8
 黑龙江卫视,http://39.134.66.110/PLTV/88888888/224/3221225985/index.m3u8
@@ -1685,6 +1691,7 @@ IPTV8+,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226344/index.m3u8
 浙江卫视4K,http://101.35.240.114:88/live.php?id=浙江卫视4K|User-Agent=aliplayer
 浙江卫视4K,http://45.192.97.170:8880/play/6561.m3u8
 浙江卫视4K,http://45.192.97.170:5211/play/801210/1880.m3u8
+浙江卫视4K,http://45.192.97.170:5211/play/801210/6561.m3u8
 深圳卫视4K,http://38.75.136.137:98/gslb/dsdqbv/szwshd.m3u8?auth=test20251009
 深圳卫视4K,http://173.208.212.130:8181/1080p/szwshd.m3u8
 深圳卫视4K,http://218.104.239.114:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2297,7 +2304,7 @@ dj舞曲金典,https://vd2.bdstatic.com/mda-mkk0g8x89nnx62tm/sc/cae_h264/1637456
 山谷里的思恋,https://alimov2.a.kwimgs.com/upic/2022/06/01/18/BMjAyMjA2MDExODE0MzZfOTU2MzA3MDg4Xzc1NzU3Nzc2NzAzXzJfMw==_b_B0e0875e36fe18d339049479f0cfb06c5.mp4?clientCacheKey=3xe3nzhrfrpxwce_b.mp4&tt=b&di=24712421&bp=10000
 山那边,https://alimov2.a.kwimgs.com/upic/2022/05/12/08/BMjAyMjA1MTIwODUxMDRfOTU2MzA3MDg4Xzc0MjA5MTAwMjAzXzJfMw==_b_B2862d8a760125751a5225f1758ef5a47.mp4?clientCacheKey=3x43573qtdk8ntu_b.mp4&tt=b&di=24710b15&bp=10000
 崔杋圭五颜一,https://live.yang-1989.eu.org/douyu/8189873
-崔杋圭五颜一,http://45.192.97.170:8880/play/10969.m3u8
+崔杋圭五颜一,http://45.192.97.170:8880/play/10969.m3u8|User-Agent=bingcha/1.1 (mianfeifenxiang)
 巫启贤-只因你伤心,http://vodcdn.video.taobao.com/oss/ali-video/c28acbe36530da595b04161855bba004/video.m3u8
 巫启贤-太傻,http://vodcdn.video.taobao.com/oss/ali-video/e6f2953419f904065dc2ce38efc85515/video.m3u8
 干就完了,https://vd3.bdstatic.com/mda-mkpd6xzxe91etw8c/sc/cae_h264/1637766099902911413/mda-mkpd6xzxe91etw8c.mp4
@@ -2910,12 +2917,13 @@ dj舞曲金典,https://vd2.bdstatic.com/mda-mkk0g8x89nnx62tm/sc/cae_h264/1637456
 浙江教科影视,http://45.192.97.170:8880/play/11767.m3u8
 浙江教科影视,http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8
 浙江教科影视,https://ali-xwl.cztv.com/live/channel04720Pnew.m3u8
-浙江教科影视,http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 浙江教科影视,https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+浙江教科影视,http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 电影_洪金宝,https://live.metshop.top/huya/11279251
 电影_洪金宝,http://1.14.124.206:35455/huya/11279251|User-Agent=okhttp/3.15
 电影_洪金宝,http://8.155.43.98:35455/huya/11279251
 电影_港片,https://live.metshop.top/huya/11602043
+电影_港片,http://1.14.124.206:35455/huya/11602043
 电影_港片,http://8.155.43.98:35455/huya/11602043|User-Agent=okhttp/3.15
 精彩电影,http://39.134.24.24/PLTV/88888888/224/3221225811/index.m3u8
 辽宁影视,http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8
@@ -2956,12 +2964,14 @@ dj舞曲金典,https://vd2.bdstatic.com/mda-mkk0g8x89nnx62tm/sc/cae_h264/1637456
 射雕英雄传,https://live.metshop.top/huya/23824164
 康熙微服私访记,http://8.155.43.98:35455/yy/1352811698
 康熙微服私访记,https://live.metshop.top/huya/11342418
+康熙微服私访记,http://222.186.39.21:35466/yy/1352811698
 康熙微服私访记,http://tx.flv.huya.com/src/1250011-1250011-5368756364640256-2789274536-10057-A-0-1.flv?wsSecret=ea31e98767cb86af25e5a8195a41226c&wsTime=61c07294&uid=581998485&seqid=1640520618000.0&t=103&uuid=3033579190&ver=1&ctype=tars_mobile&sv=2110211124&ratio=2000
 康熙王朝,http://173.208.234.146/live/lbkangxiwc.m3u8
 康熙王朝,https://live.metshop.top/huya/11352940
 康熙王朝,http://live.metshop.top/huya/11352940
 延禧攻略,https://live.metshop.top/huya/26355864
 延禧攻略,http://live.metshop.top/huya/26355864
+延禧攻略,http://222.186.39.21:35466/huya/26355864
 强森电影,https://live.metshop.top/huya/21059581
 怪兽电影,https://live.metshop.top/huya/21059577
 战争电影,https://live.metshop.top/huya/21059574
@@ -3055,6 +3065,8 @@ dj舞曲金典,https://vd2.bdstatic.com/mda-mkk0g8x89nnx62tm/sc/cae_h264/1637456
 陈情令,http://live.metshop.top/huya/29465862
 雪豹,https://live.metshop.top/huya/29580970
 雪豹,http://live.metshop.top/huya/29580970
+韩国电影1,https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
+韩国电影2,https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
 鬼吹灯之精绝古城,https://live.metshop.top/huya/11352871
 鬼吹灯之龙岭迷窟,https://live.metshop.top/huya/29465863
 鹿鼎记,https://live.metshop.top/huya/23650774
