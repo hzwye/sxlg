@@ -326,13 +326,14 @@ def load_group_rules():
     default = {
         "keyword_move": [], "merge": {}, "hide": [], "hide_channels": [],
         "rescue_from_hidden": {}, "rename": {}, "order": list(GROUP_ORDER),
+        "group_keep_only": {},
     }
     if not RULES_FILE.exists():
         return default
     try:
         data = json.loads(RULES_FILE.read_text(encoding="utf-8"))
         out = dict(default)
-        for key in ("keyword_move", "merge", "hide", "hide_channels", "rescue_from_hidden", "rename", "order", "url_group_move"):
+        for key in ("keyword_move", "merge", "hide", "hide_channels", "rescue_from_hidden", "rename", "order", "url_group_move", "group_keep_only"):
             val = data.get(key)
             if val is not None:
                 out[key] = val
@@ -482,6 +483,15 @@ def apply_group_rules(entries, rules):
     # 4.6) 再次清理隐藏组（含 4.5 定向迁入隐藏组的条目）
     if hide:
         entries = [e for e in entries if e["group"] not in hide]
+
+    # 4.7) 分组白名单：指定分组仅保留名称命中关键字的频道
+    for grp, keywords in (rules.get("group_keep_only") or {}).items():
+        if not keywords:
+            continue
+        entries = [
+            e for e in entries
+            if e["group"] != grp or any(k in e["name"] for k in keywords)
+        ]
 
     # 5) 用配置里的 order 覆盖排序顺序
     if rules.get("order"):
