@@ -935,17 +935,58 @@ def main():
 
     full = sorted(unique, key=full_sort_key)
 
-    # 精简版：每个频道挑最快的一条（无测速记录时按 url_score 兜底）
-    def line_rank(e):
-        s = speeds.get(e["url"])
-        return (0, s, -url_score(e["url"])) if s is not None else (1, -url_score(e["url"]), 0)
+    # 精简版：面向所有网络，完全排除保底（运营商内网），优先公网通用线路
+    # 每频道最多保留 2 条不同域名的公网线路作主备；仅保底可用的频道不进 lite。
+    public_cdn_hosts = (
+        "qcloudcdn.com", "cntv.com", "cctv.com", "yangshipin.cn", "bdstatic.com",
+        "kwimgs.com", "kuwo.cn", "alicdn.com", "taobao.com", "mgtv.com",
+        "cztv.com", "cztvcloud.com", "cnr.cn", "qingting.fm", "hebtv.com",
+        "kankanlive.com", "cmvideo.cn", "wasu.cn", "ifeng.com", "bilibili.com",
+        "youku.com", "pptv.com",
+    )
 
+    def public_tier(url):
+        p = urlparse(url)
+        host = (p.hostname or "").lower()
+        path = p.path.lower()
+        if any(host.endswith(d) for d in public_cdn_hosts):
+            return 0  # 大厂 CDN / 官方直播源，跨运营商可用性最高
+        if "/rtp/" in path or "/rtsp/" in path or "239." in path:
+            return 2  # 组播转发类，依赖特定网络/中转机
+        if ".m3u8" in path or ".flv" in path or "live.php" in path:
+            return 1  # 普通公网 HLS
+        return 2
+
+    def lite_rank(idx_e):
+        idx, e = idx_e
+        s = speeds.get(e["url"])
+        failed = 1 if (s is not None and s >= 999.0) else 0
+        unknown = 0 if s is not None else 1  # 有测活记录优先于从未验证的线路
+        return (failed, unknown, public_tier(e["url"]),
+                s if s is not None else 999.0, -url_score(e["url"]), idx)
+
+    by_name = defaultdict(list)
+    for idx, e in enumerate(unique):
+        by_name[e["name"]].append((idx, e))
     best = {}
-    for e in unique:
-        cur = best.get(e["name"])
-        if cur is None or line_rank(e) < line_rank(cur):
-            best[e["name"]] = e
-    lite = sorted(best.values(), key=lambda e: channel_sort_key(e, pin_map, seq_map))
+    lite_entries = []
+    for name, indexed in by_name.items():
+        cands = sorted(((i, e) for i, e in indexed if e["url"] not in perm_urls),
+                       key=lite_rank)
+        if not cands:
+            continue
+        picked, seen_hosts = [], set()
+        for _, e in cands:
+            host = (urlparse(e["url"]).hostname or "").lower()
+            if host in seen_hosts:
+                continue
+            picked.append(e)
+            seen_hosts.add(host)
+            if len(picked) >= 2:
+                break
+        best[name] = picked[0]
+        lite_entries.extend(picked)
+    lite = sorted(lite_entries, key=lambda e: channel_sort_key(e, pin_map, seq_map))
 
     # 保底版：只包含永久保底线路（陕西频道及同 IP 段/域名），可单独访问
     logo_by_url = {e["url"]: e["logo"] for e in unique}
