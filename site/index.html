@@ -34,7 +34,7 @@ ol li{margin:7px 0}
 <body>
 <div class="wrap">
   <h1>我的 IPTV 订阅</h1>
-  <p class="sub">自动生成于 2026-12-30 22:22 · 每天自动更新 · 按 fanmingming 工作流加工（EPG + 台标 + 分组）</p>
+  <p class="sub">自动生成于 2026-12-30 22:27 · 每天自动更新 · 按 fanmingming 工作流加工（EPG + 台标 + 分组）</p>
 
   <div class="grid">
     <div class="stat"><b>3123</b><span>可用线路</span></div>
@@ -65,7 +65,7 @@ ol li{margin:7px 0}
     <ol>
       <li>复制上面的订阅地址，粘贴到播放器：m3u 用于 VLC、PotPlayer、IPTV Pro、Tivimate；txt（#genre# 格式）用于 TVBox、FongMi、APTV 等。</li>
       <li>同时填入 EPG 地址即可显示节目单；台标已写入 m3u，无需额外配置；需要 User-Agent 的线路已在 m3u 的 http-user-agent 属性与 txt 的 |User-Agent= 中保留。</li>
-      <li>完整版保留每个频道的多条备选线路；精简版优先保底线路（陕西 IPTV 及同 IP 段），每频道取 2 条，不足时按完整版排序（可播优先、测速快优先）补齐；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
+      <li>完整版保留每个频道的多条备选线路；精简版每频道保留 1 条保底线路（陕西 IPTV 及同 IP 段）+ 1 条公网线路，两侧均按完整版排序（可播优先、测速快优先）择优，缺失时由另一侧补齐；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
       <li>订阅链接是静态文件，源站更新后由定时任务自动重新生成。</li>
     </ol>
   </div>

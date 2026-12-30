@@ -828,7 +828,7 @@ ol li{{margin:7px 0}}
     <ol>
       <li>复制上面的订阅地址，粘贴到播放器：m3u 用于 VLC、PotPlayer、IPTV Pro、Tivimate；txt（#genre# 格式）用于 TVBox、FongMi、APTV 等。</li>
       <li>同时填入 EPG 地址即可显示节目单；台标已写入 m3u，无需额外配置；需要 User-Agent 的线路已在 m3u 的 http-user-agent 属性与 txt 的 |User-Agent= 中保留。</li>
-      <li>完整版保留每个频道的多条备选线路；精简版优先保底线路（陕西 IPTV 及同 IP 段），每频道取 2 条，不足时按完整版排序（可播优先、测速快优先）补齐；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
+      <li>完整版保留每个频道的多条备选线路；精简版每频道保留 1 条保底线路（陕西 IPTV 及同 IP 段）+ 1 条公网线路，两侧均按完整版排序（可播优先、测速快优先）择优，缺失时由另一侧补齐；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
       <li>订阅链接是静态文件，源站更新后由定时任务自动重新生成。</li>
     </ol>
   </div>
@@ -958,8 +958,8 @@ def main():
 
     full = sorted(unique, key=full_sort_key)
 
-    # 精简版：优先保底线路（陕西 IPTV / 同 IP 段域名），每频道取 2 条；
-    # 保底线路不足 2 条时，再从完整版排序（可播优先 → TTFB）的其余线路里补齐
+    # 精简版：每频道 1 条保底线路（陕西 IPTV / 同 IP 段域名）+ 1 条公网线路，
+    # 两侧均按完整版排序（可播优先 → TTFB）择优；某一侧缺失时由另一侧补齐到最多 2 条
     by_name_full = defaultdict(list)
     for e in full:
         by_name_full[e["name"]].append(e)
@@ -968,7 +968,9 @@ def main():
     for name, items in by_name_full.items():
         perm_items = [e for e in items if e["url"] in perm_urls]
         other_items = [e for e in items if e["url"] not in perm_urls]
-        chosen = (perm_items + other_items)[:2]
+        chosen = perm_items[:1] + other_items[:1]
+        if len(chosen) < 2:
+            chosen += perm_items[1:2] or other_items[1:2]
         best[name] = chosen[0]
         lite.extend(chosen)
 
