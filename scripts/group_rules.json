@@ -855,7 +855,6 @@
   },
   "_hide_用法": "隐藏整个分组，该组所有频道会被删除。例：[\"网络直播\"]。",
   "hide": [
-    "网络直播",
     "其他频道"
   ],
   "_hide_channels_说明": "按频道名精确隐藏单个频道（归一化后匹配）。用于剔除非本组属性、测试信号、点播/串烧等非频道内容。",
@@ -1965,5 +1964,26 @@
         "💓心跳DJ💓"
       ]
     }
-  }
+  },
+  "_url_group_move_用法": "按线路地址来源定向归组，仅作用于 from 指定的组；except_names 用于排除同时在其他线路上属于点播/原组的同名频道，避免跨组同名",
+  "url_group_move": [
+    {
+      "from": [
+        "音乐戏曲",
+        "其他频道"
+      ],
+      "url_patterns": [
+        "/(?:douyu|huya|yy|bilibili|douyin|kuaishou)/",
+        "live\\.metshop\\.top/(?:huya|yy|douyu)",
+        "lunbo\\.ottiptv\\.cc/(?:bilibili|huya)",
+        "(?:douyu|huya|yy|bilibili)\\.com"
+      ],
+      "to": "网络直播",
+      "except_names": [
+        "上海滩",
+        "刘德华",
+        "崔杋圭五颜一"
+      ]
+    }
+  ]
 }

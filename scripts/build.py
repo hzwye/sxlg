@@ -332,7 +332,7 @@ def load_group_rules():
     try:
         data = json.loads(RULES_FILE.read_text(encoding="utf-8"))
         out = dict(default)
-        for key in ("keyword_move", "merge", "hide", "hide_channels", "rescue_from_hidden", "rename", "order"):
+        for key in ("keyword_move", "merge", "hide", "hide_channels", "rescue_from_hidden", "rename", "order", "url_group_move"):
             val = data.get(key)
             if val is not None:
                 out[key] = val
@@ -399,7 +399,7 @@ def filter_url_conflicts(entries, pid_names):
 
 
 def apply_group_rules(entries, rules):
-    """按固定顺序处理分组：关键词归类 → 合并 → 隐藏 → 改名。
+    """按固定顺序处理分组：关键词归类 → 合并 → 隐藏 → 改名 → URL 来源归组。
 
     隐藏分组（其他频道/网络直播）里的条目不会被关键词规则移出去，
     避免原本要隐藏的内容仅因名称含关键词而重新露出。
@@ -460,6 +460,24 @@ def apply_group_rules(entries, rules):
         for e in entries:
             if e["group"] == old:
                 e["group"] = new
+
+    # 4.5) 按线路地址来源定向归组（仅作用于 from 指定的组，保护影视点播/官方号）
+    url_moves = rules.get("url_group_move") or []
+    if url_moves:
+        for rule in url_moves:
+            src = rule.get("from")
+            to = rule.get("to", "")
+            patterns = [re.compile(p, re.I) for p in (rule.get("url_patterns") or [])]
+            except_names = set(rule.get("except_names") or [])
+            if not to or not patterns:
+                continue
+            for e in entries:
+                if e["name"] in except_names:
+                    continue
+                if src and not (e["group"] == src or (isinstance(src, list) and e["group"] in src)):
+                    continue
+                if any(p.search(e["url"]) for p in patterns):
+                    e["group"] = to
 
     # 5) 用配置里的 order 覆盖排序顺序
     if rules.get("order"):
