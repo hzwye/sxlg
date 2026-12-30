@@ -325,14 +325,14 @@ def load_group_rules():
     """读取分组规则配置，返回规整后的字典。"""
     default = {
         "keyword_move": [], "merge": {}, "hide": [], "hide_channels": [],
-        "rename": {}, "order": list(GROUP_ORDER),
+        "rescue_from_hidden": {}, "rename": {}, "order": list(GROUP_ORDER),
     }
     if not RULES_FILE.exists():
         return default
     try:
         data = json.loads(RULES_FILE.read_text(encoding="utf-8"))
         out = dict(default)
-        for key in ("keyword_move", "merge", "hide", "hide_channels", "rename", "order"):
+        for key in ("keyword_move", "merge", "hide", "hide_channels", "rescue_from_hidden", "rename", "order"):
             val = data.get(key)
             if val is not None:
                 out[key] = val
