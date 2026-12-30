@@ -417,15 +417,18 @@ def apply_group_rules(entries, rules):
     moves = rules.get("keyword_move") or []
     if moves:
         for e in entries:
-            if e["group"] in hide:
-                continue
+            in_hide = e["group"] in hide
             for rule in moves:
                 match = rule.get("match", "")
                 to = rule.get("to", "")
                 src = rule.get("from")
                 if not match or not to:
                     continue
-                if not src or e["group"] == src or (isinstance(src, list) and e["group"] in src):
+                from_explicit = bool(src) and (e["group"] == src or (isinstance(src, list) and e["group"] in src))
+                # 隐藏组默认跳过；仅 from 显式指向该隐藏组的规则可定向放行
+                if in_hide and not from_explicit:
+                    continue
+                if not src or from_explicit:
                     if match in e["name"]:
                         e["group"] = to
                         break
