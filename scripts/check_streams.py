@@ -9,7 +9,11 @@
     python scripts/check_streams.py --workers 60 --timeout 10
 
 说明：
-  - 只发 Range 请求取前 512 字节，不下载完整流，省流量。
+  - 先取前 4096 字节做首包探测（记录 TTFB 首字节时间），HTTP 200/206/416 算通；
+    对 HLS(.m3u8) 进一步解析出首个分片地址并实际下载一次，分片失效也判为不可用，
+    避免「首包快但播不了」的线路被误判为可用并排到最前。
+  - 测活同时刷新 speed_scores.json（{url: TTFB秒}），随黑名单一起提交，
+    使 build.py 的线路排序与 lite 选线基于最新探测结果。
   - 部分源有防盗链/仅内网可用，从测活机失败不代表真失效，因此 --confirm 模式默认
     只放行恢复、不自动剔除：测活成功的线路立即从 dead 移出，使恢复的频道尽快回到订阅；
     首次失败的线路只记入 _candidates 供人工核对，不自动拉黑线上线路。
@@ -19,21 +23,25 @@
 """
 
 import argparse
+import collections
 import html
 import json
-import os
 import re
 import subprocess
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
+from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = ROOT / "scripts"
 M3U_FILE = SCRIPTS / "source_cache.m3u"  # 用本地缓存作为检测源，避免重复联网
 BLACKLIST = SCRIPTS / "dead_urls.json"
+SPEED_FILE = SCRIPTS / "speed_scores.json"  # 线路首字节响应时间（秒），越小越快
 PERMANENT = SCRIPTS / "permanent.m3u"  # 永久保底线路（陕西频道），不参与测活/黑名单
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+FAIL = 999.0
+META_MARK = b"\n__META__"
 
 
 def collect_urls(src):
@@ -55,21 +63,91 @@ def collect_urls(src):
     return list(dict.fromkeys(urls)), ua_map
 
 
-def check(url, timeout, ua=None):
-    """返回 (url, ok, reason)。用 curl 探测（比 urllib 更少被网络策略拦截）。"""
+def curl_fetch(url, timeout, ua=None):
+    """取前 4096 字节，返回 (http_code, body_bytes, ttfb秒, 最终URL)；失败返回 None。"""
+    cmd = [
+        "curl", "-sS", "-L", "--max-redirs", "3", "-k",
+        "--max-time", str(timeout), "-r", "0-4095",
+        "-A", ua or UA,
+        "-w", "\n__META__%{http_code}__%{time_starttransfer}__%{url_effective}__END__",
+        url,
+    ]
     try:
-        proc = subprocess.run(
-            ["curl", "-sS", "-L", "--max-redirs", "3", "-o", os.devnull, "-w", "%{http_code}", "-k",
-             "--max-time", str(timeout), "-r", "0-511",
-             "-A", ua or UA, url],
-            capture_output=True, text=True, timeout=timeout + 4,
-        )
-        code = proc.stdout.strip()
-        if code in ("200", "206", "416"):  # 416=资源存在但不支持 Range
-            return url, True, f"HTTP {code}"
-        return url, False, f"HTTP {code or 'ERR'}"
-    except Exception as e:  # noqa: BLE001
-        return url, False, type(e).__name__
+        proc = subprocess.run(cmd, capture_output=True, timeout=timeout + 4)
+    except Exception:  # noqa: BLE001
+        return None
+    raw = proc.stdout
+    idx = raw.rfind(META_MARK)
+    if idx < 0:
+        return None
+    body = raw[:idx]
+    meta = raw[idx + len(META_MARK):].decode("utf-8", "replace")
+    m = re.match(r"(\d+)__([\d.]+)__(.*)__END__\s*$", meta, re.S)
+    if not m:
+        return None
+    try:
+        ttfb = float(m.group(2))
+    except ValueError:
+        ttfb = FAIL
+    return m.group(1), body, ttfb, m.group(3).strip()
+
+
+def is_html_error(body):
+    head = body[:300].lstrip().lower()
+    return head.startswith((b"<!doctype", b"<html", b"<head", b"<title", b"<script")) or b"<html" in head[:200]
+
+
+def first_playlist_url(body, base_url):
+    """返回 (下一个媒体URL, 是否主播放列表)。"""
+    lines = body.decode("utf-8", "replace").splitlines()
+    variant = any(line.strip().startswith("#EXT-X-STREAM-INF") for line in lines)
+    for line in lines:
+        s = line.strip()
+        if not s or s.startswith("#"):
+            continue
+        return urljoin(base_url, s), variant
+    return None, variant
+
+
+def check(url, timeout, ua=None):
+    """返回 (url, ok, reason, ttfb秒)。HLS 额外验证首个分片是否可下载。"""
+    res = curl_fetch(url, timeout, ua)
+    if not res:
+        return url, False, "ERR", FAIL
+    code, body, ttfb, final_url = res
+    if code not in ("200", "206", "416"):  # 416=资源存在但不支持 Range
+        return url, False, f"HTTP {code or 'ERR'}", FAIL
+    if is_html_error(body):
+        return url, False, "HTML error", FAIL
+    if code != "416" and not body.strip():
+        return url, False, "empty body", FAIL
+
+    is_hls = ".m3u8" in url.lower() or body.lstrip().startswith(b"#EXTM3U")
+    if not is_hls:
+        return url, True, f"HTTP {code} TTFB {ttfb:.3f}s", ttfb
+
+    # HLS：若为主播放列表，先向下解析到媒体播放列表，再实测第 1 个分片
+    cur_url, cur_body, seg = final_url, body, None
+    for _ in range(3):
+        seg, variant = first_playlist_url(cur_body, cur_url)
+        if not seg:
+            return url, False, "empty playlist", FAIL
+        if not variant:
+            break
+        sub = curl_fetch(seg, timeout, ua)
+        if not sub or sub[0] not in ("200", "206", "416") or is_html_error(sub[1]):
+            return url, False, f"variant HTTP {sub[0] if sub else 'ERR'}", FAIL
+        cur_url, cur_body = sub[3], sub[1]
+    seg = urljoin(cur_url, seg)
+    sres = curl_fetch(seg, timeout, ua)
+    if not sres:
+        return url, False, "segment ERR", FAIL
+    scode, sbody = sres[0], sres[1]
+    if scode not in ("200", "206", "416"):
+        return url, False, f"segment HTTP {scode}", FAIL
+    if scode != "416" and (not sbody or is_html_error(sbody)):
+        return url, False, "segment empty/HTML", FAIL
+    return url, True, f"HTTP {code} TTFB {ttfb:.3f}s segment OK", ttfb
 
 
 def main():
@@ -80,7 +158,7 @@ def main():
     ap.add_argument("--retries", type=int, default=1, help="检测轮数，只有每一轮都失败才计为失败，默认 1")
     ap.add_argument("--confirm", action="store_true", help="保守模式：自动放行恢复，首次失败只记候选")
     ap.add_argument("--auto-remove", action="store_true", help="配合 --confirm 使用：连续两周期失败才正式拉黑")
-    ap.add_argument("--dry-run", action="store_true", help="只输出统计，不写回 dead_urls.json")
+    ap.add_argument("--dry-run", action="store_true", help="只输出统计，不写回文件")
     args = ap.parse_args()
 
     src = SCRIPTS / "source_cache.m3u" if args.source == "cache" else ROOT / "site" / "live.m3u"
@@ -88,23 +166,29 @@ def main():
     perm = set(collect_urls(PERMANENT)[0]) if PERMANENT.exists() else set()
     if perm:
         urls = [u for u in urls if u not in perm]
-    print(f"[check] 待检测 {len(urls)} 条线路（源 {src.name}，跳过永久保底 {len(perm)} 条），并发 {args.workers}，超时 {args.timeout}s，重试 {args.retries} 轮", flush=True)
+    print(f"[check] 待检测 {len(urls)} 条线路（源 {src.name}，跳过永久保底 {len(perm)} 条），"
+          f"并发 {args.workers}，超时 {args.timeout}s，重试 {args.retries} 轮，HLS 首分片实测开启", flush=True)
 
+    speed_map = {}
     dead = set(urls)
     for rnd in range(1, args.retries + 1):
         todo = sorted(dead)
         dead = []
         done = 0
+        reasons = collections.Counter()
         with ThreadPoolExecutor(max_workers=args.workers) as ex:
             futures = {ex.submit(check, u, args.timeout, ua_map.get(u)): u for u in todo}
             for fut in as_completed(futures):
-                url, ok, reason = fut.result()
+                url, ok, reason, ttfb = fut.result()
                 done += 1
+                speed_map[url] = ttfb if ok else FAIL
                 if not ok:
                     dead.append(url)
+                    reasons[reason.split(" ")[0]] += 1
                 if done % 200 == 0:
                     print(f"[check] 第 {rnd} 轮 进度 {done}/{len(todo)}，仍失效 {len(dead)}", flush=True)
-        print(f"[check] 第 {rnd} 轮结束：剩余失效 {len(dead)} / {len(todo)}", flush=True)
+        print(f"[check] 第 {rnd} 轮结束：剩余失效 {len(dead)} / {len(todo)}；"
+              f"原因 {dict(reasons.most_common(6))}", flush=True)
         if not dead:
             break
 
@@ -155,7 +239,18 @@ def main():
                           " _candidates 为首次测活失败的待确认线路，连续两个周期均失败才正式拉黑；测活成功的立即移出 dead。")
     BLACKLIST.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    print(f"[check] 完成：失效 {len(dead)} / {len(urls)}，已写入 {BLACKLIST.name}", flush=True)
+    # 刷新测速分数（保留未参与测活的 permanent 历史记录）
+    scores = {}
+    if SPEED_FILE.exists():
+        try:
+            scores = json.loads(SPEED_FILE.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            pass
+    scores.update(speed_map)
+    SPEED_FILE.write_text(json.dumps(scores, ensure_ascii=False, indent=2), encoding="utf-8")
+    ok = sum(v < FAIL for v in speed_map.values())
+    print(f"[check] 完成：失效 {len(dead)} / {len(urls)}，测速可用 {ok} 条，"
+          f"已写入 {BLACKLIST.name} 与 {SPEED_FILE.name}", flush=True)
     print(f"[check] 下一步：运行 python scripts/build.py 重新生成订阅", flush=True)
 
 

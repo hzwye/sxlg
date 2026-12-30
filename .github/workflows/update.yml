@@ -70,9 +70,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/dead_urls.json
+          git add scripts/dead_urls.json scripts/speed_scores.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore: 定时全量测活更新 dead_urls.json [skip ci]"
+            git commit -m "chore: 定时全量测活更新失效名单与测速分数 [skip ci]"
             git push
           else
             echo "dead_urls.json 无变化"
