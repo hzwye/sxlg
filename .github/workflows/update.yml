@@ -6,10 +6,16 @@ on:
     - cron: '23 2 * * *'
     # 每周六 14:23（北京时间）= UTC 06:23；抓取公开清单更新补充源并构建部署
     - cron: '23 6 * * 6'
+    # 每天 04:23（北京时间）= UTC 20:23；全量测活，剔除失效、放行恢复
+    - cron: '23 20 * * *'
   workflow_dispatch:
     inputs:
       update_extra:
         description: '强制抓取公开清单更新补充源'
+        type: boolean
+        default: false
+      full_check:
+        description: '强制全量测活并更新 dead_urls.json'
         type: boolean
         default: false
   push:
@@ -54,6 +60,23 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: '3.11'
+
+      - name: 全量测活更新失效名单
+        if: github.event.schedule == '23 20 * * *' || inputs.full_check
+        run: python scripts/check_streams.py --confirm --retries 2 --workers 60 --timeout 10
+
+      - name: 提交测活更新
+        if: github.event.schedule == '23 20 * * *' || inputs.full_check
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/dead_urls.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 定时全量测活更新 dead_urls.json [skip ci]"
+            git push
+          else
+            echo "dead_urls.json 无变化"
+          fi
 
       - name: 生成订阅文件
         env:

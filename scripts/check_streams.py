@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""测活：检测 site/live.m3u 里的线路，把打不开的写入 dead_urls.json 黑名单。
+"""测活：检测 source_cache.m3u 里的线路，把打不开的写入 dead_urls.json 黑名单。
 
 用法：
-    python scripts/check_streams.py              # 测全部
-    python scripts/check_streams.py --workers 40 # 指定并发数
-    python scripts/check_streams.py --timeout 8  # 指定超时秒数
+    python scripts/check_streams.py                       # 测全部（直接判定，兼容旧用法）
+    python scripts/check_streams.py --confirm --retries 2 # 定时全测：连续两轮 + 连续两周期失败才拉黑
+    python scripts/check_streams.py --confirm --dry-run   # 只统计，不写文件
+    python scripts/check_streams.py --workers 60 --timeout 10
 
 说明：
   - 只发 Range 请求取前 512 字节，不下载完整流，省流量。
-  - 部分源有防盗链/仅内网可用，从本机测失败不代表真失效，可手动从黑名单删回。
+  - 部分源有防盗链/仅内网可用，从测活机失败不代表真失效，因此 --confirm 模式采用
+    两周期确认：首次失败只记入 _candidates，连续两个检测周期均失败才正式拉黑；
+    测活成功的线路立即从 dead 移出，使恢复的频道尽快回到订阅。
+  - _keep（救回白名单）、manual_dead（手动永久屏蔽）、permanent.m3u（保底线路）始终受保护。
   - 黑名单生成后，build.py 会自动跳过其中的线路。
 """
 
@@ -72,7 +76,9 @@ def main():
     ap.add_argument("--workers", type=int, default=40, help="并发数，默认 40")
     ap.add_argument("--timeout", type=int, default=8, help="单条超时秒数，默认 8")
     ap.add_argument("--source", default="cache", help="检测源：cache=source_cache.m3u，site=site/live.m3u")
-    ap.add_argument("--retries", type=int, default=1, help="失败重试轮数，连续失败才判失效，默认 1")
+    ap.add_argument("--retries", type=int, default=1, help="检测轮数，只有每一轮都失败才计为失败，默认 1")
+    ap.add_argument("--confirm", action="store_true", help="启用两周期确认，避免偶发失败误杀线上线路")
+    ap.add_argument("--dry-run", action="store_true", help="只输出统计，不写回 dead_urls.json")
     args = ap.parse_args()
 
     src = SCRIPTS / "source_cache.m3u" if args.source == "cache" else ROOT / "site" / "live.m3u"
@@ -100,18 +106,38 @@ def main():
         if not dead:
             break
 
-    # 读取旧配置：_keep 救回、manual_dead 用户手动永久屏蔽
+    # 读取旧配置：_keep 救回、manual_dead 用户手动永久屏蔽、_candidates 上周期待确认失效
     keep = set()
     manual_dead = set()
+    candidates = set()
+    old_dead = set()
     if BLACKLIST.exists():
         try:
             old = json.loads(BLACKLIST.read_text(encoding="utf-8"))
             keep = set(old.get("_keep", []))
             manual_dead = set(old.get("manual_dead", []))
+            candidates = set(old.get("_candidates", []))
+            old_dead = set(old.get("dead", []))
         except Exception:  # noqa: BLE001
             pass
-    # 测活结果 + 手动屏蔽，减去 _keep 救回的
-    dead = sorted((set(dead) | manual_dead) - keep - perm)
+
+    failed = set(dead) - keep - perm
+    if args.confirm:
+        # 连续两个周期都失败的候选，或本来就在 dead 且仍失败的，才正式拉黑
+        confirmed = ((failed & candidates) | (failed & old_dead) | manual_dead) - keep - perm
+        next_candidates = (failed - confirmed) & set(urls)
+        dead = sorted(confirmed)
+    else:
+        dead = sorted((failed | manual_dead) - keep - perm)
+        next_candidates = set()
+
+    recovered = len(old_dead - set(dead))
+    print(f"[check] 本轮失败 {len(failed)} / {len(urls)}；待确认候选 {len(next_candidates)}；"
+          f"正式失效 {len(dead)}（较上版 {len(dead) - len(old_dead):+d}，恢复 {recovered}）", flush=True)
+
+    if args.dry_run:
+        print("[check] dry-run 模式，未写回文件", flush=True)
+        return
 
     data = {
         "_说明": "测活失败的线路黑名单，build.py 自动跳过。误杀的移到 _keep 救回；手动要屏蔽的放进 manual_dead，测活不会冲掉。",
@@ -119,6 +145,9 @@ def main():
         "manual_dead": sorted(manual_dead),
         "dead": dead,
     }
+    if args.confirm:
+        data["_candidates"] = sorted(next_candidates)
+        data["_说明"] += " _candidates 为首次测活失败的待确认线路，连续两个周期均失败才正式拉黑；测活成功的立即移出 dead。"
     BLACKLIST.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(f"[check] 完成：失效 {len(dead)} / {len(urls)}，已写入 {BLACKLIST.name}", flush=True)
