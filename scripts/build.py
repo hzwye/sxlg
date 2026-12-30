@@ -413,6 +413,16 @@ def apply_group_rules(entries, rules):
     if hidden_names:
         entries = [e for e in entries if norm(e["name"]) not in hidden_names]
 
+    # 0.5) 按名单从隐藏组定向放行（归一化精确匹配，避免关键词误收）
+    rescue = rules.get("rescue_from_hidden") or {}
+    if rescue:
+        for src_group, targets in rescue.items():
+            for dst_group, wanted_names in targets.items():
+                wanted = {norm(x) for x in wanted_names}
+                for e in entries:
+                    if e["group"] == src_group and norm(e["name"]) in wanted:
+                        e["group"] = dst_group
+
     # 1) 按频道名关键词归类（跳过隐藏组）
     moves = rules.get("keyword_move") or []
     if moves:
