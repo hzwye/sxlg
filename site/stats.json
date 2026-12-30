@@ -1,21 +1,21 @@
 {
   "stats": {
-    "generated_at": "2026-12-26 23:34",
-    "source": "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY",
-    "streams": 1975,
-    "channels": 432,
+    "generated_at": "2026-12-30 21:41",
+    "source": "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY | https://cdn.jsdelivr.net/gh/mymsnn/DailyIPTV@main/outputs/tier_a.m3u | https://peterhchina.github.io/iptv/CNTV-V4.m3u",
+    "streams": 3113,
+    "channels": 1238,
     "groups": 12,
-    "logo_coverage": 75,
-    "permanent_streams": 1401
+    "logo_coverage": 47,
+    "permanent_streams": 1409
   },
   "groups": [
     [
       "央视频道",
-      612
+      660
     ],
     [
       "卫视频道",
-      519
+      538
     ],
     [
       "陕西频道",
@@ -23,35 +23,35 @@
     ],
     [
       "陕西IPTV专区",
-      303
+      284
     ],
     [
       "港澳台",
-      74
+      8
     ],
     [
       "4K/8K超高清",
-      45
+      39
     ],
     [
       "体育",
-      50
+      75
     ],
     [
       "少儿动漫",
-      35
+      46
     ],
     [
       "纪录科教",
-      34
+      41
     ],
     [
       "音乐戏曲",
-      4
+      994
     ],
     [
       "影视剧场",
-      61
+      190
     ],
     [
       "春晚专题",

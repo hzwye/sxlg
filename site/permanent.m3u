@@ -939,6 +939,8 @@ http://[2409:8087:7001:20:3::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3
 http://112.46.85.60:8009/hls/32/index.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001027/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视频道",湖南卫视
+http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001339/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225798/index.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
@@ -975,6 +977,10 @@ http://[2409:8087:7001:20:3::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3
 http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
 http://112.46.85.60:8009/hls/34/index.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
+http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001026/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="卫视频道",浙江卫视
+http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001345/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="卫视频道",江苏卫视
 http://112.46.85.60:8009/hls/33/index.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="卫视频道",江苏卫视
@@ -1051,6 +1057,8 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225797/1.m3u8
 http://[2409:8087:7001:20:3::6]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225797/index.m3u8
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://live.fanmingming.com/tv/东方卫视.png" group-title="卫视频道",东方卫视
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001028/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://live.fanmingming.com/tv/东方卫视.png" group-title="卫视频道",东方卫视
+http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001336/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://live.fanmingming.com/tv/广东卫视.png" group-title="卫视频道",广东卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001031/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://live.fanmingming.com/tv/广东卫视.png" group-title="卫视频道",广东卫视
@@ -1116,7 +1124,11 @@ http://[2409:8087:7001:20:2::2]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3
 #EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" group-title="卫视频道",北京卫视
 http://112.46.85.60:8009/hls/35/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" group-title="卫视频道",北京卫视
+http://112.46.85.60:8009/hls/69/index.m3u8
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" group-title="卫视频道",北京卫视
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001025/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" group-title="卫视频道",北京卫视
+http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001335/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://live.fanmingming.com/tv/山东卫视.png" group-title="卫视频道",山东卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226209/index.m3u8
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://live.fanmingming.com/tv/山东卫视.png" group-title="卫视频道",山东卫视
@@ -1459,6 +1471,8 @@ http://39.134.66.66/PLTV/88888888/224/3221225668/index.m3u8
 http://112.46.85.60:8009/hls/37/index.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.com/tv/深圳卫视.png" group-title="卫视频道",深圳卫视
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001029/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.com/tv/深圳卫视.png" group-title="卫视频道",深圳卫视
+http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001342/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001299/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
@@ -1491,6 +1505,8 @@ http://[2409:8087:7001:20:3::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3
 http://112.46.85.60:8009/hls/39/index.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001299/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="卫视频道",湖北卫视
+http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001347/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.com/tv/甘肃卫视.png" group-title="卫视频道",甘肃卫视
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225754/index.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.com/tv/甘肃卫视.png" group-title="卫视频道",甘肃卫视
@@ -1619,8 +1635,6 @@ http://39.134.65.106/PLTV/88888888/224/3221226056/1.m3u8
 http://112.46.85.60:8009/hls/38/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001030/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 tvg-name="BRTV" group-title="卫视频道",BRTV
-http://112.46.85.60:8009/hls/69/index.m3u8
 #EXTINF:-1 tvg-name="天津卫视-极清" tvg-logo="https://live.fanmingming.com/tv/天津卫视.png" group-title="卫视频道",天津卫视-极清
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001343/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="山东卫视-极清" tvg-logo="https://live.fanmingming.com/tv/山东卫视.png" group-title="卫视频道",山东卫视-极清
@@ -2397,54 +2411,6 @@ http://zteres.sn.chinamobile.com:6060/000000001000/5000000007000010003/1.m3u8?ch
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226355/index.m3u8
 #EXTINF:-1 tvg-name="吉林家家购物" group-title="陕西IPTV专区",吉林家家购物
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226354/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 01" group-title="陕西IPTV专区",咪咕直播 01
-http://39.134.24.24/PLTV/88888888/224/3221225767/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 02" group-title="陕西IPTV专区",咪咕直播 02
-http://39.134.24.24/PLTV/88888888/224/3221225769/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 03" group-title="陕西IPTV专区",咪咕直播 03
-http://39.134.24.24/PLTV/88888888/224/3221225771/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 04" group-title="陕西IPTV专区",咪咕直播 04
-http://39.134.24.24/PLTV/88888888/224/3221225773/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 05" group-title="陕西IPTV专区",咪咕直播 05
-http://39.134.24.24/PLTV/88888888/224/3221225775/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 06" group-title="陕西IPTV专区",咪咕直播 06
-http://39.134.24.24/PLTV/88888888/224/3221225777/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 07" group-title="陕西IPTV专区",咪咕直播 07
-http://39.134.24.24/PLTV/88888888/224/3221225779/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 08" group-title="陕西IPTV专区",咪咕直播 08
-http://39.134.24.24/PLTV/88888888/224/3221225781/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 09" group-title="陕西IPTV专区",咪咕直播 09
-http://39.134.24.24/PLTV/88888888/224/3221225785/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 10" group-title="陕西IPTV专区",咪咕直播 10
-http://39.134.24.24/PLTV/88888888/224/3221225787/index.m3u8
-#EXTINF:-1 tvg-name="咪咕直播 11" group-title="陕西IPTV专区",咪咕直播 11
-http://39.134.24.24/PLTV/88888888/224/3221225789/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 01" group-title="陕西IPTV专区",咪咕视频 01
-http://39.134.24.24/PLTV/88888888/224/3221225539/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 02" group-title="陕西IPTV专区",咪咕视频 02
-http://39.134.24.24/PLTV/88888888/224/3221225543/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 03" group-title="陕西IPTV专区",咪咕视频 03
-http://39.134.24.24/PLTV/88888888/224/3221225545/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 04" group-title="陕西IPTV专区",咪咕视频 04
-http://39.134.24.24/PLTV/88888888/224/3221225547/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 05" group-title="陕西IPTV专区",咪咕视频 05
-http://39.134.24.24/PLTV/88888888/224/3221225549/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 06" group-title="陕西IPTV专区",咪咕视频 06
-http://39.134.24.24/PLTV/88888888/224/3221225589/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 07" group-title="陕西IPTV专区",咪咕视频 07
-http://39.134.24.24/PLTV/88888888/224/3221225591/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 08" group-title="陕西IPTV专区",咪咕视频 08
-http://39.134.24.24/PLTV/88888888/224/3221225593/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 09" group-title="陕西IPTV专区",咪咕视频 09
-http://39.134.24.24/PLTV/88888888/224/3221225595/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 10" group-title="陕西IPTV专区",咪咕视频 10
-http://39.134.24.24/PLTV/88888888/224/3221225597/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 11" group-title="陕西IPTV专区",咪咕视频 11
-http://39.134.24.24/PLTV/88888888/224/3221225599/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 12" group-title="陕西IPTV专区",咪咕视频 12
-http://39.134.24.24/PLTV/88888888/224/3221225601/index.m3u8
-#EXTINF:-1 tvg-name="咪咕视频 13" group-title="陕西IPTV专区",咪咕视频 13
-http://39.134.66.66/PLTV/88888888/224/3221225613/index.m3u8
 #EXTINF:-1 tvg-name="哒啵电竞" tvg-logo="https://live.fanmingming.com/tv/哒啵电竞.png" group-title="陕西IPTV专区",哒啵电竞
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226951/index.m3u8
 #EXTINF:-1 tvg-name="哒啵电竞" tvg-logo="https://live.fanmingming.com/tv/哒啵电竞.png" group-title="陕西IPTV专区",哒啵电竞
@@ -2581,6 +2547,8 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226343/index.m3u8
 http://39.134.24.24/PLTV/88888888/224/3221226013/index.m3u8
 #EXTINF:-1 tvg-name="IPTV8+" tvg-logo="https://live.fanmingming.com/tv/IPTV8+.png" group-title="陕西IPTV专区",IPTV8+
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226344/index.m3u8
+#EXTINF:-1 tvg-name="弈坛春秋" tvg-logo="https://live.fanmingming.com/tv/弈坛春秋.png" group-title="陕西IPTV专区",弈坛春秋
+http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001322/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.com/tv/凤凰中文.png" group-title="港澳台",凤凰中文
 http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226547/index.m3u8
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.com/tv/凤凰中文.png" group-title="港澳台",凤凰中文
@@ -2677,6 +2645,54 @@ http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226347/index.m3u8
 http://zteres.sn.chinamobile.com:6060/000000001000/2000000002000000068/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000068&livemode=1&stbId=3
 #EXTINF:-1 tvg-name="魅力足球" tvg-logo="https://live.fanmingming.com/tv/魅力足球.png" group-title="体育",魅力足球
 http://zteres.sn.chinamobile.com:6060/000000001000/5000000011000031207/1.m3u8?channel-id=bestzb&Contentid=5000000011000031207&livemode=1&stbId=3
+#EXTINF:-1 tvg-name="咪咕直播 01" group-title="体育",咪咕直播 01
+http://39.134.24.24/PLTV/88888888/224/3221225767/index.m3u8
+#EXTINF:-1 tvg-name="咪咕直播 02" group-title="体育",咪咕直播 02
+http://39.134.24.24/PLTV/88888888/224/3221225769/index.m3u8
+#EXTINF:-1 tvg-name="咪咕直播 03" group-title="体育",咪咕直播 03
+http://39.134.24.24/PLTV/88888888/224/3221225771/index.m3u8
+#EXTINF:-1 tvg-name="咪咕直播 04" group-title="体育",咪咕直播 04
+http://39.134.24.24/PLTV/88888888/224/3221225773/index.m3u8
+#EXTINF:-1 tvg-name="咪咕直播 05" group-title="体育",咪咕直播 05
+http://39.134.24.24/PLTV/88888888/224/3221225775/index.m3u8
+#EXTINF:-1 tvg-name="咪咕直播 06" group-title="体育",咪咕直播 06
+http://39.134.24.24/PLTV/88888888/224/3221225777/index.m3u8
+#EXTINF:-1 tvg-name="咪咕直播 07" group-title="体育",咪咕直播 07
+http://39.134.24.24/PLTV/88888888/224/3221225779/index.m3u8
+#EXTINF:-1 tvg-name="咪咕直播 08" group-title="体育",咪咕直播 08
+http://39.134.24.24/PLTV/88888888/224/3221225781/index.m3u8
+#EXTINF:-1 tvg-name="咪咕直播 09" group-title="体育",咪咕直播 09
+http://39.134.24.24/PLTV/88888888/224/3221225785/index.m3u8
+#EXTINF:-1 tvg-name="咪咕直播 10" group-title="体育",咪咕直播 10
+http://39.134.24.24/PLTV/88888888/224/3221225787/index.m3u8
+#EXTINF:-1 tvg-name="咪咕直播 11" group-title="体育",咪咕直播 11
+http://39.134.24.24/PLTV/88888888/224/3221225789/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 01" group-title="体育",咪咕视频 01
+http://39.134.24.24/PLTV/88888888/224/3221225539/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 02" group-title="体育",咪咕视频 02
+http://39.134.24.24/PLTV/88888888/224/3221225543/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 03" group-title="体育",咪咕视频 03
+http://39.134.24.24/PLTV/88888888/224/3221225545/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 04" group-title="体育",咪咕视频 04
+http://39.134.24.24/PLTV/88888888/224/3221225547/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 05" group-title="体育",咪咕视频 05
+http://39.134.24.24/PLTV/88888888/224/3221225549/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 06" group-title="体育",咪咕视频 06
+http://39.134.24.24/PLTV/88888888/224/3221225589/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 07" group-title="体育",咪咕视频 07
+http://39.134.24.24/PLTV/88888888/224/3221225591/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 08" group-title="体育",咪咕视频 08
+http://39.134.24.24/PLTV/88888888/224/3221225593/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 09" group-title="体育",咪咕视频 09
+http://39.134.24.24/PLTV/88888888/224/3221225595/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 10" group-title="体育",咪咕视频 10
+http://39.134.24.24/PLTV/88888888/224/3221225597/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 11" group-title="体育",咪咕视频 11
+http://39.134.24.24/PLTV/88888888/224/3221225599/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 12" group-title="体育",咪咕视频 12
+http://39.134.24.24/PLTV/88888888/224/3221225601/index.m3u8
+#EXTINF:-1 tvg-name="咪咕视频 13" group-title="体育",咪咕视频 13
+http://39.134.66.66/PLTV/88888888/224/3221225613/index.m3u8
 #EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://live.fanmingming.com/tv/哈哈炫动.png" group-title="少儿动漫",哈哈炫动
 http://39.134.24.24/PLTV/88888888/224/3221225867/index.m3u8
 #EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://live.fanmingming.com/tv/哈哈炫动.png" group-title="少儿动漫",哈哈炫动
