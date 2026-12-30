@@ -479,6 +479,10 @@ def apply_group_rules(entries, rules):
                 if any(p.search(e["url"]) for p in patterns):
                     e["group"] = to
 
+    # 4.6) 再次清理隐藏组（含 4.5 定向迁入隐藏组的条目）
+    if hide:
+        entries = [e for e in entries if e["group"] not in hide]
+
     # 5) 用配置里的 order 覆盖排序顺序
     if rules.get("order"):
         GROUP_ORDER = list(rules["order"])
