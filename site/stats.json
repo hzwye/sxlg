@@ -1,9 +1,9 @@
 {
   "stats": {
-    "generated_at": "2026-12-30 22:05",
+    "generated_at": "2026-12-30 22:14",
     "source": "https://sxdlg.app.workbuddy.host/live.m3u?sharecode=DH573EX7MY | https://cdn.jsdelivr.net/gh/mymsnn/DailyIPTV@main/outputs/tier_a.m3u | https://peterhchina.github.io/iptv/CNTV-V4.m3u",
-    "streams": 3113,
-    "channels": 1238,
+    "streams": 3111,
+    "channels": 1452,
     "groups": 12,
     "logo_coverage": 47,
     "permanent_streams": 1409
@@ -51,7 +51,7 @@
     ],
     [
       "影视剧场",
-      190
+      188
     ],
     [
       "春晚专题",

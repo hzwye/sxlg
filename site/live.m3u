@@ -5802,9 +5802,9 @@ http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8
 #EXTINF:-1 tvg-name="浙江教科影视" tvg-logo="https://live.fanmingming.com/tv/浙江教科影视.png" group-title="影视剧场",浙江教科影视
 https://ali-xwl.cztv.com/live/channel04720Pnew.m3u8
 #EXTINF:-1 tvg-name="浙江教科影视" tvg-logo="https://live.fanmingming.com/tv/浙江教科影视.png" group-title="影视剧场",浙江教科影视
-https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江教科影视" tvg-logo="https://live.fanmingming.com/tv/浙江教科影视.png" group-title="影视剧场",浙江教科影视
 http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江教科影视" tvg-logo="https://live.fanmingming.com/tv/浙江教科影视.png" group-title="影视剧场",浙江教科影视
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 tvg-name="电影_洪金宝" group-title="影视剧场",电影_洪金宝
 https://live.metshop.top/huya/11279251
 #EXTINF:-1 tvg-name="电影_洪金宝" group-title="影视剧场" http-user-agent="okhttp/3.15",电影_洪金宝
@@ -6091,10 +6091,6 @@ http://live.metshop.top/huya/29465862
 https://live.metshop.top/huya/29580970
 #EXTINF:-1 tvg-name="雪豹" group-title="影视剧场",雪豹
 http://live.metshop.top/huya/29580970
-#EXTINF:-1 tvg-name="韩国电影1" group-title="影视剧场",韩国电影1
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
-#EXTINF:-1 tvg-name="韩国电影2" group-title="影视剧场",韩国电影2
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
 #EXTINF:-1 tvg-name="鬼吹灯之精绝古城" group-title="影视剧场",鬼吹灯之精绝古城
 https://live.metshop.top/huya/11352871
 #EXTINF:-1 tvg-name="鬼吹灯之龙岭迷窟" group-title="影视剧场",鬼吹灯之龙岭迷窟
