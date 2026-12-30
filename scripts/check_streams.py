@@ -10,9 +10,10 @@
 
 说明：
   - 只发 Range 请求取前 512 字节，不下载完整流，省流量。
-  - 部分源有防盗链/仅内网可用，从测活机失败不代表真失效，因此 --confirm 模式采用
-    两周期确认：首次失败只记入 _candidates，连续两个检测周期均失败才正式拉黑；
-    测活成功的线路立即从 dead 移出，使恢复的频道尽快回到订阅。
+  - 部分源有防盗链/仅内网可用，从测活机失败不代表真失效，因此 --confirm 模式默认
+    只放行恢复、不自动剔除：测活成功的线路立即从 dead 移出，使恢复的频道尽快回到订阅；
+    首次失败的线路只记入 _candidates 供人工核对，不自动拉黑线上线路。
+    如需自动剔除，可额外传 --auto-remove（连续两个周期均失败才正式拉黑）。
   - _keep（救回白名单）、manual_dead（手动永久屏蔽）、permanent.m3u（保底线路）始终受保护。
   - 黑名单生成后，build.py 会自动跳过其中的线路。
 """
@@ -58,7 +59,7 @@ def check(url, timeout, ua=None):
     """返回 (url, ok, reason)。用 curl 探测（比 urllib 更少被网络策略拦截）。"""
     try:
         proc = subprocess.run(
-            ["curl", "-sS", "-o", os.devnull, "-w", "%{http_code}", "-k",
+            ["curl", "-sS", "-L", "--max-redirs", "3", "-o", os.devnull, "-w", "%{http_code}", "-k",
              "--max-time", str(timeout), "-r", "0-511",
              "-A", ua or UA, url],
             capture_output=True, text=True, timeout=timeout + 4,
@@ -77,7 +78,8 @@ def main():
     ap.add_argument("--timeout", type=int, default=8, help="单条超时秒数，默认 8")
     ap.add_argument("--source", default="cache", help="检测源：cache=source_cache.m3u，site=site/live.m3u")
     ap.add_argument("--retries", type=int, default=1, help="检测轮数，只有每一轮都失败才计为失败，默认 1")
-    ap.add_argument("--confirm", action="store_true", help="启用两周期确认，避免偶发失败误杀线上线路")
+    ap.add_argument("--confirm", action="store_true", help="保守模式：自动放行恢复，首次失败只记候选")
+    ap.add_argument("--auto-remove", action="store_true", help="配合 --confirm 使用：连续两周期失败才正式拉黑")
     ap.add_argument("--dry-run", action="store_true", help="只输出统计，不写回 dead_urls.json")
     args = ap.parse_args()
 
@@ -123,8 +125,9 @@ def main():
 
     failed = set(dead) - keep - perm
     if args.confirm:
-        # 连续两个周期都失败的候选，或本来就在 dead 且仍失败的，才正式拉黑
-        confirmed = ((failed & candidates) | (failed & old_dead) | manual_dead) - keep - perm
+        # 默认只放行恢复、不自动拉黑新增失败；--auto-remove 才启用两周期确认剔除
+        base = (failed & candidates) if args.auto_remove else set()
+        confirmed = ((failed & old_dead) | base | manual_dead) - keep - perm
         next_candidates = (failed - confirmed) & set(urls)
         dead = sorted(confirmed)
     else:
@@ -147,7 +150,9 @@ def main():
     }
     if args.confirm:
         data["_candidates"] = sorted(next_candidates)
-        data["_说明"] += " _candidates 为首次测活失败的待确认线路，连续两个周期均失败才正式拉黑；测活成功的立即移出 dead。"
+        data["_说明"] += (" _candidates 为测活失败的待人工核对线路，不自动拉黑；测活成功的立即移出 dead。"
+                          if not args.auto_remove else
+                          " _candidates 为首次测活失败的待确认线路，连续两个周期均失败才正式拉黑；测活成功的立即移出 dead。")
     BLACKLIST.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(f"[check] 完成：失效 {len(dead)} / {len(urls)}，已写入 {BLACKLIST.name}", flush=True)
