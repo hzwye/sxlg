@@ -955,7 +955,11 @@ def main():
             return 2  # 组播转发类，依赖特定网络/中转机
         if ".m3u8" in path or ".flv" in path or "live.php" in path:
             return 1  # 普通公网 HLS
-        return 2
+        try:
+            ipaddress.ip_address(host)
+            return 2  # 裸 IP 小机房源，跨网络可用性差
+        except ValueError:
+            return 1  # 域名型公网中转/直播源
 
     def lite_rank(idx_e):
         idx, e = idx_e

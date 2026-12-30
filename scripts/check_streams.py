@@ -163,6 +163,21 @@ def main():
 
     src = SCRIPTS / "source_cache.m3u" if args.source == "cache" else ROOT / "site" / "live.m3u"
     urls, ua_map = collect_urls(src)
+    # 补充源同样参与测活与测速（首次失败只进候选，连续两周期失败才拉黑）
+    extra_file = SCRIPTS / "extra_sources.m3u"
+    if args.source == "cache" and extra_file.exists():
+        extra_urls, extra_ua = collect_urls(extra_file)
+        seen = set(urls)
+        added = 0
+        for u in extra_urls:
+            if u not in seen:
+                seen.add(u)
+                urls.append(u)
+                added += 1
+        for u, v in extra_ua.items():
+            if u not in ua_map:
+                ua_map[u] = v
+        print(f"[check] 并入补充源 {added} 条线路（{extra_file.name}）", flush=True)
     perm = set(collect_urls(PERMANENT)[0]) if PERMANENT.exists() else set()
     if perm:
         urls = [u for u in urls if u not in perm]
