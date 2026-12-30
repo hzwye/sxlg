@@ -791,10 +791,7 @@ ol li{{margin:7px 0}}
     <div class="link"><code id="u9">live.txt</code><button onclick="copy('u9')">复制完整版 TXT</button></div>
     <div class="link"><code id="u10">lite.txt</code><button onclick="copy('u10')">复制精简版 TXT</button></div>
     <div class="link"><code id="u11">permanent.txt</code><button onclick="copy('u11')">复制保底版 TXT</button></div>
-    <div class="link"><code id="u5">播放测试报告</code><button onclick="location.href='playtest.html'">打开报告</button></div>
-    <div class="link"><code id="u6">项目完整总结</code><button onclick="location.href='summary.html'">查看总结</button></div>
     <div class="link"><code id="u7">my-iptv.zip 项目打包</code><button onclick="location.href='my-iptv.zip'">下载打包</button></div>
-    <div class="link"><code id="u8">README.md 使用说明</code><button onclick="location.href='README.md'">打开说明</button></div>
     <div class="link"><code id="u3">{EPG_URL}</code><button onclick="copy('u3')">复制 EPG</button></div>
   </div>
 
