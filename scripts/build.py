@@ -616,6 +616,19 @@ def load_dead_urls():
         return set()
 
 
+def load_playable_urls():
+    """读取测活验证可播的线路集合（由 check_streams.py 写入 dead_urls.json 的 _playable；HLS 含首分片实测）。"""
+    if not DEAD_FILE.exists():
+        return set()
+    try:
+        data = json.loads(DEAD_FILE.read_text(encoding="utf-8"))
+        if isinstance(data, dict):
+            return {u for u in data.get("_playable", []) if isinstance(u, str)}
+    except Exception as exc:  # noqa: BLE001
+        log(f"可播线路清单读取失败，忽略：{exc}")
+    return set()
+
+
 def is_garbled(name, display, keep):
     """判断是否屏蔽：显示名无中文且不在白名单的英文/外语/乱码频道。"""
     if re.search(r"[\u4e00-\u9fff]", display):  # 显示名含中文 → 保留
@@ -918,20 +931,30 @@ def main():
             prev["ua"] = e["ua"]
     unique = list(by_key.values())
 
-    # 排序：分组顺序 → 置顶清单 → 自然排序（数字按数值）→ 同频道内按测速由快到慢
+    # 排序：分组顺序 → 置顶清单 → 自然排序（数字按数值）→ 同频道内可播优先、再由快到慢
     pin_map = load_channel_order()
     seq_map = load_channel_sequence()
     speeds = load_speed_scores()
+    playable = load_playable_urls()
 
-    # 完整版：同频道的多条线路按首字节响应时间升序，最快的排第 1 个
+    # 完整版：同频道先按视频可播验证分级，再按首字节响应时间升序，最快且确认可播的排第 1 个
     order = {name: i for i, name in enumerate(dict.fromkeys(e["name"] for e in unique))}
+    def playable_rank(url):
+        s = speeds.get(url)
+        if url in playable:
+            return 0  # 本轮测活验证可播（HLS 含首分片实测）
+        if s is None:
+            return 2  # 未测速，状态未知
+        return 1 if s < 999.0 else 3  # 仅首字节测速/历史记录，或明确测活失败
+
     def full_sort_key(e):
         is_shaanxi = e["group"] == "陕西频道"
         sort_name = cn_digit_normalize(e["name"]) if is_shaanxi else e["name"]
         return (group_rank(e["group"]), pin_map.get(e["name"], len(pin_map)),
                 seq_map.get(e["group"], {}).get(e["name"], 10**6),
                 shaanxi_tier(e["name"]) if is_shaanxi else 0,
-                natural_key(sort_name), speeds.get(e["url"], 999.0), order[e["name"]])
+                natural_key(sort_name), playable_rank(e["url"]),
+                speeds.get(e["url"], 999.0), order[e["name"]])
 
     full = sorted(unique, key=full_sort_key)
 

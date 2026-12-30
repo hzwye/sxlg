@@ -185,6 +185,7 @@ def main():
           f"并发 {args.workers}，超时 {args.timeout}s，重试 {args.retries} 轮，HLS 首分片实测开启", flush=True)
 
     speed_map = {}
+    playable_urls = set()
     dead = set(urls)
     for rnd in range(1, args.retries + 1):
         todo = sorted(dead)
@@ -197,7 +198,10 @@ def main():
                 url, ok, reason, ttfb = fut.result()
                 done += 1
                 speed_map[url] = ttfb if ok else FAIL
-                if not ok:
+                if ok:
+                    playable_urls.add(url)
+                else:
+                    playable_urls.discard(url)
                     dead.append(url)
                     reasons[reason.split(" ")[0]] += 1
                 if done % 200 == 0:
@@ -242,10 +246,11 @@ def main():
         return
 
     data = {
-        "_说明": "测活失败的线路黑名单，build.py 自动跳过。误杀的移到 _keep 救回；手动要屏蔽的放进 manual_dead，测活不会冲掉。",
+        "_说明": "测活失败的线路黑名单，build.py 自动跳过。误杀的移到 _keep 救回；手动要屏蔽的放进 manual_dead，测活不会冲掉。_playable 为本轮测活验证可播的线路（HLS 含首分片实测），build.py 完整版排序时优先置前。",
         "_keep": sorted(keep),
         "manual_dead": sorted(manual_dead),
         "dead": dead,
+        "_playable": sorted(playable_urls),
     }
     if args.confirm:
         data["_candidates"] = sorted(next_candidates)
