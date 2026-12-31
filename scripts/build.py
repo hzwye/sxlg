@@ -712,6 +712,25 @@ def res_height(url, res_map):
     return 0
 
 
+def res_penalty(url, res_map):
+    """分辨率折算成速度加权（秒）：速度优先，只在速度接近时让高分辨率胜出。
+    4K 0.00 / 1080p 0.10 / 720p 0.25 / 480p 0.45 / 更低 0.60 / 未知 0.30。
+    即 1080p 最多抵消约 0.15 秒的速度差，4K 相对标清最多约 0.60 秒。
+    """
+    h = res_height(url, res_map)
+    if h >= 2160:
+        return 0.00
+    if h >= 1080:
+        return 0.10
+    if h >= 720:
+        return 0.25
+    if h >= 480:
+        return 0.45
+    if h > 0:
+        return 0.60
+    return 0.30  # 未采集到分辨率时不强压，避免系统性埋没潜在高清线路
+
+
 def load_speed_scores():
     """读取线路综合测速分数 {url: 分数}，兼容旧版纯 TTFB 数值与新版 {ttfb,bps,score}；越小越快，无记录视为 999。"""
     if not SPEED_FILE.exists():
@@ -878,7 +897,7 @@ ol li{{margin:7px 0}}
     <ol>
       <li>复制上面的订阅地址，粘贴到播放器：m3u 用于 VLC、PotPlayer、IPTV Pro、Tivimate；txt（#genre# 格式）用于 TVBox、FongMi、APTV 等。</li>
       <li>同时填入 EPG 地址即可显示节目单；台标已写入 m3u，无需额外配置；需要 User-Agent 的线路已在 m3u 的 http-user-agent 属性与 txt 的 |User-Agent= 中保留。</li>
-      <li>完整版每个频道的线路按「测活通过 → 永久保底 → 失活/未知」三档排列，档内优先高分辨率（ffmpeg 实测 / HLS 主播放列表 / URL 标识），同分辨率按测速从快到慢；精简版每频道保留 2 条：第 1 条为测活通过中最高分辨率且最快的线路（优先公网），第 2 条为永久保底中最高分辨率且最快的线路，缺失时按顺序补齐；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
+      <li>完整版每个频道的线路按「测活通过 → 永久保底 → 失活/未知」三档排列，档内以测速从快到慢为主，分辨率（ffmpeg 实测 / HLS 主播放列表 / URL 标识）仅作为速度接近时的加权，优先高清；精简版每频道保留 2 条：第 1 条为测活通过中最优的线路（优先公网），第 2 条为永久保底中最优的线路，缺失时按顺序补齐；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
       <li>订阅链接是静态文件，源站更新后由定时任务自动重新生成。</li>
     </ol>
   </div>
@@ -987,7 +1006,7 @@ def main():
     speeds = load_speed_scores()
     playable = load_playable_urls()
 
-    # 完整版：同频道内严格按三档排列，档内高分辨率优先、再按综合分从快到慢
+    # 完整版：同频道内严格按三档排列，档内以综合测速分为主、分辨率作为加权（速度接近时高清优先）
     #   1) 测活通过（_playable，HLS 首分片+第二分片+媒体合法性校验）
     #   2) 永久保底（陕西 IPTV / 同 IP 段域名）
     #   3) 其余（测活未通过 / 降权 / 未测速）
@@ -1001,6 +1020,10 @@ def main():
             return 1  # 永久保底
         return 2      # 失活 / 降权 / 未知
 
+    def line_rank(url):
+        """测速分 + 分辨率加权：速度优先，只在接近速度时挑高分辨率。"""
+        return speeds.get(url, 999.0) + res_penalty(url, resolutions)
+
     def full_sort_key(e):
         is_shaanxi = e["group"] == "陕西频道"
         sort_name = cn_digit_normalize(e["name"]) if is_shaanxi else e["name"]
@@ -1008,13 +1031,13 @@ def main():
                 seq_map.get(e["group"], {}).get(e["name"], 10**6),
                 shaanxi_tier(e["name"]) if is_shaanxi else 0,
                 natural_key(sort_name), line_tier(e["url"]),
-                -res_height(e["url"], resolutions),
-                speeds.get(e["url"], 999.0), order[e["name"]])
+                line_rank(e["url"]), speeds.get(e["url"], 999.0),
+                -res_height(e["url"], resolutions), order[e["name"]])
 
     full = sorted(unique, key=full_sort_key)
 
-    # 精简版：每频道 2 条线路 = 测活通过中最高分辨率/最快第 1 条（优先公网）+ 永久保底最高分辨率/最快 1 条，
-    # 某一侧缺失时按完整版顺序补齐到最多 2 条（full 已按分辨率与速度排好，下列选择自动沿用）
+    # 精简版：每频道 2 条线路 = 测活通过中最优第 1 条（优先公网）+ 永久保底最优 1 条，
+    # 某一侧缺失时按完整版顺序补齐到最多 2 条（full 已按速度与分辨率加权排好，下列选择自动沿用）
     by_name_full = defaultdict(list)
     for e in full:
         by_name_full[e["name"]].append(e)
