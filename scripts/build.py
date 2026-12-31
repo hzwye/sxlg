@@ -668,6 +668,50 @@ def load_channel_sequence():
         return {}
 
 
+def load_resolutions():
+    """读取线路分辨率表 {url: 视频高度}，由 resolution_scan.py 采集；无记录视为 0。"""
+    res_file = SCRIPTS / "resolutions.json"
+    if not res_file.exists():
+        return {}
+    try:
+        data = json.loads(res_file.read_text(encoding="utf-8"))
+        items = data.get("urls", data) if isinstance(data, dict) else {}
+        out = {}
+        for u, v in items.items():
+            h = v.get("h") if isinstance(v, dict) else v
+            if isinstance(h, (int, float)) and 180 <= h <= 4320:
+                out[u] = int(h)
+        return out
+    except Exception as exc:  # noqa: BLE001
+        log(f"分辨率表读取失败，忽略：{exc}")
+        return {}
+
+
+URL_RES_TAGS = [
+    (re.compile(r"(?<![a-z0-9])(?:4k|2160p|uhd)(?![a-z0-9])", re.I), 2160),
+    (re.compile(r"(?<![a-z0-9])(?:1080p|1080i|fhd)(?![a-z0-9])", re.I), 1080),
+    (re.compile(r"(?<![a-z0-9])(?:720p|720i)(?![a-z0-9])", re.I), 720),
+    (re.compile(r"(?<![a-z0-9])hd(?![a-z0-9])", re.I), 720),
+    (re.compile(r"(?<![a-z0-9])sd(?![a-z0-9])", re.I), 480),
+]
+URL_WH_RE = re.compile(r"(?<![0-9])(\d{3,4})\s*[x*X×]\s*(\d{3,4})(?![0-9])")
+
+
+def res_height(url, res_map):
+    """线路高度：优先实测分辨率表，其次 URL 中的分辨率标识，未知返回 0。"""
+    h = res_map.get(url)
+    if h:
+        return h
+    for m in URL_WH_RE.finditer(url):
+        w, hh = int(m.group(1)), int(m.group(2))
+        if 320 <= w <= 7680 and 180 <= hh <= 4320 and w >= hh:
+            return hh
+    for pat, hh in URL_RES_TAGS:
+        if pat.search(url):
+            return hh
+    return 0
+
+
 def load_speed_scores():
     """读取线路综合测速分数 {url: 分数}，兼容旧版纯 TTFB 数值与新版 {ttfb,bps,score}；越小越快，无记录视为 999。"""
     if not SPEED_FILE.exists():
@@ -834,7 +878,7 @@ ol li{{margin:7px 0}}
     <ol>
       <li>复制上面的订阅地址，粘贴到播放器：m3u 用于 VLC、PotPlayer、IPTV Pro、Tivimate；txt（#genre# 格式）用于 TVBox、FongMi、APTV 等。</li>
       <li>同时填入 EPG 地址即可显示节目单；台标已写入 m3u，无需额外配置；需要 User-Agent 的线路已在 m3u 的 http-user-agent 属性与 txt 的 |User-Agent= 中保留。</li>
-      <li>完整版每个频道的线路按「测活通过（从快到慢）→ 永久保底 → 失活/未知」三档排列；精简版每频道保留 2 条：第 1 条为测活通过中最快的线路（优先公网），第 2 条为永久保底线路，缺失时按顺序补齐；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
+      <li>完整版每个频道的线路按「测活通过 → 永久保底 → 失活/未知」三档排列，档内优先高分辨率（ffmpeg 实测 / HLS 主播放列表 / URL 标识），同分辨率按测速从快到慢；精简版每频道保留 2 条：第 1 条为测活通过中最高分辨率且最快的线路（优先公网），第 2 条为永久保底中最高分辨率且最快的线路，缺失时按顺序补齐；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
       <li>订阅链接是静态文件，源站更新后由定时任务自动重新生成。</li>
     </ol>
   </div>
@@ -943,15 +987,16 @@ def main():
     speeds = load_speed_scores()
     playable = load_playable_urls()
 
-    # 完整版：同频道内严格按三档排列
-    #   1) 测活通过（_playable，HLS 首分片+第二分片+媒体合法性校验）→ 按综合分从快到慢
+    # 完整版：同频道内严格按三档排列，档内高分辨率优先、再按综合分从快到慢
+    #   1) 测活通过（_playable，HLS 首分片+第二分片+媒体合法性校验）
     #   2) 永久保底（陕西 IPTV / 同 IP 段域名）
-    #   3) 其余（测活未通过 / 降权 / 未测速，按综合分升序兜底）
+    #   3) 其余（测活未通过 / 降权 / 未测速）
     order = {name: i for i, name in enumerate(dict.fromkeys(e["name"] for e in unique))}
+    resolutions = load_resolutions()
 
     def line_tier(url):
         if url in playable:
-            return 0  # 测活通过：从快到慢
+            return 0  # 测活通过
         if url in perm_urls:
             return 1  # 永久保底
         return 2      # 失活 / 降权 / 未知
@@ -963,12 +1008,13 @@ def main():
                 seq_map.get(e["group"], {}).get(e["name"], 10**6),
                 shaanxi_tier(e["name"]) if is_shaanxi else 0,
                 natural_key(sort_name), line_tier(e["url"]),
+                -res_height(e["url"], resolutions),
                 speeds.get(e["url"], 999.0), order[e["name"]])
 
     full = sorted(unique, key=full_sort_key)
 
-    # 精简版：每频道 2 条线路 = 测活最快第 1 条（优先公网）+ 永久保底 1 条，
-    # 某一侧缺失时按完整版顺序补齐到最多 2 条
+    # 精简版：每频道 2 条线路 = 测活通过中最高分辨率/最快第 1 条（优先公网）+ 永久保底最高分辨率/最快 1 条，
+    # 某一侧缺失时按完整版顺序补齐到最多 2 条（full 已按分辨率与速度排好，下列选择自动沿用）
     by_name_full = defaultdict(list)
     for e in full:
         by_name_full[e["name"]].append(e)
