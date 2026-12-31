@@ -834,7 +834,7 @@ ol li{{margin:7px 0}}
     <ol>
       <li>复制上面的订阅地址，粘贴到播放器：m3u 用于 VLC、PotPlayer、IPTV Pro、Tivimate；txt（#genre# 格式）用于 TVBox、FongMi、APTV 等。</li>
       <li>同时填入 EPG 地址即可显示节目单；台标已写入 m3u，无需额外配置；需要 User-Agent 的线路已在 m3u 的 http-user-agent 属性与 txt 的 |User-Agent= 中保留。</li>
-      <li>完整版保留每个频道的多条备选线路；精简版每频道保留 1 条保底线路（陕西 IPTV 及同 IP 段）+ 1 条公网线路，两侧均按完整版排序（可播优先、测速快优先）择优，缺失时由另一侧补齐；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
+      <li>完整版每个频道的线路按「测活通过（从快到慢）→ 永久保底 → 失活/未知」三档排列；精简版每频道保留 2 条：第 1 条为测活通过中最快的线路（优先公网），第 2 条为永久保底线路，缺失时按顺序补齐；保底版只包含陕西 IPTV 及同 IP 段的永久保留线路。</li>
       <li>订阅链接是静态文件，源站更新后由定时任务自动重新生成。</li>
     </ol>
   </div>
@@ -943,15 +943,18 @@ def main():
     speeds = load_speed_scores()
     playable = load_playable_urls()
 
-    # 完整版：同频道先按视频可播验证分级，再按首字节响应时间升序，最快且确认可播的排第 1 个
+    # 完整版：同频道内严格按三档排列
+    #   1) 测活通过（_playable，HLS 首分片+第二分片+媒体合法性校验）→ 按综合分从快到慢
+    #   2) 永久保底（陕西 IPTV / 同 IP 段域名）
+    #   3) 其余（测活未通过 / 降权 / 未测速，按综合分升序兜底）
     order = {name: i for i, name in enumerate(dict.fromkeys(e["name"] for e in unique))}
-    def playable_rank(url):
-        s = speeds.get(url)
+
+    def line_tier(url):
         if url in playable:
-            return 0  # 本轮测活验证可播（HLS 含首分片实测）
-        if s is None:
-            return 2  # 未测速，状态未知
-        return 1 if s < 999.0 else 3  # 仅首字节测速/历史记录，或明确测活失败
+            return 0  # 测活通过：从快到慢
+        if url in perm_urls:
+            return 1  # 永久保底
+        return 2      # 失活 / 降权 / 未知
 
     def full_sort_key(e):
         is_shaanxi = e["group"] == "陕西频道"
@@ -959,25 +962,43 @@ def main():
         return (group_rank(e["group"]), pin_map.get(e["name"], len(pin_map)),
                 seq_map.get(e["group"], {}).get(e["name"], 10**6),
                 shaanxi_tier(e["name"]) if is_shaanxi else 0,
-                natural_key(sort_name), playable_rank(e["url"]),
+                natural_key(sort_name), line_tier(e["url"]),
                 speeds.get(e["url"], 999.0), order[e["name"]])
 
     full = sorted(unique, key=full_sort_key)
 
-    # 精简版：每频道 1 条保底线路（陕西 IPTV / 同 IP 段域名）+ 1 条公网线路，
-    # 两侧均按完整版排序（可播优先 → TTFB）择优；某一侧缺失时由另一侧补齐到最多 2 条
+    # 精简版：每频道 2 条线路 = 测活最快第 1 条（优先公网）+ 永久保底 1 条，
+    # 某一侧缺失时按完整版顺序补齐到最多 2 条
     by_name_full = defaultdict(list)
     for e in full:
         by_name_full[e["name"]].append(e)
     lite = []
     best = {}
     for name, items in by_name_full.items():
-        perm_items = [e for e in items if e["url"] in perm_urls]
-        other_items = [e for e in items if e["url"] not in perm_urls]
-        chosen = perm_items[:1] + other_items[:1]
-        if len(chosen) < 2:
-            chosen += perm_items[1:2] or other_items[1:2]
-        best[name] = chosen[0]
+        chosen = []
+        seen = set()
+        live_ok = [e for e in items if e["url"] in playable]
+        first = next((e for e in live_ok if e["url"] not in perm_urls), None)
+        if first is None and live_ok:
+            first = live_ok[0]
+        if first is None:
+            first = next((e for e in items if e["url"] not in perm_urls), None)
+        if first is None and items:
+            first = items[0]
+        if first is not None:
+            chosen.append(first)
+            seen.add(first["url"])
+        perm_pick = next((e for e in items if e["url"] in perm_urls and e["url"] not in seen), None)
+        if perm_pick is not None:
+            chosen.append(perm_pick)
+            seen.add(perm_pick["url"])
+        for e in items:
+            if len(chosen) >= 2:
+                break
+            if e["url"] not in seen:
+                chosen.append(e)
+                seen.add(e["url"])
+        best[name] = chosen[0] if chosen else None
         lite.extend(chosen)
 
     # 保底版：只包含永久保底线路（陕西频道及同 IP 段/域名），可单独访问
