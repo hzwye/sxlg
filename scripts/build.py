@@ -669,12 +669,18 @@ def load_channel_sequence():
 
 
 def load_speed_scores():
-    """读取线路测速分数 {url: 首字节秒数}，越小越快；无记录视为 999。"""
+    """读取线路综合测速分数 {url: 分数}，兼容旧版纯 TTFB 数值与新版 {ttfb,bps,score}；越小越快，无记录视为 999。"""
     if not SPEED_FILE.exists():
         return {}
     try:
         data = json.loads(SPEED_FILE.read_text(encoding="utf-8"))
-        return {k: float(v) for k, v in data.items() if isinstance(v, (int, float))}
+        out = {}
+        for k, v in data.items():
+            if isinstance(v, (int, float)):
+                out[k] = float(v)
+            elif isinstance(v, dict):
+                out[k] = float(v.get("score", v.get("ttfb", 999.0)))
+        return out
     except Exception as exc:  # noqa: BLE001
         log(f"测速分数读取失败，忽略：{exc}")
         return {}
