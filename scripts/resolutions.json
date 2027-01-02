@@ -7,13 +7,8 @@
       "src": "ffmpeg"
     },
     "http://1.14.124.206:35455/huya/11342429": {
-      "w": 1280,
-      "h": 720,
-      "src": "ffmpeg"
-    },
-    "http://1.14.124.206:35455/huya/11602043": {
-      "w": 1280,
-      "h": 720,
+      "w": 880,
+      "h": 368,
       "src": "ffmpeg"
     },
     "http://1.14.124.206:35455/huya/152698": {
@@ -106,34 +101,19 @@
       "h": 1080,
       "src": "ffmpeg"
     },
-    "http://107.150.60.122/live/hawshd.m3u8": {
-      "w": 1920,
-      "h": 1080,
-      "src": "ffmpeg"
-    },
-    "http://107.150.60.122/live/hljwshd.m3u8": {
-      "w": 1920,
-      "h": 1080,
-      "src": "ffmpeg"
-    },
     "http://107.150.60.122/live/hnwshd.m3u8": {
       "w": 1920,
       "h": 1080,
       "src": "ffmpeg"
     },
-    "http://107.150.60.122/live/jlwshd.m3u8": {
-      "w": 1920,
-      "h": 1080,
-      "src": "ffmpeg"
-    },
     "http://107.150.60.122/live/lbcl.m3u8": {
-      "w": 1694,
+      "w": 1280,
       "h": 720,
       "src": "ffmpeg"
     },
     "http://107.150.60.122/live/lblzy.m3u8": {
-      "w": 1290,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://107.150.60.122/live/lbzrf.m3u8": {
@@ -142,8 +122,8 @@
       "src": "ffmpeg"
     },
     "http://107.150.60.122/live/lbzxc.m3u8": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://107.150.60.122/live/lnwshd.m3u8": {
@@ -231,6 +211,11 @@
       "h": 1080,
       "src": "ffmpeg"
     },
+    "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0": {
+      "w": 720,
+      "h": 576,
+      "src": "ffmpeg"
+    },
     "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "w": 1920,
       "h": 1080,
@@ -311,6 +296,11 @@
       "h": 1080,
       "src": "ffmpeg"
     },
+    "http://120.238.94.82:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
     "http://120.238.94.82:9901/tsfile/live/1052_1.m3u8": {
       "w": 1920,
       "h": 1080,
@@ -361,14 +351,19 @@
       "h": 360,
       "src": "ffmpeg"
     },
+    "http://129.204.52.87:1800/proxy/sztv-24725.m3u8": {
+      "w": 3840,
+      "h": 2160,
+      "src": "ffmpeg"
+    },
     "http://129.204.52.87:1800/proxy/tianjin-sports.m3u8": {
       "w": 1280,
       "h": 720,
       "src": "ffmpeg"
     },
     "http://129.204.52.87:1800/relay/cztv-106.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://129.204.52.87:1800/relay/sichuan-cities-gztv1.m3u8": {
@@ -377,6 +372,11 @@
       "src": "ffmpeg"
     },
     "http://139.203.180.9:90/live/zhxw.m3u8": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
+    "http://144.123.165.186:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "w": 1920,
       "h": 1080,
       "src": "ffmpeg"
@@ -397,8 +397,8 @@
       "src": "ffmpeg"
     },
     "http://173.208.212.130:8181/1080p/wsjk.m3u8": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://173.208.212.130:8181/1080p/zjws4k.m3u8": {
@@ -417,13 +417,13 @@
       "src": "ffmpeg"
     },
     "http://173.208.212.130:8181/720p/dyjc.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://173.208.212.130:8181/720p/fyjc.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://173.208.212.130:8181/720p/fyyy.m3u8": {
@@ -442,8 +442,8 @@
       "src": "ffmpeg"
     },
     "http://173.208.212.130:8181/720p/hjjc.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://173.208.212.130:8181/720p/hnwshd.m3u8": {
@@ -452,8 +452,8 @@
       "src": "ffmpeg"
     },
     "http://173.208.212.130:8181/720p/nxss.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://173.208.212.130:8181/720p/sjdl.m3u8": {
@@ -482,8 +482,8 @@
       "src": "ffmpeg"
     },
     "http://173.208.234.146/live/lbchuangguandong.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://173.208.234.146/live/lbkangxiwc.m3u8": {
@@ -497,8 +497,8 @@
       "src": "ffmpeg"
     },
     "http://173.208.234.146/live/vlcl.m3u8": {
-      "w": 1920,
-      "h": 954,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://173.208.234.146/live/vlldh.m3u8": {
@@ -527,26 +527,11 @@
       "src": "ffmpeg"
     },
     "http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8": {
-      "w": 640,
-      "h": 360,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8": {
-      "w": 1920,
-      "h": 1080,
-      "src": "ffmpeg"
-    },
-    "http://183.10.180.218:202/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&down=1": {
-      "w": 1920,
-      "h": 1080,
-      "src": "ffmpeg"
-    },
-    "http://183.10.180.218:202/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&down=1": {
-      "w": 720,
-      "h": 576,
-      "src": "ffmpeg"
-    },
-    "http://183.10.180.218:202/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&down=1": {
       "w": 1920,
       "h": 1080,
       "src": "ffmpeg"
@@ -617,8 +602,8 @@
       "src": "ffmpeg"
     },
     "http://192.151.150.154/live/dfwshd.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://192.151.150.154/live/dszn.m3u8": {
@@ -652,13 +637,13 @@
       "src": "ffmpeg"
     },
     "http://192.151.150.154/live/lbcl.m3u8": {
-      "w": 1694,
+      "w": 1280,
       "h": 720,
       "src": "ffmpeg"
     },
     "http://192.151.150.154/live/lblzy.m3u8": {
-      "w": 1290,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://192.151.150.154/live/lbzrf.m3u8": {
@@ -667,8 +652,8 @@
       "src": "ffmpeg"
     },
     "http://192.151.150.154/live/lbzxc.m3u8": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://192.151.150.154/live/nxss.m3u8": {
@@ -717,8 +702,8 @@
       "src": "ffmpeg"
     },
     "http://192.187.124.34:81/live/dfws4k.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://198.204.228.26/live/ahwshd.m3u8": {
@@ -742,8 +727,8 @@
       "src": "ffmpeg"
     },
     "http://198.204.228.26/live/chcjt.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://198.204.228.26/live/dszn.m3u8": {
@@ -762,13 +747,13 @@
       "src": "ffmpeg"
     },
     "http://198.204.228.26/live/lbcl.m3u8": {
-      "w": 1694,
+      "w": 1280,
       "h": 720,
       "src": "ffmpeg"
     },
     "http://198.204.228.26/live/lblzy.m3u8": {
-      "w": 1290,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://198.204.228.26/live/lbzrf.m3u8": {
@@ -777,8 +762,8 @@
       "src": "ffmpeg"
     },
     "http://198.204.228.26/live/lnwshd.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://198.204.228.26/live/nfws.m3u8": {
@@ -831,6 +816,16 @@
       "h": 1080,
       "src": "ffmpeg"
     },
+    "http://218.13.170.98:9901/tsfile/live/1001_1.m3u8": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
+    "http://218.13.170.98:9901/tsfile/live/1006_1.m3u8": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
     "http://218.31.201.189:9000/api/material/local/mnt/shiping1/prog_index.m3u8": {
       "w": 1920,
       "h": 1080,
@@ -856,6 +851,11 @@
       "h": 1080,
       "src": "ffmpeg"
     },
+    "http://221.226.51.220:50081/newlive/live/hls/1/live.m3u8": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
     "http://222.179.42.129:8181/hls1.m3u8": {
       "w": 1920,
       "h": 1080,
@@ -868,10 +868,15 @@
     },
     "http://222.186.39.21:35466/huya/11342412": {
       "w": 1920,
-      "h": 1012,
+      "h": 816,
       "src": "ffmpeg"
     },
     "http://222.186.39.21:35466/huya/11352876": {
+      "w": 1280,
+      "h": 720,
+      "src": "ffmpeg"
+    },
+    "http://222.186.39.21:35466/huya/11601968": {
       "w": 1280,
       "h": 720,
       "src": "ffmpeg"
@@ -1032,13 +1037,13 @@
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub": {
@@ -1047,18 +1052,18 @@
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/dszn.m3u8?auth=testpub": {
@@ -1072,13 +1077,13 @@
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub": {
@@ -1087,18 +1092,18 @@
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub": {
@@ -1107,13 +1112,13 @@
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub": {
@@ -1122,22 +1127,22 @@
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/hxjchd.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/lbcl.m3u8?auth=testpub": {
-      "w": 1694,
+      "w": 1280,
       "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/lblzy.m3u8?auth=testpub": {
-      "w": 1290,
+      "w": 1280,
       "h": 720,
       "src": "ffmpeg"
     },
@@ -1147,28 +1152,28 @@
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/lbzxc.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub": {
@@ -1182,8 +1187,8 @@
       "src": "ffmpeg"
     },
     "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv": {
@@ -1194,6 +1199,16 @@
     "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv": {
       "w": 1280,
       "h": 720,
+      "src": "ffmpeg"
+    },
+    "http://45.192.97.170:5211/play/801210/1880.m3u8": {
+      "w": 3840,
+      "h": 2160,
+      "src": "ffmpeg"
+    },
+    "http://45.192.97.170:5211/play/801210/6561.m3u8": {
+      "w": 3840,
+      "h": 2160,
       "src": "ffmpeg"
     },
     "http://45.192.97.170:8880/play/10115.m3u8": {
@@ -1232,13 +1247,13 @@
       "src": "ffmpeg"
     },
     "http://45.192.97.170:8880/play/1881.m3u8": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://45.192.97.170:8880/play/1882.m3u8": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://45.192.97.170:8880/play/20.m3u8": {
@@ -1249,16 +1264,6 @@
     "http://45.192.97.170:8880/play/390480.m3u8": {
       "w": 1920,
       "h": 1080,
-      "src": "ffmpeg"
-    },
-    "http://45.192.97.170:8880/play/401598.m3u8": {
-      "w": 1280,
-      "h": 720,
-      "src": "ffmpeg"
-    },
-    "http://45.192.97.170:8880/play/401599.m3u8": {
-      "w": 1280,
-      "h": 720,
       "src": "ffmpeg"
     },
     "http://45.192.97.170:8880/play/6561.m3u8": {
@@ -1426,11 +1431,6 @@
       "h": 1080,
       "src": "ffmpeg"
     },
-    "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd": {
-      "w": 1920,
-      "h": 1080,
-      "src": "ffmpeg"
-    },
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd": {
       "w": 1920,
       "h": 1080,
@@ -1448,27 +1448,27 @@
     },
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hylzy": {
       "w": 1920,
-      "h": 1080,
+      "h": 828,
       "src": "ffmpeg"
     },
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbcl": {
-      "w": 1694,
+      "w": 1280,
       "h": 720,
       "src": "ffmpeg"
     },
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbssdz": {
       "w": 1920,
-      "h": 1080,
+      "h": 820,
       "src": "ffmpeg"
     },
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbsswx": {
       "w": 1920,
-      "h": 814,
+      "h": 818,
       "src": "ffmpeg"
     },
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbssxj": {
       "w": 1920,
-      "h": 818,
+      "h": 820,
       "src": "ffmpeg"
     },
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbzrf": {
@@ -1497,8 +1497,8 @@
       "src": "ffmpeg"
     },
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd": {
@@ -1562,13 +1562,13 @@
       "src": "ffmpeg"
     },
     "http://8.155.43.98:35455/huya/11342429": {
-      "w": 1280,
-      "h": 720,
+      "w": 880,
+      "h": 368,
       "src": "ffmpeg"
     },
     "http://8.155.43.98:35455/huya/11602043": {
-      "w": 1280,
-      "h": 720,
+      "w": 1024,
+      "h": 576,
       "src": "ffmpeg"
     },
     "http://8.155.43.98:35455/yy/1352811698": {
@@ -1707,8 +1707,8 @@
       "src": "ffmpeg"
     },
     "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8": {
-      "w": 1280,
-      "h": 720,
+      "w": 960,
+      "h": 540,
       "src": "ffmpeg"
     },
     "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1024266&response=res&format=mp4&type=convert_url": {
@@ -1727,7 +1727,7 @@
       "src": "ffmpeg"
     },
     "http://antiserver.kuwo.cn/anti.s?rid=MUSIC_1565837&response=res&format=mp4&type=convert_url": {
-      "w": 480,
+      "w": 568,
       "h": 320,
       "src": "ffmpeg"
     },
@@ -1914,11 +1914,6 @@
     "http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8": {
       "w": 1280,
       "h": 720,
-      "src": "ffmpeg"
-    },
-    "http://cm-wshls.homecdn.com/live/2aa50.m3u8": {
-      "w": 1920,
-      "h": 1080,
       "src": "ffmpeg"
     },
     "http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/chunklist_w1949275579.m3u8": {
@@ -2191,6 +2186,11 @@
       "h": 720,
       "src": "ffmpeg"
     },
+    "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed": {
+      "w": 1280,
+      "h": 720,
+      "src": "tag"
+    },
     "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8": {
       "w": 1280,
       "h": 720,
@@ -2206,12 +2206,22 @@
       "h": 576,
       "src": "ffmpeg"
     },
+    "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8": {
+      "w": 1280,
+      "h": 720,
+      "src": "tag"
+    },
     "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed": {
       "w": 1920,
       "h": 1080,
       "src": "ffmpeg"
     },
     "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
+    "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=": {
       "w": 1920,
       "h": 1080,
       "src": "ffmpeg"
@@ -2231,20 +2241,45 @@
       "h": 1080,
       "src": "ffmpeg"
     },
+    "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed": {
+      "w": 1280,
+      "h": 720,
+      "src": "tag"
+    },
     "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8": {
       "w": 1920,
       "h": 1080,
       "src": "ffmpeg"
+    },
+    "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed": {
+      "w": 1280,
+      "h": 720,
+      "src": "tag"
     },
     "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8": {
       "w": 1920,
       "h": 1080,
       "src": "ffmpeg"
     },
+    "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed": {
+      "w": 1280,
+      "h": 720,
+      "src": "tag"
+    },
+    "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8": {
+      "w": 1280,
+      "h": 720,
+      "src": "tag"
+    },
     "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8": {
       "w": 1280,
       "h": 720,
       "src": "ffmpeg"
+    },
+    "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8": {
+      "w": 1280,
+      "h": 720,
+      "src": "tag"
     },
     "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?": {
       "w": 1920,
@@ -2261,10 +2296,30 @@
       "h": 1080,
       "src": "ffmpeg"
     },
+    "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8": {
+      "w": 1280,
+      "h": 720,
+      "src": "tag"
+    },
+    "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed": {
+      "w": 1280,
+      "h": 720,
+      "src": "tag"
+    },
     "http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8": {
       "w": 1280,
       "h": 720,
       "src": "ffmpeg"
+    },
+    "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed": {
+      "w": 720,
+      "h": 576,
+      "src": "ffmpeg"
+    },
+    "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8": {
+      "w": 1280,
+      "h": 720,
+      "src": "tag"
     },
     "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed": {
       "w": 1280,
@@ -2311,6 +2366,11 @@
       "h": 1080,
       "src": "ffmpeg"
     },
+    "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
     "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8": {
       "w": 1280,
       "h": 720,
@@ -2337,6 +2397,11 @@
       "src": "ffmpeg"
     },
     "http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8": {
+      "w": 854,
+      "h": 480,
+      "src": "ffmpeg"
+    },
+    "http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8": {
       "w": 854,
       "h": 480,
       "src": "ffmpeg"
@@ -2371,6 +2436,16 @@
       "h": 720,
       "src": "ffmpeg"
     },
+    "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd": {
+      "w": 1024,
+      "h": 576,
+      "src": "ffmpeg"
+    },
+    "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
     "http://live.jinnews.com.cn/xwzh/sd/live.m3u8": {
       "w": 1920,
       "h": 1080,
@@ -2382,8 +2457,8 @@
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/11336587?cdn=alicdn": {
-      "w": 1920,
-      "h": 1080,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/11336726": {
@@ -2402,18 +2477,18 @@
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/11342423?cdn=alicdn": {
-      "w": 720,
-      "h": 440,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/11342424?cdn=alicdn": {
-      "w": 656,
-      "h": 352,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/11342429?cdn=alicdn": {
-      "w": 1280,
-      "h": 720,
+      "w": 880,
+      "h": 368,
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/11342430": {
@@ -2433,7 +2508,7 @@
     },
     "http://live.metshop.top/huya/11352941?cdn=alicdn": {
       "w": 1280,
-      "h": 544,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/11352944": {
@@ -2452,8 +2527,8 @@
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/11601971?cdn=alicdn": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/11601977?cdn=alicdn": {
@@ -2478,7 +2553,7 @@
     },
     "http://live.metshop.top/huya/21059574?cdn=alicdn": {
       "w": 1280,
-      "h": 692,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/21059578?cdn=alicdn": {
@@ -2522,8 +2597,8 @@
       "src": "ffmpeg"
     },
     "http://live.metshop.top/huya/880261?cdn=alicdn": {
-      "w": 1920,
-      "h": 752,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "http://live.metshop.top/yy/1351762426": {
@@ -2722,9 +2797,9 @@
       "src": "ffmpeg"
     },
     "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8": {
-      "w": 853,
-      "h": 480,
-      "src": "tag"
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
     },
     "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv": {
       "w": 1280,
@@ -3881,6 +3956,11 @@
       "h": 1080,
       "src": "ffmpeg"
     },
+    "http://yncbn.ks-cdn.gitv.tv/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
     "http://yncbn.ks-cdn.gitv.tv/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8": {
       "w": 1920,
       "h": 1080,
@@ -3897,6 +3977,11 @@
       "src": "ffmpeg"
     },
     "http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
+    "http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8": {
       "w": 1920,
       "h": 1080,
       "src": "ffmpeg"
@@ -3947,11 +4032,6 @@
       "src": "ffmpeg"
     },
     "https://0472.org/hls/cgtnx.m3u8": {
-      "w": 1920,
-      "h": 1080,
-      "src": "ffmpeg"
-    },
-    "https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8": {
       "w": 1920,
       "h": 1080,
       "src": "ffmpeg"
@@ -5191,11 +5271,6 @@
       "h": 1080,
       "src": "ffmpeg"
     },
-    "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8": {
-      "w": 1280,
-      "h": 600,
-      "src": "master"
-    },
     "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8": {
       "w": 1066,
       "h": 600,
@@ -5207,8 +5282,8 @@
       "src": "master"
     },
     "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8": {
-      "w": 1920,
-      "h": 1080,
+      "w": 960,
+      "h": 540,
       "src": "ffmpeg"
     },
     "https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/hlg4kvideo/playlist.m3u8": {
@@ -5219,6 +5294,11 @@
     "https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/sdr4kvideo/playlist.m3u8": {
       "w": 3840,
       "h": 2160,
+      "src": "ffmpeg"
+    },
+    "https://cdn2.yzzy-tv-cdn.com/20220331/4883_7f84c204/index.m3u8": {
+      "w": 1080,
+      "h": 458,
       "src": "ffmpeg"
     },
     "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8": {
@@ -5546,6 +5626,11 @@
       "h": 576,
       "src": "ffmpeg"
     },
+    "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd": {
+      "w": 720,
+      "h": 576,
+      "src": "master"
+    },
     "https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8": {
       "w": 1920,
       "h": 1080,
@@ -5598,12 +5683,12 @@
     },
     "https://live.metshop.top/huya/11342386": {
       "w": 1280,
-      "h": 690,
+      "h": 720,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11342390": {
       "w": 1280,
-      "h": 704,
+      "h": 720,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11342396": {
@@ -5618,16 +5703,16 @@
     },
     "https://live.metshop.top/huya/11342412": {
       "w": 1920,
-      "h": 1012,
+      "h": 816,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11342414": {
-      "w": 852,
-      "h": 480,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11342418": {
-      "w": 720,
+      "w": 704,
       "h": 528,
       "src": "ffmpeg"
     },
@@ -5637,8 +5722,8 @@
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11342424": {
-      "w": 656,
-      "h": 352,
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11342427": {
@@ -5652,8 +5737,8 @@
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11342429": {
-      "w": 1280,
-      "h": 720,
+      "w": 880,
+      "h": 368,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11342430": {
@@ -5663,7 +5748,7 @@
     },
     "https://live.metshop.top/huya/11342435": {
       "w": 1280,
-      "h": 720,
+      "h": 640,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11352871": {
@@ -5677,8 +5762,8 @@
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11352879": {
-      "w": 576,
-      "h": 432,
+      "w": 640,
+      "h": 464,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11352879$LR•5•IPV4『线路1』": {
@@ -5692,8 +5777,8 @@
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11352935": {
-      "w": 1280,
-      "h": 720,
+      "w": 854,
+      "h": 480,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11352940": {
@@ -5703,12 +5788,12 @@
     },
     "https://live.metshop.top/huya/11352941": {
       "w": 1280,
-      "h": 544,
+      "h": 720,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11352962": {
-      "w": 1280,
-      "h": 542,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11352963": {
@@ -5727,8 +5812,8 @@
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11601963": {
-      "w": 960,
-      "h": 720,
+      "w": 1024,
+      "h": 768,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11601968": {
@@ -5737,18 +5822,18 @@
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11601986": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 824,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11602041": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11602043": {
-      "w": 1280,
-      "h": 720,
+      "w": 1024,
+      "h": 576,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/11602058": {
@@ -5773,17 +5858,17 @@
     },
     "https://live.metshop.top/huya/21059574": {
       "w": 1280,
-      "h": 692,
+      "h": 720,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/21059577": {
-      "w": 1280,
-      "h": 694,
+      "w": 1024,
+      "h": 576,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/21059579": {
       "w": 1280,
-      "h": 680,
+      "h": 720,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/21059580": {
@@ -5802,8 +5887,8 @@
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/21059588": {
-      "w": 1280,
-      "h": 720,
+      "w": 656,
+      "h": 272,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/21059596": {
@@ -5958,7 +6043,7 @@
     },
     "https://live.metshop.top/huya/30080229": {
       "w": 1920,
-      "h": 912,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "https://live.metshop.top/huya/30080233": {
@@ -6004,6 +6089,11 @@
     "https://live.wjyanghu.com/live/CH1.m3u8": {
       "w": 720,
       "h": 576,
+      "src": "ffmpeg"
+    },
+    "https://live.yang-1989.eu.org/bilibili/10112": {
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "https://live.yang-1989.eu.org/bilibili/164725": {
@@ -6076,9 +6166,14 @@
       "h": 1080,
       "src": "ffmpeg"
     },
+    "https://live.yang-1989.eu.org/bilibili/7777": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
     "https://live.yang-1989.eu.org/bilibili/8178490": {
-      "w": 1280,
-      "h": 720,
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "https://live.yang-1989.eu.org/douyin/1027321223": {
@@ -6149,11 +6244,6 @@
     "https://live.yang-1989.eu.org/douyu/280087": {
       "w": 1280,
       "h": 720,
-      "src": "ffmpeg"
-    },
-    "https://live.yang-1989.eu.org/douyu/291514": {
-      "w": 1452,
-      "h": 952,
       "src": "ffmpeg"
     },
     "https://live.yang-1989.eu.org/douyu/317422": {
@@ -6231,6 +6321,16 @@
       "h": 1440,
       "src": "ffmpeg"
     },
+    "https://live.yang-1989.eu.org/huya/11342412": {
+      "w": 1920,
+      "h": 816,
+      "src": "ffmpeg"
+    },
+    "https://live.yang-1989.eu.org/huya/152698": {
+      "w": 1920,
+      "h": 1080,
+      "src": "ffmpeg"
+    },
     "https://live.yang-1989.eu.org/huya/21059563": {
       "w": 512,
       "h": 384,
@@ -6249,6 +6349,11 @@
     "https://live.yang-1989.eu.org/huya/29465859": {
       "w": 848,
       "h": 476,
+      "src": "ffmpeg"
+    },
+    "https://live.yang-1989.eu.org/huya/660002": {
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "https://live.yang-1989.eu.org/huya/660579": {
@@ -6353,7 +6458,7 @@
     },
     "https://lunbo.ottiptv.cc/huya/11342412": {
       "w": 1920,
-      "h": 1012,
+      "h": 816,
       "src": "ffmpeg"
     },
     "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8": {
@@ -6436,11 +6541,6 @@
       "h": 360,
       "src": "ffmpeg"
     },
-    "https://ntd02.akamaized.net/HD-LA/index.m3u8": {
-      "w": 1280,
-      "h": 720,
-      "src": "ffmpeg"
-    },
     "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8": {
       "w": 1920,
       "h": 1080,
@@ -6474,6 +6574,11 @@
     "https://play.kankanlive.com/live/1656487214793905.m3u8": {
       "w": 1920,
       "h": 1080,
+      "src": "ffmpeg"
+    },
+    "https://play.kankanlive.com/live/1683944827526991.m3u8": {
+      "w": 1280,
+      "h": 720,
       "src": "ffmpeg"
     },
     "https://play.kankanlive.com/live/1720583434627241.m3u8": {
@@ -6546,11 +6651,6 @@
       "h": 540,
       "src": "ffmpeg"
     },
-    "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8": {
-      "w": 1920,
-      "h": 1080,
-      "src": "ffmpeg"
-    },
     "https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8": {
       "w": 1920,
       "h": 1080,
@@ -6562,11 +6662,6 @@
       "src": "ffmpeg"
     },
     "https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8": {
-      "w": 1920,
-      "h": 1080,
-      "src": "ffmpeg"
-    },
-    "https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8": {
       "w": 1920,
       "h": 1080,
       "src": "ffmpeg"
@@ -6616,11 +6711,6 @@
       "h": 720,
       "src": "master"
     },
-    "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036": {
-      "w": 853,
-      "h": 480,
-      "src": "tag"
-    },
     "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8": {
       "w": 1280,
       "h": 720,
@@ -6634,6 +6724,11 @@
     "https://stream2.jlntv.cn/sptv/sd/live.m3u8": {
       "w": 720,
       "h": 576,
+      "src": "ffmpeg"
+    },
+    "https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8": {
+      "w": 1920,
+      "h": 1080,
       "src": "ffmpeg"
     },
     "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de": {
@@ -9769,6 +9864,26 @@
     "https://vdse.bdstatic.com/de144cebf407b74e9951709d7570e67d.mp4": {
       "w": 640,
       "h": 360,
+      "src": "ffmpeg"
+    },
+    "https://vip.lz-cdn10.com/20230520/12028_b9362fce/index.m3u8": {
+      "w": 864,
+      "h": 486,
+      "src": "ffmpeg"
+    },
+    "https://vip.lz-cdn10.com/20230613/13534_de178a4a/index.m3u8": {
+      "w": 864,
+      "h": 486,
+      "src": "ffmpeg"
+    },
+    "https://vip.lz-cdn10.com/20230613/13535_485339cf/index.m3u8": {
+      "w": 864,
+      "h": 486,
+      "src": "ffmpeg"
+    },
+    "https://vip1.lz-cdn1.com/20220516/5843_f2d3e2af/1200k/hls/mixed.m3u8": {
+      "w": 1080,
+      "h": 606,
       "src": "ffmpeg"
     },
     "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8": {
